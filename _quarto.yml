@@ -1,5 +1,6 @@
-project:
+ququaproject:
   type: website
+  output-dir: docs
 
 website:
   title: "ESS524"
