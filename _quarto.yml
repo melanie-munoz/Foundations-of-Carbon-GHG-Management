@@ -8,6 +8,8 @@ website:
     left:
       - href: index.qmd
         text: ESS524
+        href: index.qmd
+        text: About
     
 
 format:
