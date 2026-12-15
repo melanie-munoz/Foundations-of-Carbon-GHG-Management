@@ -6,46 +6,336 @@ title: "8. Other Solutions: CDR, CCS, BECCS, Climate Intervention"
 
 #### **Short Answer Questions**
 
-1.  How is CCUS different from CCS? Which is EOR?
+1.  **How is CCUS different from CCS? Which is EOR?**
 
-2.  What fraction of CCS is from natural gas sweetening?
+    - **CCS:** Capture CO₂ and store it underground for the long term.
 
-3.  How much CO2 might be storable in geological reservoirs? How does this compare with current emissions?
+    - **CCUS:** Capture CO₂ and either store it or put it to use. Uses include fuels, chemical feedstock, and oil recovery.
 
-4.  What fraction of stored CO2 is used for EOR?
+    - **EOR:** This is the CCUS one. It's a "use," because CO₂ is injected into oil wells to push out more oil.
 
-5.  What are the three principles of CDR?
+2.  **What fraction of CCS is from natural gas sweetening?**
 
-6.  How much CO2 removal might the world have to do in order to reach our 2°C climate change target? How does this compare with current emissions? How much are we removing now?
+    - It gives no exact percentage. Most captured CO₂ comes from natural gas sweetening, with a smaller share from industrial applications, and the amounts are quite small right now. It's also the process where most of what we know about carbon capture was learned.
+
+3.  **How much CO2 might be storable in geological reservoirs? How does this compare with current emissions?**
+
+    - About 2,000 gigatons of CO₂ could be stored in geological reservoirs, based on a 2021 paper. Annual emissions from energy use are about 40 gigatons of CO₂ per year. The transcript says the storage amount "massively exceeds" any future demand for storage. By simple division, 2,000 ÷ 40 is about 50 years of today's emissions.
+
+4.  **What fraction of stored CO2 is used for EOR?**
+
+    - Almost three quarters of captured CO₂ is used for EOR, and only about 25% is stored underground.
+
+5.  **What are the three principles of CDR?**
+
+    - The three principles come from The State of CDR report.
+
+      1.  **From the air:** The CO₂ must be captured directly from the air.
+
+      2.  **Stored long-term:** It must be stored out of the atmosphere for a long period of time.
+
+      3.  **Deliberate:** The effort must be something we deliberately undertake. Forest regrowth after the Soviet Union's collapse doesn't count because nobody did it on purpose.
+
+6.  **How much CO2 removal might the world have to do in order to reach our 2°C climate change target? How does this compare with current emissions? How much are we removing now?**
+
+    - **Needed:** Up to 10 gigatons of CO₂ per year, or even more, according to the IPCC. The cumulative total is roughly 30 gigatons if emissions fall quickly, and up to 360 gigatons if they don't.
+
+    - **Compared with emissions:** CO₂ emissions are about 40 gigatons per year . Up to 10 gigatons of removal is about a quarter of that.
+
+    - **Removed now:** About 2.2 billion tons of CO₂ per year, almost all from land-use change, mainly afforestation. Everything else is tiny, mostly biochar, then BECCS. If every advanced-stage direct air capture project were built, it would add only 5.5 million tons .
+
+    **Flag:** The 40 gigatons figure is CO₂ alone. All greenhouse gases together are about 50 gigatons of CO₂ equivalent per year.
 
 #### **Long Answer Questions**
 
-1.  What is carbon capture and storage? How/where is the CO2 captured and where is it stored?
+1.  **What is carbon capture and storage? How/where is the CO2 captured and where is it stored?**
 
-2.  What differentiates the three different approaches to CCS?
+    - Carbon capture and storage (CCS) pulls CO₂ out of a high-CO₂ stream, moves it, and stores it underground for the long term. The goal is to keep it out of the atmosphere.
 
-3.  Do you think that CCS will become better/more cost-effective in the future? Why/not?
+      **Where it's captured**
 
-4.  How is CCS different from terrestrial sequestration?
+      - Large point sources, such as electricity generation.
 
-5.  If captured CO2 is used for enhanced oil recovery, how is this climate-beneficial? Based on your answer, should we encourage more CCS for EOR or not?
+      - Industrial processes that produce high-concentration CO₂ waste streams.
 
-6.  What are the different ways that we might remove CO2 from the atmosphere? For each, how is it removed and where is it stored?
+      - Liquid fuel production, such as bioethanol or sustainable aviation fuel.
 
-7.  What are the geological storage options for captured CO2? Which are best? Which are used now?
+      - Natural gas sweetening, where most of what we know about capture was learned.
 
-8.  What makes some approaches to CDR more attractive than others? Give examples and back your answer with data.
+      **How it's captured**
 
-9.  From a carbon cycle perspective, explain how BECCS is a carbon-negative source of liquid fuel.
+      - Post-combustion capture is the most common method. An amine binds the CO₂, then heat or pressure releases it as a pure stream, and the amine is reused.
 
-10. Where will the land come from for BECCS? What are the costs? Can we afford to allocate enough land?
+      - Oxy-fuel burns fuel in nearly pure oxygen, so the waste stream is mostly CO₂.
 
-11. What is climate intervention? Describe different approaches to climate intervention and their associated risks/benefits?
+      - Pre-combustion turns fuel into hydrogen first and captures the CO₂ before burning.
 
-12. Is climate intervention feasible?
+      **Where it's stored**
+
+      - Depleted oil and gas reserves, and oil wells used for enhanced oil recovery.
+
+      - Deep saline reservoir rocks, unminable coal seams, basalt, and saline aquifers.
+
+      - On land or under the ocean.
+
+      - These are not open caverns. CO₂ is injected into porous rock, where it displaces or dissolves in the salty water. Over time it can mineralize and stay put for thousands to tens of thousands of years.
+
+2.  **What differentiates the three different approaches to CCS?**
+
+    - The three approaches differ in when the CO₂ is separated from the process.
+
+      - **Post-combustion:** This captures CO₂ from the exhaust after the fuel is burned. An amine binds the CO₂, then heat or pressure releases it. It's the most common approach, and it's a very large-scale add-on, comparable to building two more buildings the size of those used to clean up coal.
+
+      - **Oxy-fuel:** This changes the front end. Nitrogen is separated out of the air, so the boiler burns fuel in mostly oxygen. After water is condensed out, the waste stream is nearly pure CO₂, so there's no separate capture step.
+
+      - **Pre-combustion:** This converts the fuel into hydrogen before burning. Coal is gasified with oxygen and steam into hydrogen and carbon monoxide, and a shift reaction makes more hydrogen. The hydrogen is then burned or used in a fuel cell. It has been attempted in Australia and the US but hasn't yet been successful.
+
+3.  **Do you think that CCS will become better/more cost-effective in the future? Why/not?**
+
+    - **Why it may not improve:** A 2023 paper quoted in the transcript found that in over 40 years of carbon capture, the cost of fossil power with CCS hasn't declined at all. That points to a lack of technological learning. The speaker isn't sure why, but suggests one reason is that the process is a chemical reaction, which has limited room for efficiency gains compared with something like a microchip. Power-sector projects have also struggled. Petra Nova was suspended after four years, and Kemper failed.
+
+      **Why it might:** The speaker still holds out hope that deploying more will bring costs down. Capture is also easier and more efficient when the CO₂ concentration is high, as in bioenergy, coal gasification, or ethylene production. Supporters of EOR argue that learning by doing could lower costs enough to make permanent storage economical someday.
+
+      **Flag:** The speaker says whether that learning happens is the key question. If we don't learn much, EOR probably wasn't worth doing.
+
+4.  **How is CCS different from terrestrial sequestration?**
+
+    **Capture and storage:** CCS is engineered. CO₂ is pulled from a high-CO₂ stream and injected into rock underground. Terrestrial sequestration is biological. Plants capture the carbon, and it's stored in vegetation or soils.
+
+    **Durability:** Geological storage is considered durable, from thousands to tens of thousands of years. Biological storage has a less than perfect record, and the carbon may stay only for decades.
+
+    **Measurement:** With CCS, a measured flow of CO₂ runs through the system, so the amount is known. Soil and biomass projects make more of something already there, so you're measuring a small change against a large background. That makes the amount hard to verify and hard to show as additional. They also risk leakage offsite, since activities can shift elsewhere.
+
+    **Cost:** Engineered approaches tend to be expensive. Biological ones are cheaper, but they are lower-quality offsets.
+
+5.  **If captured CO2 is used for enhanced oil recovery, how is this climate-beneficial? Based on your answer, should we encourage more CCS for EOR or not?**
+
+    - **How it helps:** The CO₂ is kept out of the atmosphere, and some of it stays underground in the well. A 2019 Clean Air Task Force report found EOR lowers the CO₂ intensity of oil by 37 (the unit isn't given), because the oil is pushed out with CO₂. EOR is also the only current economic incentive for this work, and it existed before people cared about removing CO₂ from the air.
+
+      **How it hurts:** The captured CO₂ is used to free up more fossil fuel, which then gets burned and releases more CO₂. Almost three quarters of captured CO₂ goes to EOR and only about 25 is stored. The counterargument is that it perpetuates fossil fuel burning and uses taxpayer subsidies to lower the cost of recovering oil.
+
+      **Should we encourage it?** The transcript says there are grounded arguments on both sides. The pro case is that learning by doing could lower costs enough to make permanent storage economical someday. The speaker says it depends on whether that learning happens. If we don't learn much, EOR probably wasn't worth doing. The transcript also notes that cost hasn't dropped in over 40 years of capture, which weakens the pro case.
+
+6.  **What are the different ways that we might remove CO2 from the atmosphere? For each, how is it removed and where is it stored?**
+
+    - **Biological (stored in plants and soil)**
+
+      - **Afforestation and natural solutions:** Plants capture CO₂ through photosynthesis, and it's stored in vegetation.
+
+      - **Agricultural soil carbon:** Biological capture, with the carbon stored in soils.
+
+      - **Peatland and coastal wetland restoration:** Biological capture, with storage in vegetation and soils.
+
+      - **Bio-transformative CDR:** This is the speaker's research. Plants are engineered to make decay-resistant compounds, and when the plants are tilled into soil those compounds persist.
+
+      **Biomass made more durable**
+
+      - **Biomass burial:** Grown biomass is buried underground to slow decay.
+
+      - **Wood products:** Biomass is turned into durable products that sit in the built environment.
+
+      - **Biochar:** Biomass is heated without oxygen into a char that goes back into soil and persists for hundreds or thousands of years.
+
+      - **Bio-oil:** Biomass is converted to concentrated bio-oil and pumped into geological features.
+
+      **Mineral**
+
+      - **Mineral products like cement:** CO₂ is captured through mineral products and stored in the built environment.
+
+      - **Enhanced rock weathering:** This speeds up the rock weathering and chemical changes that absorb CO₂. The transcript doesn't say exactly where the carbon ends up.**Engineered**
+
+      <!-- -->
+
+      - **Direct air capture:** Fans pull air across amines or other compounds that bind CO₂. Heat and pressure then release a pure CO₂ stream. It's stored on land or under the ocean.
+
+      - **BECCS:** Plants capture carbon, and it's captured again during bioethanol production and stored in geological features.
+
+      **Ocean**
+
+      - **Ocean fertilization:** This speeds up plant growth, and some of that carbon sinks to the ocean surface and is stored away from the atmosphere.[Carbon-Removal.pdf+1]{.underline}
+
+      - **Sinking biomass:** Biomass is grown and sunk to the bottom of the ocean, where it won't decompose.
+
+      - **Alkalinity enhancement:** This makes the ocean more alkaline so it absorbs more CO₂.
+
+7.  **What are the geological storage options for captured CO2? Which are best? Which are used now?**
+
+    - **Options**
+
+      - Depleted oil and gas reserves.
+
+      - Oil wells, where CO₂ is injected for enhanced oil recovery.
+
+      - Deep, salty water-filled reservoir rocks.
+
+      - Deep, unminable coal seams, including CO₂ used to enhance coalbed methane and natural gas recovery.
+
+      - Basalt and saline aquifers.
+
+      **Which are best:** The transcript doesn't rank them. It says CO₂ is stabilized longest, thousands to tens of thousands of years, if it mineralizes in the right rock. It also names leakage risks for oil-recovery wells and shallower layers, and reports that leakage rates may be larger than expected.
+
+      **Which are used now:** Mostly EOR. Almost three quarters of captured CO₂ goes to EOR, and only about 25 is stored underground. Existing pipelines already carry CO₂ from natural underground reservoirs to Texas oil fields.
+
+8.  **What makes some approaches to CDR more attractive than others? Give examples and back your answer with data.**
+
+    - An approach is more attractive if it's durable, can scale up fast, is low cost, and has modest side effects. Quality also depends on whether the carbon is additional and verifiable. Most approaches trade cost against quality.
+
+      **Engineered approaches: high quality, high cost**
+
+      - Direct air capture, mineralization, and making products last thousands to tens of thousands of years.
+
+      - The CO₂ flow is measured, and the land impact is small.
+
+      - They are expensive, though, and tiny so far. All advanced-stage direct air capture projects together would capture only 5.5 million tons, against about 40 gigatons of annual emissions.
+
+      **Biological approaches: cheap, lower quality**
+
+      - Forests and soils are the most ready to use, with large potential. Land use change already removes about 2.2 billion tons of CO₂ per year.
+
+      - One estimate puts land potential at 286 gigatons, split 78 from forest management and 22 from soil (units aren't labeled).
+
+      - They're hard to verify because you're measuring a small change against a large background. They can leak offsite, and the carbon may last only decades.
+
+      - Afforestation also raises land competition with food production.
+
+      **Middle options:** Biochar and ocean storage are moderate in both quality and cost. Biochar persists for hundreds to thousands of years. Ocean approaches have medium to medium-high environmental risk, and our knowledge of them is low to medium.[Carbon-Removal.pdf+1]{.underline}
+
+      **The goal:** The speaker's bio-transformative approach aims for the "sweet spot" of durable, cost-effective, and scalable.
+
+9.  **From a carbon cycle perspective, explain how BECCS is a carbon-negative source of liquid fuel.**
+
+    - **Uptake:** Plants pull CO₂ out of the air through photosynthesis as they grow.
+
+    - **Capture:** When that biomass is converted into bioethanol, the process creates a high-concentration CO₂ stream, which is captured.
+
+    - **Storage:** The captured CO₂ is stored in geological features.
+
+    - **Fuel:** The bioethanol is a liquid fuel.
+
+    Burning the fuel releases carbon that the plants took from the air recently. That is a loop, not a new addition to the atmosphere. Meanwhile, the CO₂ captured during production goes underground instead of back to the air. Overall, more CO₂ leaves the atmosphere than the fuel puts back, so it's carbon-negative.
+
+10. **Where will the land come from for BECCS? What are the costs? Can we afford to allocate enough land?**
+
+    - **Where the land comes from:** The transcript doesn't say. It asks how one would find enough land to make something like BECCS worth doing. It adds that land can't be unrealistically reallocated, such as reforesting the entire US Midwest, because that land is needed for food production.
+
+    - **Costs:** No BECCS cost figures are given. It does say land-based CDR trade-offs include competition with food production and food security. In general, biological approaches are cheaper but lower quality, while geological ones are pricier .
+
+    - **Can we afford enough land?** The transcript doesn't settle this. A land-carbon study that accounted for food production put total land potential at 286 gigatons, mostly from forest management and soil practices.
+
+11. **What is climate intervention? Describe different approaches to climate intervention and their associated risks/benefits?**
+
+    - Climate intervention is the deliberate, very large-scale manipulation of the planetary environment to counteract human-caused climate change . It comes in two forms, carbon dioxide removal and solar radiation modification. The speaker prefers "intervention" over "geoengineering" because engineering implies a level of control that's unrealistic for the climate syst
+
+      **Carbon dioxide removal**
+
+      - **Approaches:** Forests, soil carbon, and biochar, which are natural sinks. Also direct air capture, BECCS, and ocean methods such as fertilizing the ocean to boost plant growth.
+
+      - **Benefits:** It removes CO₂, so it helps solve the problem itself. Net zero requires it, because some sectors are hard to decarbonize, such as industry, long-distance transport, and agriculture.
+
+      - **Risks:** Land is a trade-off, because planting trees can compete with food production. Ocean methods are rated medium to medium-high for environmental risk, and our knowledge of them is low to medium. Monitoring and verification costs are also significant.
+
+      Solar radiation modification
+
+      - **Land albedo:** Painting roofs and roads white, or planting brighter crops. It's hard to make worthwhile at global scale, because you'd have to keep repainting and the costs and impacts are unclear.
+
+      - **Cirrus cloud thinning:** Reducing wispy clouds so more heat escapes.
+
+      - **Marine cloud brightening:** Spraying fine salt water into low ocean clouds to brighten them.
+
+      - **Stratospheric aerosol injection:** Putting reflective particles high in the atmosphere, mimicking a volcanic eruption. After Pinatubo in 1991, global temperatures cooled for about 12 to 18 months.
+
+      **Benefits:** Model simulations show stratospheric injection could keep global temperatures steady and avoid many increases in temperature extremes. It's also not that expensive relative to climate damages. A fleet of high-altitude aircraft is estimated to be about a decade away if a concerted effort were made.
+
+      **Risks:**
+
+      - It doesn't remove CO₂.
+
+      - It does nothing for ocean acidification.
+
+      - It wouldn't perfectly restore past climate, and regional rainfall would still change. One concern is enhanced drying of the Amazon.
+
+      - It could slightly reduce solar panel efficacy, though studies suggest the effect is small.
+
+      - The ethical and political questions are large, such as who gets to set the global thermostat.
+
+      - Unilateral deployment is possible as people suffer climate impacts.
+
+      **Overall stance**
+
+      The speaker says we're nowhere close to being able to implement solar intervention responsibly. The National Academies and UNEP recommend research and international assessment, not deployment. A common objection is moral hazard, the worry that it weakens the push to cut emissions.
+
+12. **Is climate intervention feasible?**
+
+    - It depends on which kind. Carbon removal works in principle but is nowhere near the scale needed, and solar intervention may be technically doable but isn't ready to use.
+
+      **Carbon removal**
+
+      - The needed scale is up to 10 gigatons of CO₂ per year or more. Current removal is about 2.2 billion tons per year, almost all from land use.
+
+      - All the advanced direct air capture projects together would capture only 5.5 million tons, against about 40 gigatons of emissions.
+
+      - Even so, the speaker says CDR has to be part of the solution.
+
+      **Solar intervention**
+
+      - The technology isn't thought to be that hard. A high-altitude aircraft fleet is estimated at about a decade away with a concerted effort.
+
+      - It couldn't be done quickly. The speaker doesn't think we could deploy stratospheric aerosol injection on a short timescale, such as after a big heat wave next year.
+
+      - The speaker says we're nowhere close to being able to implement it responsibly, because of the huge uncertainty about risks and benefits.
 
 13. What do we need to know (that we don’t already) before we can evaluate the risk of climate intervention? How can we do that?
 
-14. How does the potential of climate intervention complicate emission reduction negotiations?
+    - **What we still need to know**
 
-15. If you were charged with making a decision about a CDR, CCS, or climate intervention technology to invest in, which would you choose? Why?
+      - **Basic feasibility and risk:** How feasible and effective each approach is, and what its risks and benefits are, all measured against the risks of climate change itself.
+
+      - **Design details for aerosol injection:** Whether sulfur dioxide is the right material, what level of the stratosphere to use, what the regional impacts would be, and whether injections can be designed to minimize harm.
+
+      - **Ocean CDR:** Knowledge is rated low to medium, and environmental risk medium to medium-high.
+
+      - **CDR at scale:** The environmental impacts, plus how to monitor and verify the results.
+
+      - **Non-physical questions:** Governance, ethics, and social license, meaning public permission.
+
+      **How to find out**
+
+      - **Research first:** A 2021 National Academies study reached a consensus that research is important. The point is to let science guide policy.
+
+      - **Transdisciplinary:** The program should cover governance, ethics, and law, not only physical climate science.
+
+      - **Knowledge, not deployment:** The focus should be policy-relevant knowledge rather than advancing the path to deployment.
+
+      - **International assessment:** UNEP's 2023 report "One Atmosphere" called for one. The European Commission and the US White House have backed multilateral cooperation, possibly through the World Climate Research Programme.
+
+      - **Funding:** Research has been funded mostly by philanthropy in an ad hoc way. NASA, NOAA, and NSF funding is beginning but modest.
+
+14. **How does the potential of climate intervention complicate emission reduction negotiations?**
+
+    - **Moral hazard:** If we think we can engineer our way out, it could reduce the incentive to cut emissions. The same argument was made about adaptation in 1990 and later about CDR, and now solar geoengineering is in that space.
+
+    <!-- -->
+
+    - **Shaky starting point:** If every nation did what it has pledged, warming would still reach about 3 °C by 2100. Intervention gives countries another reason to delay.
+
+    - **Control and fairness:** Who gets to set the global thermostat is an open ethical and political question. Stratospheric injection also leaves regional changes, such as Amazon drying.
+
+    - **Unilateral action:** As people suffer climate impacts, countries might deploy on their own. The Global South faces the greatest impacts, and responsibility for helping poorer countries is already a major point at the COP climate talks.
+
+    - **Not a substitute:** Solar intervention doesn't remove CO₂ or fix ocean acidification, so it can't replace emission cuts.
+
+15. **If you were charged with making a decision about a CDR, CCS, or climate intervention technology to invest in, which would you choose? Why?**
+
+    - I'd invest in biochar, a form of CDR.
+
+      - **It works today:** Biochar is already the largest contributor among the newer removal methods, ahead of BECCS.
+
+      - **It balances quality and cost:** The transcript rates it moderate on both. It's cheaper than direct air capture and more durable than most biological options.
+
+      - **It lasts:** Biochar returned to soil persists for hundreds to thousands of years.
+
+      - **It fits CDR's rules:** It's deliberate, and the carbon comes from plants that took it from the air.
+
+      **Weak spot:** Biochar can be hard to document, so I'd tie any investment to solid measurement and verification.
+
+      I'd rank CCS for EOR last, since most captured CO₂ goes to oil recovery and costs haven't dropped in over 40 years. I'd rank solar intervention last as an investment for now, since the speaker says we're nowhere close to responsible deployment.
