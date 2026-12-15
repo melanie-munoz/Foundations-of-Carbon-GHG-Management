@@ -1,0 +1,69 @@
+---
+title: "6. Agriculture Sector"
+---
+
+## Reflection Questions
+
+#### **Short Answer Questions**
+
+1.  Which countries are the big ag emitters?
+
+2.  For which countries do agricultural emissions comprise a large fraction of total emissions?
+
+3.  Why is most of the N in the atmosphere considered unreactive? What form is it in?
+
+4.  Why is it difficult to make unreactive N reactive?
+
+5.  Can we ever eliminate N~2~O emissions?
+
+6.  What happens to the N~2~O we emit?
+
+7.  What’s the GWP of N~2~O? How important is it in terms of radiative forcing?
+
+8.  What fraction of livestock are raised on pasture? How does this affect strategies to reduce CH~4~emissions from enteric fermentation?
+
+#### **Long Answer Questions**
+
+1.  What are the largest sources of GHG emissions from agriculture?
+
+2.  Why is AFOLU often lumped together with agricultural GHG emissions? What’s the impact of this?
+
+3.  Which emissions outside of the agricultural sector (from national inventories framework) ought to be included when accounting for food systems emissions?
+
+4.  Do you think on-farm emissions due to biofuel production should be part of agricultural or energy emissions? What about biomass for charcoal? Can you argue the other side? Frame this answer thinking about national inventories versus a system based approach.
+
+5.  What processes make inert N reactive (natural and anthropogenic)?
+
+6.  Why do we transform so much N? Is this a good thing?
+
+7.  What can happen to reactive N once it’s released to the environment? Explain how reactive N contributed to producing the toast you ate for breakfast. The bacon?
+
+8.  Would you expect N use efficiency and N~2~O intensity of crop production to have increased or decreased over time? Why?
+
+9.  Why are some countries more efficient at using N to produce products than others?
+
+10. What are the biggest sources of N~2~O? What might we do to reduce them?
+
+11. What types of organisms produce N~2~O? Why do they do it?
+
+12. Do you think N~2~O emissions will be greater 20 years from now? Do you think we’ll use N more efficiently?
+
+13. How much effort should we focus on reducing N~2~O emissions?
+
+14. Is grass-fed beef better or worse from a GHG emissions perspective? Explain.
+
+15. If you were a venture capitalist focused on climate solutions and interested in reducing ruminant CH~4~ emissions, which technology would pique your interest the most? Why?
+
+16. Compare food loss and waste in developed countries with same in developing countries. What do these differences imply for potential solutions?
+
+17. Explain how reducing food loss and waste reduces GHG emissions.
+
+18. Are there arguments against reducing food loss and waste?
+
+19. Soil is the largest carbon reservoir in the terrestrial biosphere. How is carbon stored in agricultural soils, and in what forms does it occur?
+
+20. How much effort should we put into storing C in agricultural soils?
+
+21. If you were charged with developing a carbon offset portfolio for your employer to reach net-zero, what fraction of your portfolio would be comprised of agricultural soil carbon offsets? What features would you look for in your purchases?
+
+22. Describe the measurements, data, and processes behind deriving N~2~O emission factors (N~2~O/unit N in fertilizer). Given what you’ve learned about calculating N~2~O emission factors, how do you think CH~4~ emission factors (CH~4~ emissions/animal) are derived?

@@ -1,0 +1,140 @@
+---
+title: "2. Accounting Frameworks"
+format: html
+---
+
+In this section, you will learn about different types of accounting, ways to measure emissions, and how to use activity data and emission factors to estimate emissions. You will also learn about major drivers of CO2 emissions and how nations are working together to reduce emissions.
+
+## 2.1 GHG Accounting Frameworks
+
+### Estimating Emissions
+
+Estimating emissions is one of the most common ways to measure greenhouse gas emissions. To estimate emissions, we typically use of two types of data: activity data and emission factors. Activity data is multiplied by an emission factor to calculate estimated emissions.
+
+$$
+\text{Emissions} = \text{Activity Data} \times \text{Emission Factor}
+$$
+
+**Activity Data:**
+
+Activity data is the measured amount of an activity that results in greenhouse gas emissions.
+
+- For example, burning gasoline results in greenhouse gas emissions. The measured amount would be in gallons, so gallons of gasoline burned would be the activity data used to calculate emissions.
+
+- Using electricity is another activity that results in greenhouse gas emissions. The measured amount could be in kilowatt-hours (kWh), so kilowatt-hours of electricity used would be the activity data used to calculate emissions.
+
+- Cattle contribute to greenhouse gas emissions by releasing methane. They could be measured in number of cows, so number of cows would be the activity data used to calculate emissions.
+
+- Applying nitrogen fertilizer to soil can also lead to nitrous oxide emissions. Nitrogen fertilizer can be measured in kilograms of applied fertilizer. In this case, kilograms of applied fertilizer would be the activity data.
+
+#### **Emission Factors:**
+
+We now know what activity data is and that it is multiplied by an emission factor to estimate emissions. But what is an emission factor, and why do we use one?
+
+It’s time consuming and ineffective to directly measure the amount of carbon that is emitted by every greenhouse gas emitting activity. To effectively calculate estimated emissions, scientists measure the emissions from an activity many times, work out the typical amount per unit, and publish that average. The emission factor is that average, so it lets you estimate emissions from a simple count.
+
+- For example, the EPA published an emission factor of 8.78 kg CO2 per gallon of motor gasoline, meaning each gallon burned emits about 8.78 kg of CO2.
+
+::: callout-note
+## Reflection Question
+
+- What are activity data? What are emission factors? Give a few examples of each and how they’re used when conducting a GHG inventory.
+:::
+
+### Who does Carbon Accounting?
+
+Anyone who wants to understand or reduce emissions can do carbon accounting. This includes:
+
+- **Governments:** national governments, states, counties, and municipalities
+
+- **Organizations:** businesses, nonprofits, and universities
+
+- **Individuals**
+
+#### **Individual Carbon Accounting:**
+
+Individual carbon accounting is the practice of estimating your own personal carbon footprint, which is the amount of greenhouse gases released by your everyday choices. It is not a common practice, and no one is required to report it.
+
+Tools like the [U.S. EPA Carbon Footprint Calculator](https://www.epa.gov/ghgemissions/carbon-footprint-calculator) and [The Nature Conservancy Carbon Footprint Calculator](https://www.nature.org/en-us/get-involved/how-to-help/carbon-footprint-calculator/) estimate your emissions from your lifestyle choices, such as how you travel, what you eat, and how you power your home.
+
+As we learned earlier, these tools estimate emissions using two pieces of information:
+
+- **Activity data:** what you do, such as miles driven or kilowatt-hours of electricity used.
+
+- **Emission factors:** how much greenhouse gases are released per unit of that activity.
+
+Calculators don’t all ask the same questions, and they don’t all use the same emission factors, even for the same activity. Two calculators can give the same person different results.
+
+A personal carbon footprint also reflects conditions outside a person’s control, such as how their electricity is generated, whether public transit is available, and how the goods they buy are produced. These emissions are released by power plants, transit systems, and manufacturers, so organizations and governments are the ones that measure and report them.
+
+A personal footprint assigns a share of the same emissions to individuals, so adding personal footprints to organizational or national totals could count some emissions twice.
+
+::: callout-note
+## Reflection Question
+
+- Would an emission reduction policy based on reducing individuals’ emissions be effective? Why/not? What would a policy based on individuals’ emissions fail to account for?
+:::
+
+## Entity Level Accounting I
+
+- What’s the difference between scope1, scope2, and scope3 emissions? Which count when conducting an inventory? Why? Can you give an example that justifies these different scopes.
+
+- Which emissions does CSU account for in our inventory? Which aren’t included and why not?
+
+## Entity Level Accounting II
+
+- What kind of activities is permanence relevant to?
+
+- What is net-zero? Why not just ‘zero’?
+
+- What is additionality and why is it important? What are some examples of additionality tests?
+
+- What is leakage? Why is it called that? Is leakage just a problem for land use/C sequestration? Why/why not? What are the challenges to quantifying leakage?
+
+- How can project boundaries be defined differently? Is one way more complete than another?
+
+- Did you purchase C offsets to offset your personal emissions? Why/not? How would you go about deciding which offsets to buy (for yourself or your future employer)?
+
+## Global C Cycle
+
+- What happens to plant leaves after they die?
+
+- What is the biggest source of CO2 to the atmosphere?
+
+- When we burn fossil fuels, are we oxidizing them or reducing them?
+
+  Long Answer Questions
+
+- Why do we see within-year oscillations in atmospheric CO2 concentration in Mauna Loa?
+
+- Why do plants photosynthesize?
+
+- Which reservoirs contain most of the carbon? About how much?
+
+- Is the land a net source or sink of carbon? What makes it so?
+
+- Where might the CO2 we emit from burning fossil fuels end up? How long will it stay there?
+
+- How might a C atom that was emitted as CO2 in Julius Cesar’s last breath get into your body?
+
+- Why might the balance of CO2 sources/sinks fluctuate from one year to the next?
+
+- Why do organisms reduce compounds?
+
+- Why do organisms oxidize compounds – what do they get from going this?
+
+- Why do reduction/oxidation reactions come in pairs? 
+
+- How is fire different from respiration?
+
+- What are the important feedbacks in the climate system? Why should we be concerned about them?
+
+- What’s a negative feedback? Why do we call it that? What are some other names for this type of feedback? What are some examples? What about same for a positive feedback?
+
+- What are the timescales for the various climate and C-cycle feedbacks? (do they happen immediately? How long might they persist?
+
+## Resources
+
+Greenhouse Gas Protocol. (2013). *Technical guidance for calculating Scope 3 emissions (version 1.0): Supplement to the Corporate Value Chain (Scope 3) Accounting & Reporting Standard*. World Resources Institute & World Business Council for Sustainable Development. [https://ghgprotocol.org/sites/default/files/standards/Scope3_Calculation_Guidance_0.pdf](#0){.uri}
+
+U.S. Environmental Protection Agency. (2025). *Emission factors for greenhouse gas inventories*. [https://www.epa.gov/system/files/documents/2025-01/ghg-emission-factors-hub-2025.pdf](#0){.uri}

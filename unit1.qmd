@@ -1,0 +1,259 @@
+---
+title: "1. International Policies"
+---
+
+## 1.1 The Keeling Curve
+
+[![The Keeling Curve (National Geographic, 2022)](images/scripps-keeling-curve.jpg){fig-align="center"}](National%20Geographic%20Society.%20(2022,%20December%2015).%20The%20keeling%20curve%20%7C%20National%20Geographic%20Society.%20Education.Nationalgeographic.Org.%20https://education.nationalgeographic.org/resource/keeling-curve/)
+
+The Keeling Curve is a graph showing the continuous measurement of atmospheric carbon dioxide (CO₂) concentrations collected at the Mauna Loa Observatory in Hawaii since 1958. Named after scientist Charles David Keeling, it is the world's longest unbroken record of atmospheric CO₂ and provided the first clear evidence of steadily rising greenhouse gas levels from burning fossil fuels.
+
+This data helped push climate change into international scientific and policy assessments that led to the creation of the Intergovernmental Panel on Climate Change (IPCC) in 1988.
+
+## 1.2 The IPCC
+
+In 1988, the World Meteorological Organization and the UN Environment Programme established an organization called the IPCC.
+
+The IPCC stands for the Intergovernmental Panel on Climate Change. It's made up of thousands of scientists tasked with compiling everything we know about the Earth's climate, climate change, and how to mitigate and adapt.
+
+Since their establishment, they've released 6 comprehensive reports. The IPCC takes thousands of peer-reviewed research articles and condenses them into detailed summaries.
+
+IPCC reports are key inputs for climate change negotiations. One tool the IPCC has relied on to make sense of emissions is the Kaya Identity, which was presented to an IPCC working group in 1990 and later used to build the IPCC's future emissions scenarios .
+
+## 1.3 The Kaya Identity
+
+To understand what drives emissions, scientists use the Kaya Identity. It's a formula that breaks down total human carbon dioxide (CO₂) emissions into four major driving forces: population, GDP per capita, energy intensity, and carbon intensity.
+
+$$
+\text{CO₂ Emissions} = \text{Population} \times \frac{\text{GDP}}{\text{Person}} \times \frac{\text{Energy}}{\text{GDP}} \times \frac{\text{CO₂}}{\text{Energy}}
+$$
+
+It is important to note that this is not how we calculate CO₂ emissions. This is how we understand the drivers of emissions.
+
+The Kaya identity has four key elements, and multiplying them gives total CO₂ emissions.
+
+1.  Population
+
+2.  Affluence
+
+3.  Energy Intensity
+
+4.  GHG Intensity of Energy
+
+**Population:** refers to number of people. Data has shown that there is a positive relationship between population and CO₂ emissions. This means that as population grows, emissions rise as well.
+
+**Affluence:** refers to GDP per person and is a measure of wealth. Data has shown that there is a positive relationship between GDP and CO₂ emissions. This means that as people grow wealthier, CO₂ emissions tend to increase.
+
+**Energy Intensity of the economy**: refers to how much energy it takes to produce each unit of GDP. Data has shown that there is a positive relationship between energy use and GDP per person. This means that as energy use grows, wealth tends to grow too.
+
+**GHG Intensity of Energy:** refers to the carbon dioxide emitted per unit of energy consumed. Data has shown that there is a positive relationship between energy use and CO₂ emissions per person. This means that as energy use grows, emissions tend to rise.
+
+::: callout-note
+## Reflection Question
+
+- What are the key elements of the Kaya Identity?
+:::
+
+## 1.4 The UNFCCC
+
+While the IPCC is focused on compiling and reporting knowledge about climate science, the United Nations Framework Convention on Climate Change (UNFCCC) is about how we put that knowledge into action as an international community.
+
+In 1992, the Rio Earth Summit, a major United Nations conference, brought together representatives from countries around the world to discuss a plan of action to minimize negative human impact on the environment. One result was a document called the UNFCCC.
+
+The UNFCCC is a global treaty for coordinating international responses to climate change. It was signed in 1992 by 154 countries and the EU. It aims to prevent "dangerous human-induced interference with the climate system", while "allowing ecosystems to adapt", "ensuring that food production is not threatened" and allowing "economic development to proceed." It entered into force in 1994.
+
+The UNFCC has been focusing on two main pathways: mitigation and adaptation. Countries have common but differentiated responsibility and respective capabilities.
+
+### Common But Differentiated Responsibilities (CBDR)
+
+Under the UNFCCC, countries are split by responsibility and capacity, and Kyoto carried that split forward.
+
+Climate change is a problem every country and person shares, but countries differ in health, wealth, and historic emissions, so their responsibilities differ. Some countries are extremely poor and have very low emissions, and forcing them to cut by the same proportion as a wealthy country wouldn't be fair.
+
+The treaty divided countries based on their 1992 economic status and historical responsibilities:
+
+- **Annex I:** these are the industrialized countries that were OECD members in 1992, plus countries with economies in transition. Annex I countries include: The United States, UK, Japan, Russia, the Baltic States, and several Central and Eastern European states.
+
+- **Non-Annex I:** these are mostly developing countries, and some are recognized as especially vulnerable to climate impacts.
+
+### Conference of Parties (COP)
+
+Every year, members of the signing countries meet for a Conference of the Parties, or COP. The COP meets to discuss progress and new approaches to tackling climate change.
+
+The Parties are the countries (plus the EU) that have formally joined the treaty. There are 198 today, and all are represented at the COP. They're the ones who negotiate and make the decisions. Others attend too, such as NGOs, cities, businesses, and UN groups. They're observers, so they can share input but don't get a vote. Scientists, including the IPCC, inform the process but aren't Parties.
+
+Decisions are made by consensus, meaning no Party openly objects, rather than by voting.
+
+::: callout-note
+## Reflection Question
+
+- What is CoP? Who are the “P” in COP? (not what the P is, but who they are)
+:::
+
+### Market-based Instruments
+
+Market-based instruments are policies that use prices and trading, like a carbon tax or cap and trade, instead of telling each emitter exactly what to do.
+
+The UNFCCC framework favors them because they cut emissions more cheaply. Some countries and businesses can reduce emissions easily and others can't. Trading lets the easy cuts happen first, so you get "faster, cheaper emission reductions".
+
+::: callout-note
+## Reflection Question
+
+- Why does the UNFCCC emphasize “market-based instruments”? What does that even mean?
+:::
+
+### Why the UNFCCC Matters
+
+Many of the rules and policies of carbon accounting that we follow today were established under the UNFCCC. Industrialized countries have to submit yearly greenhouse gas inventories (a record of how much they emit), and the COP reviews them to see how much progress is being made.
+
+The UNFCCC is the "master agreement" behind two later agreements. The Kyoto Protocol (1997) set binding emission targets for industrialized countries . The Paris Agreement (2015) brought in nearly all countries and set a goal of keeping warming well below 2°C, aiming for 1.5°C.
+
+::: callout-note
+## Reflection Questions
+
+- How do we know if we’ve been successful in “protecting the climate system?”
+
+- Is the Kyoto Protocol part of the UNFCCC or vice-versa? What about the IPCC?
+:::
+
+## 1.5 The Kyoto Protocol
+
+One of the first major agreements to emerge from the Conference of the Parties (COP) was the Kyoto Protocol, adopted in 1997 at a meeting in Kyoto, Japan. It is an instrument under the UNFCCC and entered into force in 2005, once enough countries had ratified it. Its main goal was to cut greenhouse gas emissions to 5% below 1990 levels in 2008–2012. Countries that ratified the Protocol were legally committed to reducing emissions by a set amount within specific time frames. If they didn't meet their targets, they could be penalized.
+
+### **Key Characteristics**
+
+1.  **Split Responsibilities** (as agreed in UNFCCC):
+
+    - Annex 1: countries with obligations to take measures to mitigate the effects of climate change. (Australia, EU, Canada, France, Japan, New Zealand, Norway, Switzerland, Turkey, UK, USA)
+
+    - Non-Annex: other countries (China, India, Brazil, South Africa, etc.)
+
+2.  **Followed the idea of "*common but differentiated responsibilities*"**.
+
+3.  **Lists ways to fight increasing GHG's** (Article 2.1a):
+
+    - Enhance energy efficiency, protect and enhance carbon sinks, promote sustainable agriculture, renewable energy, phase out market imperfections and incentives for "bad practices", limit emissions from the transportation sector, limit methane emissions from waste management.
+
+4.  **Calls for cutting GHG's from aviation** (Article 2.2).
+
+5.  Advises against wider impacts and adverse effects:
+
+    - Greenhouse gas, other environmental, social, economic.
+
+6.  **Set Goal for Annex I countries: GHG reductions by at least 5% below 1990 levels by 2008-2012** (Article 3.1).
+
+7.  **Defined 1990 Baseline** (Article 3.3):
+
+    - Instructed countries to consider reductions in sources and removals by sinks. (Due to direct, human-induced land use change and forestry).
+
+8.  **Included Articles related to Accounting:**
+
+    - Every country must supply their level or 'carbon stocks' in 1990 to asses change (3.4)
+
+    - Australia clause (3.7)
+
+    - All countries will have in place at least by 2008 a national system for measuring GHG emission change
+
+    - All info reviewed by expert, independent teams
+
+9.  **Flexibility Mechanisms**
+
+    - Joint Implementation: countries can work together and jointly present as a block (EU).
+
+    - Clean Development Mechanism: Annex I countries can help achieve sustainable development and limit GHG emissions. Must be voluntary and real (measurable, long-term). Additional resources can be claimed against their own targets.
+
+    - Emissions Trading: countries can trade emission units.
+
+#### **Targets & Counting:**
+
+Targets weren’t the same for every Annex I country.
+
+- Eastern Bloc countries had an 8% cut.
+
+- The US was assigned 7% (though it never ratified).
+
+- Russia, Ukraine, and New Zealand only had to hold emissions steady.
+
+- Norway, Australia, and Iceland negotiated increases because of planned projects or land use change.
+
+Countries could also count carbon removed by sinks (forests and soils), but only from human-induced land use change and forestry. Each country had to report its emissions in a national inventory, which expert teams reviewed.
+
+::: callout-note
+## Reflection Questions
+
+- What are the key characteristics of the Kyoto Protocol?
+
+- Why are countries split into Annex I and non-Annex I countries? Why “non-Annex I”? Which countries are not obligated to reduce emissions under the Kyoto Protocol? Why?
+:::
+
+### Metrics for Evaluation
+
+- **Was it ratified, and by whom?** It was ratified, but the US, the largest emitter at the time, never ratified, so the lecturer calls it "not fully successful" on this measure. Canada later withdrew.
+- **Did emissions fall 5% below 1990 levels in 2008–2012?** No. Global CO₂ and all-greenhouse-gas emissions kept rising through the first compliance period and sat well above 1990 levels. It is clearly not successful here.
+- **Did individual countries meet their targets?** This was a mixed bag. Some countries beat their targets, others were off target, and Canada was far enough off that it withdrew.
+- **How did countries meet their targets?** This adjusts metric 3. Some reductions came from the collapse of Eastern Bloc economies, and some from buying offsets abroad. This makes the result more of a fail.
+- **Did it encourage cooperation?** Jury is still out.
+
+::: callout-note
+## Reflection Question
+
+- What metrics are most appropriate for evaluating whether Kyoto has been successful?
+:::
+
+### Strengths of the Kyoto Protocol
+
+- **It built accounting and inventory rules that still last.** The rules for national inventories are fundamentally unchanged. A lot of data on inventories came out of the process. This was seen as a success.
+
+- **It set policy precedents.** These include target setting, baselines, and emission reduction goals. Its production-based accounting system is still the standard for national inventories, and for other inventories too.
+
+- **It embedded common but differentiated responsibilities.** The idea of goals that are different but fair persists.
+
+- **It popularized cap and trade.** The idea of capping emissions and letting capped parties trade, so the market finds the cheapest cuts, lives on in systems like California's.
+
+- **It was coincident with a lot of learning.** Markets were developed and people discovered ways to reduce emissions.
+
+- **It fostered some collaboration**, mostly around accounting rules and procedures.
+
+### Weaknesses of the Kyoto Protocol
+
+- **Global emissions didn't fall.** CO₂ emissions kept rising through the first compliance period, and the lecturer says growth may have accelerated after the Protocol was agreed.
+
+- **Most Annex I countries didn't cut meaningfully.** Results were a mixed bag. Some countries were way off target, and Canada withdrew before the compliance period.
+
+- **Some "successes" were not real reductions.** Eastern Bloc countries met their targets partly because their economies collapsed. Some European countries stayed on target only by buying offsets from other countries.
+
+- **The biggest emitter wasn't on board.** The US never ratified, and big emitters like China and India had no obligations.
+
+- **The goals themselves may have been set poorly.** The "inability to achieve or maybe properly set emission reduction goals".
+
+- **Cooperation is unclear.** The jury is still out on whether it encouraged cooperation.
+
+::: callout-note
+## Reflection Question
+
+- What are the strengths of the Kyoto Protocol? What are it’s weaknesses?
+- Why didn’t the US agree to the Kyoto Protocol?
+- What is meant by “shared but differentiated responsibilities”? Why is this part of Kyoto?
+- What are the “flexibility mechanisms” within Kyoto? What’s the rationale for including them? Excluding them?
+- Was the Kyoto Protocol successful or not? What evidence would you use to back that claim?
+- Would emission outsourcing have happened without Kyoto? Did Kyoto accelerate it?
+- What is emission outsourcing? Is it a problem? How much has it contributed to purported emission reductions? How can it be quantified and controlled?
+:::
+
+## 1.6 The Paris Agreement
+
+At a later Conference of Parties (COP), the Paris Agreement was drafted with the goal to reduce climate warmings to well below 2 degrees celcius. And the UNFCCC had learned from their mistakes the first time around.
+
+While the Kyoto Protocol had been legally binding, the Paris Agreement was voluntary. The idea was that each country would draft a plan outlining how they would reduce emissions. Then, peer pressure from other members would help everyone stick to those commitments.
+
+## Resources
+
+IPCC. (2024). *About the IPCC*. Ipcc.Ch; IPCC. <https://www.ipcc.ch/about/>
+
+National Geographic Society. (2022, December 15). *The keeling curve \| National Geographic Society*. Education.Nationalgeographic.Org. <https://education.nationalgeographic.org/resource/keeling-curve/>
+
+Our World in Data. (n.d.). *Kaya identity: Drivers of CO₂ emissions*. Our World in Data. Retrieved December 9, 2026. <https://ourworldindata.org/grapher/kaya-identity-co2>
+
+United Nations Framework Convention on Climate Change Secretariat. (1992, May 9). *United Nations framework convention on climate change (UNFCCC)*. United Nations Framework Convention on Climate Change (UNFCCC). <https://unfccc.int/process-and-meetings/united-nations-framework-convention-on-climate-change>
+
+United Nations framework convention on climate change (UNFCCC) and climate, peace and security \| climate security mechanism. (2024, November 15). Climate Security Mechanism. <https://www.un.org/climatesecuritymechanism/en/united-nations-framework-convention-climate-change-unfccc-and-climate-peace-and-security>

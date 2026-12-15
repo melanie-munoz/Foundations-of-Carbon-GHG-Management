@@ -1,0 +1,476 @@
+---
+title: "3. Energy Sector"
+---
+
+Energy is a central topic for any discussion about sustainability and climate change. Energy use permeates every aspect of our everyday lives, from the electricity that powers our homes to the fuel that powers our transportation systems. It is crucial to have an understanding of the forms and sources of energy, how they're harnessed and used, and their broader impacts, including greenhouse gas emissions
+
+## 3.1 Energy
+
+#### Sources of Energy
+
+1.  Solar
+
+2.  Biomass
+
+3.  Geothermal
+
+4.  Coal
+
+5.  Hydro-power
+
+6.  Petroleum (Oil)
+
+7.  Natural Gas
+
+8.  Wind
+
+9.  Nuclear
+
+## 3.2 Coal
+
+Coals primary use is electricity generation. The way that we use coal to generate electricity is pretty inefficient. Only about a third of the energy that is embodied in coal actually makes it into useful energy services. The rest is rejected energy: heat, vibration, and noise.
+
+Process
+
+1.  Coal enters the plant where it is crushed or pulverized
+2.  Goes into a boiler where it's burned (releasing energy)
+
+## 3.3 Petroleaum (Oil)
+
+## 3.4 Natural Gas
+
+## 3.5 Carbon-Free Electricity
+
+## 3.6 Methane
+
+## 3.7 GWP & Short-lived Pollutants
+
+## 3.8 Energy Transitions
+
+## Reflection Questions
+
+#### **Short Answer Questions**
+
+1.  **What are the primary sources of energy?**
+
+    1.  Solar
+
+    2.  Biomass
+
+    3.  Geothermal
+
+    4.  Coal
+
+    5.  Hydro-power
+
+    6.  Petroleum (Oil)
+
+    7.  Natural Gas
+
+    8.  Wind
+
+    9.  Nuclear
+
+2.  **Is a gigawatt a measure of energy? Is 1 gigawatt a lot or a little? What is an everyday equivalent of that amount of energy?**
+
+    - No, it's a measure of power, which is how fast energy is made or used at the moment.
+
+    - Energy is power multiplied by time, so it's measured in units like gigawatt-hours.
+
+    - One GW is 1,000,000,000 watts or 1,000 megawatts. It is a lot and roughly the output of one large power plant. One GW is often said to power about 750,000 average US homes.
+
+3.  What is a quad? How many quads of energy does the US use annually?
+
+    - **What is a quad?** A quad is a quadrillion British thermal units (BTUs). A BTU is an old-fashioned measure of heat. It's the heat needed to raise a small volume of water, which your lecturer thinks is a pound, by one degree Fahrenheit. It's also about the energy in one match.
+
+    - **How many quads does the US use each year?** About 100 quads. The lecturer calls it a nice round number that has been stable for years. It was about 100.3 in 2022 and about 100.6 in 2023, and the lecturer wants you to remember "100 quads."
+
+4.  **What are the three main types of fossil fuels? Which does the US use the most?**
+
+    - Coal, oil (petroleum), and natural gas. Together they supply about 75% of energy use in the US and the world.
+
+    - **Which does the US use most?** Oil, with natural gas close behind.
+
+5.  **What is coal used for?**
+
+    - Coal is used almost entirely to generate electricity
+
+6.  **What’s happening with coal use in the US?**
+
+    - **Coal use in the US is falling fast.** Coal-powered generation peaked in 2011, and capacity was down to about 58% of that peak by 2023. It's declining faster than anyone forecast.
+
+7.  What is the primary use of petroleum?
+
+    - **Transportation.** Most petroleum goes into fuels for vehicles: gasoline, diesel, jet fuel, and butane. It supplies most of the energy used for transportation in the US.
+
+8.  **Why is natural gas flared?**
+
+    - Natural gas is flared because burning it is often easier, safer, and less harmful than the alternatives. Gas usually comes up alongside oil, often in remote places with no pipeline or nearby buyer, so capturing it costs more than the gas is worth. Flaring also relieves sudden pressure spikes that could cause explosions. Finally, burning methane turns it into CO2, which warms the planet much less than methane does. The World Bank and EIA both describe these reasons, and both call flaring wasteful but safer than releasing the gas directly.
+
+9.  **Which country is the world’s largest producer and exporter of natural gas?**
+
+    - The US is the largest natural gas producer and exporter, helped by the fracking boom. The US used to build import terminals but now builds export terminals instead.
+
+10. **Is geothermal renewable?**
+
+    Yes, geothermal is renewable, because the Earth keeps producing heat, mostly from the slow breakdown of radioactive material inside it. The one catch is that a single geothermal field only stays renewable if heat is taken out no faster than it refills, so it needs careful management.
+
+11. **Where does the term “redox” come from?**
+
+    - The word itself is a blend of "reduction" and "oxidation,". The two always happen together, because one substance gains electrons while another loses them.
+
+12. **What kind of organisms produce CH~4~? Do they do something with it?**
+
+    - Methane is made by bacteria and archaea, especially in places with lots of hydrogen and little oxygen, like wetlands, rice paddies, landfills, manure lagoons, termite guts, and cattle. The microbes aren't making methane for use as a fuel. It's a byproduct of how they get energy. They use CO2 in place of oxygen, and the energy released from hydrogen is used to turn CO2 into methane, with a little lost along the way. Other microbes, called methanotrophs, then eat the methane as an energy source, so some of it is consumed before it reaches the atmosphere.
+
+13. **What is the GWP~100~ of CH~4~? N~2~O? CO~2~?**
+
+    - CO2 is 1, because it's the reference gas. Methane is about 28, though a second source in the notes gives about 23, so it's worth noting both. N2O is about 275. Over a 20-year window, methane is about 80.
+
+14. **Water vapor is a greenhouse gas. Why aren’t we trying to reduce it?**
+
+    - Water vapor is the most important greenhouse gas because there's so much of it in the atmosphere, and it has a bigger instantaneous warming effect than CO2. But it stays in the air for only about 2 to 3 days on average, so it's constantly turning over. Human activities also change how much water moves into the atmosphere only a little. Since we have little influence on it, there's nothing meaningful to reduce, and spending money on it would do almost nothing.
+
+#### **Long Answer Questions**
+
+1.  **If the world uses more energy in the future, would that be a good thing or a bad thing? Explain.**
+
+    - It can be a good thing, as long as the energy comes from cleaner sources. Energy use is tied to human well-being. Countries that use more electricity per person tend to score higher on the Human Development Index, which measures long and healthy lives, knowledge, and a decent standard of living. About 1.5 billion people still lack electricity, and most of the forecast growth is in Asia, so more energy means more people can live richer, healthier lives.
+
+    - The risk is emissions. If the extra energy grew the way energy use has so far, it would mean more emissions. Fossil fuels still supply about 75% of energy use, so the world needs alternatives. The lecture is hopeful here, because solar, wind, and batteries keep getting cheaper and energy systems waste a lot of energy, which leaves room for efficiency gains.
+
+2.  **H2 isn’t among the primary energy source. Why? And why is there so much discussion about H2 in relation to the future of energy?**
+
+    - Hydrogen isn't a primary source because we don't yet pull it from the ground and use it as an energy source. Today it's an energy carrier, meaning we make it and use it to store energy, then release that energy later. Ammonia and batteries play a similar storage role.
+
+    - It's discussed so much for two reasons. First, hydrogen holds a lot of energy for its weight, so it's a very good carrier. Second, there's recent excitement that natural hydrogen may sit underground alongside natural gas deposits. Seeps have been seen in places like Ethiopia, where a fire has burned for about 100 years. Estimates of 5 to 6 trillion tons would power the world at today's use of about 650 quads a year for hundreds or thousands of years. If that's real, hydrogen could join the primary sources someday.
+
+3.  **What are two things that surprised you when learning about and studying the Sankey energy diagram? Why?**
+
+    - 
+
+4.  **What is ‘rejected energy’? Why is there so much of it in our energy production/use system? How might we reduce it? Should we?**
+
+    - Rejected energy is energy that goes into a system but doesn't do anything useful. It's mostly lost as heat, plus some noise and vibration. Of the roughly 100 quads the US uses, only about 33 become useful energy services, and the rest is rejected.
+
+    - There's so much of it because many of our systems burn fuel to make heat, and then turn that heat into motion or electricity, and each step wastes energy. Car engines are the clearest case. You can feel the heat and hear the noise under the hood, and the lecture says two thirds of the useful energy in transportation goes into heat and noise. Coal plants lose a lot too, and only about a third of coal's energy ends up as electricity.
+
+    - Yes we should. We can reduce it in several ways:
+
+      - Switch to electric vehicles, where upward of 90% of battery energy reaches the wheels, compared with 16 to 25% for gasoline engines.
+
+      - Use wind and solar, which skip the burn-heat-steam steps and convert energy more directly.
+
+      - Use natural gas combined cycle plants, which are more efficient than coal.
+
+5.  **Explain how energy density and specific energy make one form of energy storage more appropriate than another for a given use.**
+
+    - Energy density and specific energy tell you how much energy a storage option packs into its weight and its size. In the lecture, energy density is energy per unit mass (megajoules per kilogram), and specific energy is energy per volume (megajoules per liter). Many textbooks define these two terms the other way around, so on your website I'd state which definition you're using.
+
+    - Which one matters depends on the job. Hydrogen holds a lot of energy per unit of mass but takes up a lot of space, so it suits things where weight matters, like blimps and other lighter-than-air vehicles. Gasoline and diesel are close together, but diesel holds a bit more energy per volume, so it gives better miles per gallon. Ethanol holds less energy per gallon, which is why it's sometimes called a lower-quality fuel. Batteries are heavy and bulky for the energy they hold, and they're expensive, so they don't compete well with liquid fuels. Batteries are improving in energy density, specific energy, and cost, though the lecture says they'll never match liquid fuels.
+
+6.  **What are tar sands? Why are enviros concerned about them?**
+
+    - Tar sands are a thick, sticky mix of low-quality hydrocarbons and minerals, found in Canada. The estimate is 1.8 trillion barrels, which is more than all the petroleum produced in the world so far. The oil has to be separated out before it can be refined, and that takes a lot of energy. Facilities add heat just to pull out the liquids.
+
+    - Environmental groups are concerned because of the CO2 cost. All that extra energy adds to the carbon footprint of the fuel, so tar sands release a lot of CO2 for each unit of useful energy they deliver. The lecture describes their carbon dioxide efficiency as very poor. They're being harvested now and are an important source of Canadian petroleum and exports.
+
+7.  **Isn’t coal more abundant than oil and cheaper to get? Why wouldn’t we use more coal in the future than we do now?**
+
+    - Coal is abundant. The world has about 1.3 trillion tons in reserves, enough for roughly 133 years at today's use. But the lecture says the world won't run out of coal, and it also says coal is on its way out. Running out isn't the issue. Cost and pollution are.
+
+    - On cost, it's often more expensive to run an existing coal plant than to build new carbon-free power. Natural gas is cheap and has displaced coal across much of the US, and wind and solar are often cheaper too. Coal also has no learning curve left, because the lecture says we've already learned what we can about generating power from it, so its prices are unlikely to fall.
+
+    - On pollution, coal contains sulfur and nitrogen and releases a lot of CO2 for the energy it delivers. Air pollution from coal causes tens of thousands of premature deaths a year around the world, though fewer in the US than before.
+
+    - So US coal capacity was down to about 58% of its 2011 peak by 2023, and plants are running less often. Globally, coal is still growing slowly, mostly in China and India.
+
+8.  **What is going to substitute for oil in the future? How might this happen?**
+
+    - For transportation fuels, which is most of oil's use, the likely substitute is electricity in battery electric vehicles. Batteries keep getting cheaper and better, and electric vehicles are far more efficient: upward of 90% of the energy reaches the wheels, compared with 16 to 25% for gasoline cars. This should happen the way past transitions did, through learning by doing. More deployment lowers prices, which opens new markets, which brings more deployment. Mining for battery minerals is also ramping up. Policy matters too, and the Inflation Reduction Act is meant to speed up this cycle.
+
+    - Oil is also a raw material, so replacing it isn't only about fuel. The barrel gives us plastics, asphalt, lubricants, and chemicals, and jet fuel and chemical feedstocks may grow even as gasoline and diesel shrink. That growth could offset much of the drop in fuel use.
+
+    - Forecasts differ. Exxon's outlook has oil and gas staying near 50% of energy use through 2050, and it leans on carbon capture and storage. Scenarios that keep warming under 2 degrees C have much less oil. The lecture leaves the question open, asking under what conditions oil would hold the same share it does today.
+
+9.  **What makes natural gas a better energy source than oil?**
+
+    - Natural gas contains fewer pollutants and gives a good ratio of CO2 emitted per unit of useful work. In power plants, combined-cycle gas systems emit about half the CO2 per unit of electricity that coal systems do. Almost 40% of the energy in natural gas used for electricity becomes useful service.
+
+    - Gas is also a flexible fuel. It's cheap and abundant thanks to fracking, and the US is now the largest producer and exporter. Proven shale reserves worldwide are far larger than annual consumption, so we're unlikely to run out soon. Gas turbines can be switched on in minutes, which makes them good for meeting peak demand. Pipelines carry it straight to homes for heating, hot water, and cooking.
+
+    - Oil is mostly a transportation fuel, and only about 25% of its energy ends up as motion. Gas doesn't compete with oil much in that role, and the notes give no direct comparison of emissions per unit of energy.
+
+    - Gas isn't clean, though. It's mostly methane, and leaks of this potent greenhouse gas can offset the climate benefit of switching from coal. The lecture puts EPA's leakage estimate at about 1.5%, and measurements suggest the real figure is higher. The lecture also warns that building gas infrastructure locks in decades of gas use.
+
+10. **Why does burning natural gas release less CO~2~ per unit mass than coal? Per unit useful energy output?**
+
+    - Per unit mass, gas isn't clearly better. Methane is about 75% carbon by weight, so burning 1 kg gives roughly 2.75 kg of CO2. Coal is typically 60 to 80% carbon, so burning 1 kg gives roughly 2.2 to 2.9 kg of CO2. If your question assumes gas wins per mass, I'd drop that framing on the website and use energy instead.
+
+    - Per unit of energy, gas wins clearly, because of its hydrogen. Methane (CH4) has four hydrogen atoms for each carbon atom, and coal is mostly carbon with far less hydrogen. When hydrogen burns, it gives off heat and makes water, not CO2. So each CO2 molecule from gas comes with more heat. Gas delivers roughly 50 MJ per kg, against about 25 to 30 MJ per kg for coal, which works out to around 55 g of CO2 per MJ for gas and 90 to 100 g per MJ for coal.
+
+    - Per unit useful output, the gap grows. The lecture says combined-cycle plants use two turbines, which makes them more efficient than coal plants. Almost 40% of the energy in gas used for electricity becomes useful service. The lecture's "about twice as CO2 efficient as coal" figure combines the fuel chemistry with this better plant efficiency. That comparison leaves out methane leakage, which the lecture says can erase the advantage.
+
+11. **Explain the revolution that’s happening in natural gas? What’s enabled it? What might happen because of it?**
+
+    - The revolution is the fracking boom. Gas and oil trapped in deep, thin shale layers had been known about for a long time but couldn't be extracted. US gas production declined through the 1980s, and many people feared we were running out. Starting in the mid-2000s, production ramped up massively. About half of US gas production is now shale gas, and the US is the largest gas producer and exporter. Terminals once built to import gas are being turned into export terminals.
+
+    - Three technologies working together enabled it:
+
+      - Faster drilling, with wells now drilled thousands of feet per day.
+
+      - Directional drilling, which lets the drill turn sideways into a thin shale layer instead of poking one straw down.
+
+      - Fracking itself, which pumps high-pressure water with fluids and sand to crack the rock and prop the cracks open so gas flows out.
+
+      The Consequences:
+
+      - Gas has become cheap, and that price drop was the biggest driver of coal's decline, bigger than renewables. Gas now produces about 43% of US electricity.
+
+      - Shale reserves exist in many other countries, so the technology and the boom could spread. Proven reserves are far larger than annual consumption, so we're unlikely to run out soon.
+
+      - Hundreds of billions of dollars a year still go into pipelines, terminals, and ships, which locks in gas use for some time. Platte River Power Authority, for example, will likely expand its gas use to back up carbon-free electricity.
+
+      - Methane leaks could offset the climate gain from replacing coal. Fracking also carries water risks, from leaking fluids and storing salty wastewater.
+
+12. **How does the natural gas revolution affect development of other energy sources?**
+
+    - Cheap gas has hurt coal the most. The lecture says renewables helped push coal down, but the fall in gas prices was the bigger driver, and combined-cycle gas plants have overtaken coal in electricity generation.
+
+    - For carbon-free sources, the effect is mixed. Gas turbines start up in minutes, so they can back up carbon-free electricity when demand peaks. That helps explain why Platte River Power Authority will likely expand gas to supplement its carbon-free supply, even though the utility has emission-reduction goals. The lecture presents this as an open question for you to think through, asking whether gas is an attractive or even necessary part of the transition to renewables and whether that fits the utility's goals.
+
+    - Hundreds of billions of dollars a year go into gas pipelines, terminals, and ships, and that commits us to using gas for some time. Renewable investment has been growing too. IEA data in the lecture show it exceeding some oil and gas development spending and dwarfing coal investment.
+
+13. **What are the arguments against a transition to natural gas as a step toward reducing CO~2~emissions from the energy sector?**
+
+    - The first argument is methane leakage. Natural gas is mostly methane, a potent greenhouse gas, and even a small leak rate can cancel the climate benefit of replacing coal. The lecture gives EPA's estimated leakage rate as about 1.5%. Measurements such as the Google Maps vehicle sampling found leaks larger than the EPA expected. Some leaks are huge, like Aliso Canyon, which released roughly 100,000 tons of methane over about 110 days. Most leaks are small and hard to detect, and companies have less economic incentive to plug them. Some valves also vent gas by design.
+
+    - The second is lock-in. Building pipelines, terminals, and plants commits us to gas use for decades, with hundreds of billions of dollars still going into that infrastructure each year.
+
+    - The third is that gas still emits CO2. The lecture says continued reliance on oil and gas, at about 50% of energy use in forecasts, is inconsistent with the 2 degrees C threshold unless carbon capture and storage is used.
+
+    - The fourth is the fracking risks. Wells pass through the water table, so fluids or gas could leak into groundwater. The salty wastewater also has to be stored, and it could leak.
+
+    - The last is a measurement problem. Methane is short-lived, so its climate effect depends on the time frame. The lecture gives methane a GWP of about 23 to 28 over 100 years and about 80 over 20 years. That makes leaks matter more for near-term warming.
+
+14. **Are hydropower systems carbon sinks or sources?**
+
+    - Hydropower is a carbon-free electricity source, because it just uses the stored potential energy of water running downhill to turn a turbine. Burning nothing means no CO2 from operation, and hydro supplies about 6% of US electricity. The lecture doesn't call it a sink.
+
+    - It says inland waters, which include reservoirs, emit methane the same way wetlands do. Organic material decomposes under low-oxygen conditions, and bacteria produce methane instead of CO2. The lecture estimates inland waters at up to 200 to 220 teragrams of methane per year, but it calls that estimate highly uncertain because it rests on few observations.
+
+    - So reservoirs are best described as a modest source, not a sink. They emit methane but no fuel-combustion CO2. The size of that methane source depends on the reservoir, and the lecture doesn't give figures for hydro reservoirs specifically. That would need an outside source.
+
+15. **Consider your favorite river. Do you think hydropower generation is beneficial/detrimental?**
+
+    - I think hydropower is more detrimental than beneficial. Hydropower is carbon-free electricity that supplies about 6% of US electricity, but dams change a river a great deal. They block migratory fish like salmon from reaching their spawning grounds, change water temperature and flow, and trap sediment that downstream habitats depend on. Turbines also injure some fish. Reservoirs can add a climate cost too, since decomposition in low-oxygen water produces methane. Fish ladders and better flow management can reduce the harm, but they don't remove it. So the benefit of clean power has to be weighed against lasting damage to the river's ecosystem, and for a river with migratory fish I think the damage outweighs the benefit.
+
+16. **What are the benefits of wind power compared with other renewable energy sources?**
+
+    - Wind has several advantages over other renewables. Like hydro, it turns a turbine directly with mechanical force, so no heat or steam is involved. That avoids the efficiency losses that burning fuels or running nuclear and geothermal plants run into. The lecture also says wind (with solar) is very cheap and getting cheaper all the time, and that it's expanding rapidly. It can be built both onshore and offshore, and the lecture points to new wind farms along Europe's edge.
+
+    - Compared with hydro, wind has far more room to grow. The best hydro sites are already developed, and new dams flood land, can displace people, and can set off disputes over water with downstream communities. Compared with geothermal, which is a tiny share of US electricity, wind is already deployed at scale. Geothermal's best resources are also often far from where people live.
+
+    - Wind has weaknesses too. It's intermittent, so it can't replace baseload power on its own and needs backup or storage, such as pumped hydro or batteries. Its best resources are often far from population centers, which means building transmission lines. Geothermal and nuclear don't have the intermittency problem, since they supply steady power once built.
+
+17. **What are the key technical barriers for the widespread use of solar energy?**
+
+    - The first barrier is intermittency. Solar only produces when the sun is shining, so it can't supply baseload electricity on its own. The grid must match supply to demand at every moment, and it needs other sources or stored electricity for the times the sun isn't out.
+
+    - The second is that solar reshapes demand on the grid. The lecture's California example is the "duck curve." As solar comes online, the net load the utility has to supply dips in the middle of the day, and by 2023 it fell nearly to zero at times. That strains grid managers, who are used to the old dispatch curve. It also leaves utilities with expensive infrastructure that isn't being used or paid for during those hours.
+
+    - The third is storage. The lecture's answer is to build excess capacity and store the surplus, but today's biggest storage is pumped hydro, where water is pumped uphill when electricity is cheap and released to generate power when it's expensive. Batteries can also be paired with solar, and the lecture says that pairing can still be cheaper than fossil fuel alternatives.
+
+    - The fourth is location. The best solar resources are often far from people, like the two-gigawatt farm in Xinjiang, China, so transmission lines are needed to carry the electricity to where it's used.
+
+18. **Explain the implications for renewables of having to keep electricity production and consumption always in balance? What emerging technologies might lead to a different answer 5-10 years from now?**
+
+    - The grid is always on and must match supply and demand at every moment, with reliability around 99.5% and a goal of 100%. That is hard for wind and solar because they're intermittent. They can't replace baseload power on their own, and they need to be augmented when the wind isn't blowing and the sun isn't shining.
+
+    - Solar also changes the shape of demand. In California's "duck curve," the net load the utility has to supply sinks nearly to zero in the middle of the day, but the utility still has to pay for infrastructure it isn't using then. Fast-starting gas turbines currently fill the gaps, which is why Platte River Power Authority leans on them. The alternative the lecture favors is to build extra capacity and store the surplus. Today the main storage is pumped hydro, and wind or solar paired with pumped hydro or batteries can still be cheaper than fossil fuel alternatives.
+
+    - Lithium-ion batteries cover daily cycling, but outside sources say they're only cost-effective for storage under about 8 hours. The gap is multi-day storage, such as a windless, cloudy stretch lasting several days.
+
+    - The leading candidate is the iron-air battery, which stores energy by reversibly rusting iron. It's designed for 100 or more hours of discharge. Form Energy targets under \$20/kWh at the battery-pack level, and one 2026 industry report puts turnkey systems at about \$45 to 60/kWh against \$85 to 110/kWh for lithium iron phosphate systems. These figures come from industry sources and are targets, not proven costs. Iron-air also has a low round-trip efficiency of about 40 to 50%.
+
+19. What are dispatch curves? The duck curve? Given these definitions, what are the challenges to integrating renewable energy sources into the electricity production system?
+
+    - A dispatch curve shows how much electricity the grid must supply at each hour of the day, and so how generators are called on to match demand. The lecture's examples show demand rising and falling with people's habits. In winter it peaks with morning lights and showers and evening heat, and in summer with afternoon air conditioning. The minimum, maximum, and range differ from week to week, so demand is somewhat predictable but highly variable.
+
+    - Generation is split into pieces to follow that curve. Baseload comes from sources that are always on, such as nuclear, traditionally coal, some renewables, and combined-cycle gas. Some sources can be dispatched fairly quickly, such as some combined-cycle gas, coal, and hydro. Peak load, which can last just minutes or hours, needs sources that start in minutes, most commonly gas turbines.
+
+    - The duck curve is the daily dispatch curve for a California grid operator, showing net load, which is demand minus what renewables supply, on spring days. When solar comes online, net load dips in the middle of the day, and the curve looks like a duck. From 2015 to 2023 the base of that dip dropped until it reached nearly zero at times.
+
+    - Integration challenges
+
+      - **Intermittency.** Wind and solar can't supply baseload on their own, and they need to be augmented when the wind isn't blowing or the sun isn't shining.
+
+      - **Unused infrastructure.** When solar covers all demand at midday, the utility still carries millions of dollars of generation and delivery infrastructure that isn't being paid for then. The lecture calls this a social contract economic problem.
+
+      - **Engineers' mental models.** The old dispatch curve is embedded in the minds of the engineers who manage grids, and the new patterns demand new ways of thinking.
+
+      - **Storage.** The proposed fix is to build excess capacity and store the surplus, but today's main storage is pumped hydro, and more is needed.
+
+      - **Location.** The best resources are often far from people, so transmission is needed.
+
+      - **Reliability.** The grid has to stay always on, because supply must match demand at every moment, and unreliable electricity makes it harder to invest in anything that uses it.
+
+20. **PRPA has an ambition of C-free electricity. Why, then, are they proposing to purchase more natural gas ‘peakers’?**
+
+    - PRPA is a fairly progressive, municipality-owned electricity generator, but it still has to deal with price and reliability. The grid has to match supply and demand every moment, and wind and solar are intermittent. Peak demand can last just minutes or hours, so PRPA needs something that can be turned on really quickly. Gas turbines can be turned on and off in minutes, and the lecture says that's the most common choice for peaking. Few other options can do that.
+
+    - Peakers also fit this role economically. They run only when demand is highest, so they have very low capacity factors, meaning they produce a small fraction of the electricity PRPA delivers over a year. PRPA's Rawhide plant already has four gas turbines, and the lecture says it's thinking about adding combined-cycle generation.
+
+    - Gas still emits CO2 and leaks methane, and new infrastructure locks in gas use for years. But if the peakers run rarely and let PRPA add more wind and solar, the emissions could be small compared with the carbon-free electricity they enable. Storage that can cover long gaps could eventually remove the need for peakers.
+
+21. **If methane is such a high energy compound – a good fuel source – why do organisms produce it? Why don’t they use it?**
+
+    - Organisms produce methane because it's the leftover product of getting energy, not something they're trying to make. In methanogenesis, microbes pair an energy-releasing reaction with an energy-requiring one. Hydrogen is split, which releases energy, and that energy is used to reduce CO2 into methane. A little energy is lost along the way. This happens where there's little oxygen, such as wetlands, landfills, manure lagoons, termite guts, and cattle. In those places CO2 serves as the alternative electron acceptor, and hydrogen is abundant from the breakdown of organic material.
+
+    - Methane does contain a lot of energy, and some organisms do use it. Methanotrophs, which are bacteria and archaea, eat methane as an energy source, extracting its energy through a redox reaction to do work and make other compounds. They consume some of the methane produced in soils before it ever reaches the atmosphere, and dry soils take up some from the air.
+
+    - The methanogens themselves don't use it because it's their waste product. Using methane as fuel is a different reaction, and the lecture ties methanogenesis to places without much oxygen. As general chemistry, which the lecture doesn't state, burning methane needs an oxidant like oxygen, so the organisms that consume it live where that's available.
+
+22. **What do termites and ruminants have in common (other than that they produce methane)?**
+
+    - Both are animals whose methane actually comes from microbes living in their guts. The lecture says termites don't produce methane themselves. Bacteria in their guts do, as a byproduct of breaking down complex plant material. Ruminants like cattle produce methane through fermentation in the rumen, which is also done by gut microbes.
+
+    - They also share a diet and a gut environment. Both eat plant material that's hard to digest, and microbes do much of the breakdown. The lecture lists termite guts and cattle together as places with high hydrogen and low oxygen, which is where methanogenesis happens.
+
+    - Their methane is also tied to waste in the system. The lecture calls ruminant methane a sign of waste, since that carbon could have gone into meat or milk. Researchers are looking at feed additives and gut microbiome changes to cut it.
+
+23. **What benefits do we get from anthropogenic activities that produce methane?**
+
+    - Most human-caused methane comes from activities that give us something we need:
+
+      - **Food.** Flooded lowland rice production emits methane, and the lecture says those emissions have grown substantially since the 1980s. Livestock, from ruminant fermentation and manure, supplies beef and dairy.
+
+      - **Energy.** Natural gas is mostly methane, and the lecture's whole natural gas discussion covers its value for electricity, heating, and industry. Coal mining and gas pipelines also leak methane, which is the fossil-fuel source of about 128 teragrams a year.
+
+      - **Waste disposal.** Landfills handle the waste we generate, and they emit about 65 teragrams a year. Some landfills are covered and their gas is captured, and that methane is just like natural gas, so it's often used to generate electricity.
+
+      - **Land management.** Biomass burning, about 30 teragrams a year, includes some human-caused fires from land use change.
+
+    - In each case the methane is a byproduct of the benefit, not the goal. The lecture says there are ways to reduce it, such as flooding rice fields less often, using feed additives for livestock, and plugging gas leaks. That can keep the benefit while cutting the emissions. About half of the methane reaching the atmosphere comes from human activities.
+
+24. **How is it that organisms can get energy from both using and consuming CH~4~?**
+
+    - Both groups are running redox reactions, which are paired reactions where one compound gives up electrons and another takes them up. The organism captures the energy the pair releases. What matters is whether the whole pair releases energy, and methane can sit on either side of it depending on what else is available.
+
+    - Methane producers pair hydrogen with CO2. Splitting H2 into protons is the energy-releasing half, and that energy is used to reduce CO2 into methane. The net result still releases energy for the organism, with a little lost along the way, and methane ends up as the product. This works where oxygen is scarce and hydrogen is abundant, so CO2 serves as the electron acceptor.
+
+    - Methane consumers, the methanotrophs (bacteria and archaea), go the other way. They treat methane as the energy-rich compound, extract its energy through a redox reaction, and use it to do work and make other compounds. Methane is the electron donor here, and oxygen is the usual acceptor.
+
+    - So methane is a high-energy compound, and organisms get energy by moving electrons toward more favorable partners. Producers get energy from H2 and CO2, with methane as waste, and consumers get energy from the methane itself.
+
+25. **How might warmer temperatures drive a positive feedback (vicious cycle) with CH~4~?**
+
+    - Wetlands and wet soils make methane when organic material decomposes without oxygen, and some of that methane is trapped in permafrost. As temperatures rise, permafrost melts and releases it to the atmosphere. More methane makes the atmosphere warmer, which melts more permafrost, and so on, so the cycle reinforces itself. The lecture notes that permafrost melting probably already contributes to observed wetland emissions.
+
+    - Methane hydrates work the same way. They're methane trapped in ice-crystal cages that are stable only at high pressure and cold temperature. Most sit deep in the ocean or in northern latitudes, insulated from climate change. But some form under frozen ground or ice, and if that ice melts the trapped methane could be released.
+
+    - Methane then adds to warming in its own right. Over 100 years it's about 23 to 28 times as potent as CO2, and it produces water vapor in the stratosphere and ozone in the lower atmosphere, both of which add to warming. That's what makes each release a strong push on the loop.
+
+26. **Where does methane that we emit into the atmosphere end up?**
+
+    - Of the roughly 600 to 700 teragrams of methane emitted in 2008 to 2017, only about 100 teragrams remained in the atmosphere. The rest was removed through three sinks.
+
+      - **Troposphere.** The biggest sink is the lower atmosphere, where hydroxyl (OH) radicals react with methane and produce CO2 and water vapor. These radicals are called the "detergent of the atmosphere" because they react with many pollutants and last less than a second, so this sink is hard to measure. The reaction can also produce ozone, a harmful air pollutant at ground level, when nitrogen oxides are present.
+
+      - **Stratosphere.** Reactions in the upper atmosphere consume about 10 to 42 teragrams a year and produce water vapor, which is a climate pollutant.
+
+      - **Dry soils.** Methanotrophs, the bacteria and archaea that eat methane, consume about 10 to 45 teragrams a year of methane that diffuses back from the air into soil. That doesn't include methane consumed in soils before it ever reaches the atmosphere. Better soil structure from improved agricultural practices could enhance this sink.
+
+    - The products matter for climate. CO2 from breaking down methane in the troposphere and water vapor from the stratosphere both add some warming. Removal is still smaller than emissions, so concentrations keep rising
+
+27. **What are the three components necessary to calculate GWP for a non-CO~2~ gas?**
+
+    - **Instantaneous radiative forcing.** This measures how potent the gas is at absorbing longwave radiation, in watts per square meter per part per billion. It comes from the physics of how the gas's bonds vibrate and absorb infrared energy.
+
+    <!-- -->
+
+    - **Atmospheric lifetime.** This is how long the gas stays in the atmosphere, described by the time-dependent decay in its abundance.
+
+    - **Time horizon.** This is the period over which the calculation is integrated, which we choose. It's typically 20 or 100 years.
+
+    - The GWP is the gas's integrated effect over that horizon divided by the same calculation for CO2. That's why CO2 gets a value of 1.
+
+28. **Explain what makes GWP\* a good alternative for estimating the warming contribution of short-lived climate pollutants. How might it be unfair?**
+
+    - GWP100 treats an emission as a one-time pulse, and the lecture calls it "a bit kludgy" for short-lived pollutants like methane. The two methods match at year 100 by design. Before that, GWP100 underestimates methane's impact, and afterward it overestimates it.
+
+    - GWP\* instead treats emissions of a short-lived pollutant as a step change in the emission rate that's then maintained. Methane is also being consumed, mostly by hydroxyl radicals, so a sustained higher emission rate raises the concentration until it levels off at a steady state, and the warming rises and then plateaus. GWP100 would draw that as a flat line. CO2 behaves differently, because it lingers for years, so its concentration keeps climbing while emissions continue. Modeling work shows GWP\* does a better job of representing actual warming, and the IPCC agrees the approach is technically sound.
+
+    - GWP\* depends on the change in annual emissions. A misreading of this says that if emission rates don't change, there's no impact, so there's no need to cut emissions. The lecture calls that wrong and says it runs against the near-term benefit of reducing short-lived pollutants. The lecturer sees this as a deliberate misinterpretation, mostly adopted by the livestock industry.
+
+    - The fairness problems:
+
+      - It favors those already emitting, because only increases count, and that precludes others from fairly emitting the same amount at some future date.
+
+      - It creates inequity between industries, between emitters within an industry, and between countries.
+
+      - It's subjective, since it needs a base year, and different countries, entities, and emitters would choose differently.
+
+      GWP\* may be a good idea, but reporting will still require GWP100 because that's what has been used in the past. The point is to understand that GWP is imperfect, not to replace it.
+
+29. **Explain why we ought to focus emission reduction efforts on short-lived climate pollutants. Now argue the opposite.**
+
+    - Methane is potent but doesn't stay long, with a half-life of roughly 10 to 12 years. The lecture says some argue this makes it a good target for near-term mitigation, because if we cut emissions we'll see the benefits quickly. Methane is about 80 times as potent as CO2 over 20 years, against about 23 to 28 times over 100 years, because most of its effect is felt in the short term.
+
+    - Methane also does harm beyond warming. It produces ozone in the lower atmosphere, which hurts health and crops, and it produces water vapor in the stratosphere, which adds to warming. It accounts for nearly a quarter of the warming from the three biogenic gases, and about half of its emissions are human-caused. Many of the cuts are practical, such as plugging gas leaks, covering landfills, flooding rice fields less, and feeding livestock additives. Leaks are lost gas and so lost money.
+
+    - CO2 is the most important greenhouse gas, and it lingers for years and years, so today's emissions commit us to warming for a very long time. Cutting methane buys time but doesn't stop the long-term rise. A sustained methane emission rate only holds concentrations at a plateau, while CO2 keeps accumulating, so total warming ultimately depends on CO2.
+
+    - There's a fairness argument as well. Metrics that reward only reductions in the emission rate favor those already emitting short-lived pollutants. That's a reason to be wary of making them the main target. Methane also comes largely from food production, from rice and livestock, so aggressive cuts could trade against food supply. Metric choices are subjective and can become tied to tribe and values, so betting everything on short-lived pollutants rests on a shaky accounting basis.
+
+30. **How has the energy portfolio of the world changed over time? What’s happening now?**
+
+    - Biomass came first. Burning wood and charcoal was the only major source in 1800, and whale oil was part of it. Biomass use grew only modestly, rose in the early 2000s as China industrialized, and has been fairly steady since. Biomass never disappeared as other fuels arrived, and we use about as much today as in 1800, partly as charcoal and wood and partly as biofuels.
+
+    - Coal came next as the first fossil fuel. It rose steadily, then rapidly in the early 2000s with China's industrialization, and has been fairly steady since. Oil then grew from near zero to the biggest primary energy source in the world, mostly because people wanted automobiles and others built gas stations and roads to meet the demand. Natural gas and nuclear followed, and gas rose largely because it became cheap and cleaner than coal.
+
+    - The pattern is that new sources have added to the old ones, not replaced them, and the changes weren't linear. They took off rapidly once they caught on.
+
+    - World energy use is about 637 quads a year, rounded to 650, and it's forecast to keep growing, mostly in Asia. Fossil fuels still supply about 75% of it. About 1.5 billion people lack electricity, and energy use rises with human development.
+
+    - Carbon-free sources are now growing fast. Solar generation is in an exponential phase, and the price of solar has fallen 90 to 95% over a couple of decades, following the learning-by-doing pattern of deployment, falling prices, and more demand. Wind and batteries are following similar cost trends. Carbon-free sources made up about 41% of US electricity in 2022. In many places and times, solar and wind are now cheaper than even the fuel cost of running a coal plant. Renewable investment has overtaken some oil and gas development spending and dwarfs coal investment, though oil and gas investment is still growing too. US coal use is falling quickly, driven mainly by cheap gas.
+
+    - Climate change is a spark for the transition, but costs, pollution, and efficiency are also driving it. Forecasts disagree, with Exxon's outlook keeping oil and gas near 50% of energy use through 2050.
+
+31. **Will the amount of fossil energy in reserves ultimately constrain atmospheric CO~2~? Or are there other limiting factors?**
+
+    - No. Reserves are large enough that they won't be what limits atmospheric CO2. Coal alone has about 133 years left at current use, and oil and gas are abundant too, especially from unconventional sources like tar sands and shale.
+
+    - Other factors will limit CO2 instead. One is the climate threshold: burning anything close to all those reserves would overshoot the 2 degrees C target. Another is economics: cheap gas is replacing coal, and wind, solar, and storage keep getting cheaper through learning by doing. Policy, public tolerance of pollution, and efficiency also push away from fossil fuels. Demand pushes the other way, since energy use is forecast to keep growing, mostly in Asia.
+
+32. **Why have the costs of solar photovoltaic production dropped over time? Given that, what might be done to make them drop further?**
+
+    - Solar costs fell mainly through learning by doing. Each time deployment doubled, manufacturers got better at the process, including the labor, materials, and technology that go into cells. Lower prices opened new uses (satellites, then calculators, then rooftops), which raised demand and deployment and pushed prices down again. Prices have fallen 90 to 95% over a couple of decades, to about \$0.05 per watt for panels.
+
+    - To push costs down further, the cheapest lever is now installation, not panels. Panel price is no longer the main driver of installed cost. Installers and rooftops are, and costs vary widely. Rooftop solar costs about 60% less in Australia, without subsidies, because of streamlined policy. Copying that kind of permitting and installation reform in the US would help. Policies that keep deployment growing, like the Inflation Reduction Act, also help, since more deployment means more learning. The lecture expects these price declines to continue.
+
+33. **Will we use more or less energy in the future? Where is this energy likely to come from? Do you think it’ll cost more?**
+
+    - More energy. Use is forecast to keep growing, mostly in Asia, because about 1.5 billion people still lack electricity and more energy goes with higher human development. Efficiency gains, like electric vehicles wasting far less energy than gasoline ones, will slow that growth but probably won't reverse it.
+
+    - Most of the growth is likely to come from carbon-free sources, especially solar, wind, and batteries, which are growing exponentially, though forecasts differ. Fossil fuels still provide about 75% today, and Exxon's outlook keeps oil and gas near 50% through 2050. Nuclear might also grow if it gets on a cost curve, for example through standardized or modular plants. Hydrogen found underground is a possible wildcard.
+
+    - On cost, I think energy will likely get cheaper, not more expensive, at least for electricity. Solar, wind, and batteries keep getting cheaper with deployment, and they're already cheaper than the fuel cost of running many coal plants. Coal has no learning curve left, and new US nuclear plants have been getting more expensive. Material needs for batteries are a risk, but the lecture is optimistic that alternatives will be found.
+
+34. **What is Wright’s law? How is it relevant to forecasting future energy use and sources?**
+
+    - Wright's law says that each time cumulative production doubles, the cost of making the product falls by a fixed percentage. It was first seen at an aircraft maker, where labor time dropped 20% with each doubling of output. Model T prices showed the same pattern. It comes from learning by doing, not from economies of scale or a single technical advance.
+
+    - It matters for forecasting because it makes energy costs a function of deployment, not fixed. Solar, wind, and batteries are on steep cost curves. As more are built, prices fall, new markets open, demand rises, and more gets built. So their growth is likely to be exponential, not linear, until it saturates in an S-curve, and forecasts that assume today's prices will understate them.
+
+    - Technologies without a learning curve work the other way. Coal has no learning curve left and its deployment is slowing, so its costs are unlikely to fall. Nuclear could get on a curve if plants were standardized or built as small modules, but today's one-off plants don't learn.
+
+35. **Why haven’t costs of some energy sources (like coal and nuclear) dropped as fast as others (solar, wind) recently?**
+
+    - Costs fall when lots of units get built and each build teaches something. Solar, wind, and batteries are made in huge numbers of similar units, so they keep learning and getting cheaper.
+
+    - Coal has already learned what it can. Plants today already use those improvements, and deployment is slowing, so there's no new learning to cut costs.
+
+    - Nuclear has the opposite problem. Nearly every US plant is a one-off, so each build starts over and the learning isn't carried forward. The most recent US plants have actually cost more per unit of energy than older ones. Standardized designs or small modular plants, which could be built in volume, might put nuclear on a declining cost curve, though probably not as steep as solar. China's heavy nuclear investment follows that model.
+
+## Resources

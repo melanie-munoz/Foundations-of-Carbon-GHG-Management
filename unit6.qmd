@@ -1,0 +1,51 @@
+---
+title: "7. Other Solutions: CDR, CCS, BECCS, Climate Intervention"
+---
+
+## Reflection Questions
+
+#### **Short Answer Questions**
+
+1.  How is CCUS different from CCS? Which is EOR?
+
+2.  What fraction of CCS is from natural gas sweetening?
+
+3.  How much CO2 might be storable in geological reservoirs? How does this compare with current emissions?
+
+4.  What fraction of stored CO2 is used for EOR?
+
+5.  What are the three principles of CDR?
+
+6.  How much CO2 removal might the world have to do in order to reach our 2°C climate change target? How does this compare with current emissions? How much are we removing now?
+
+#### **Long Answer Questions**
+
+1.  What is carbon capture and storage? How/where is the CO2 captured and where is it stored?
+
+2.  What differentiates the three different approaches to CCS?
+
+3.  Do you think that CCS will become better/more cost-effective in the future? Why/not?
+
+4.  How is CCS different from terrestrial sequestration?
+
+5.  If captured CO2 is used for enhanced oil recovery, how is this climate-beneficial? Based on your answer, should we encourage more CCS for EOR or not?
+
+6.  What are the different ways that we might remove CO2 from the atmosphere? For each, how is it removed and where is it stored?
+
+7.  What are the geological storage options for captured CO2? Which are best? Which are used now?
+
+8.  What makes some approaches to CDR more attractive than others? Give examples and back your answer with data.
+
+9.  From a carbon cycle perspective, explain how BECCS is a carbon-negative source of liquid fuel.
+
+10. Where will the land come from for BECCS? What are the costs? Can we afford to allocate enough land?
+
+11. What is climate intervention? Describe different approaches to climate intervention and their associated risks/benefits?
+
+12. Is climate intervention feasible?
+
+13. What do we need to know (that we don’t already) before we can evaluate the risk of climate intervention? How can we do that?
+
+14. How does the potential of climate intervention complicate emission reduction negotiations?
+
+15. If you were charged with making a decision about a CDR, CCS, or climate intervention technology to invest in, which would you choose? Why?

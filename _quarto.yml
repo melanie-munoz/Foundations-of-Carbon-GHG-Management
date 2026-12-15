@@ -1,15 +1,28 @@
 project: 
-  type: website
+  type: book
   output-dir: docs
 
-website:
-  title: "ESS524"
-  navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - href: about.qmd
-        text: About
+book:
+  title: "Foundations of Carbon/GHG Management"
+  author: "Melanie Munoz"
+  search: true
+  sidebar:
+    tools:
+      - icon: github
+        href: https://github.com/melanie-munoz
+  chapters:
+    - text: "Welcome"
+      href: index.qmd
+    - part: "Course Units"
+      chapters:
+        - unit1.qmd
+        - unit1.2.qmd
+        - energy.qmd
+        - unit3.qmd
+        - unit3.2.qmd
+        - unit4.qmd
+        - unit5.qmd
+        - unit6.qmd
     
 
 format:
@@ -17,6 +30,8 @@ format:
     theme: cosmo
     css: styles.css
     toc: true
+    number-sections: false
+
 
 
 

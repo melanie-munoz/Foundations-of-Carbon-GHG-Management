@@ -1,11 +1,23 @@
 ---
-title: "Foundations of Carbon/GHG Management"
+title: "Welcome"
 ---
 
-This is a Quarto website.
+## Welcome
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Welcome! This site is a personal study resource on carbon and greenhouse gas (GHG) management. It organizes key concepts, methods, and questions I have encountered in my studies, and it is shared in the hope that it will be useful to others interested in the field.
 
-```{r}
-1 + 1
-```
+## Purpose & Goals
+
+By working through the site, readers should be able to:
+
+- Explain the major frameworks used to account for GHG emissions
+
+- Identify emission sources across energy, transportation, industry, land, and agriculture
+
+- Evaluate carbon removal and climate intervention approaches
+
+## Navigating this Site
+
+#### **Disclaimer**
+
+*This is an independent, personal project. It isn't official course material, and it doesn't represent Colorado State University. Please check the linked sources for authoritative information.*
