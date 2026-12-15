@@ -8,7 +8,7 @@ title: "6. Land Use & Forestry Sector"
 
 1.  **What are co-benefits in the context of forest carbon projects, and why are they important?**
 
-    - Co-benefits are the social and environmental gains a project delivers beyond carbon removal. Examples are biodiversity protection, local jobs and income, and community well-being. Standards such as Verra's Climate, Community and Biodiversity (CCB) Standards label and verify them. They matter for three reasons:[research.csiro+2]{.underline}
+    - Co-benefits are the social and environmental gains a project delivers beyond carbon removal. Examples are biodiversity protection, local jobs and income, and community well-being. Standards such as Verra's Climate, Community and Biodiversity (CCB) Standards label and verify them. They matter for three reasons:
 
       - They give buyers more value than the carbon alone.
 
