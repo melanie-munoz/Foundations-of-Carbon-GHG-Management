@@ -1,0 +1,179 @@
+---
+title: "4. Transportation Sector"
+---
+
+Sustainable Aviation Fuel (SAF)
+
+Biofuel
+
+## Reflection Questions
+
+#### **Short Answer Questions**
+
+1.  **What fraction of global emissions are attributable to the transportation sector?**
+
+    - About 15% of global emissions come from transportation. In the US the share is much higher, at about 25%, and transportation has been the largest source of US emissions since around 2015.
+
+2.  **What are the products and reactants of the Fischer-Tropsch process?**
+
+    - **Reactants:** carbon monoxide (CO) and hydrogen gas (H₂). The transcript also says the carbon can come from CO₂, which is converted to carbon monoxide by the reverse water gas shift step in the power-to-liquid route.
+
+    - **Products:** liquid hydrocarbon fuels, including jet fuel. The transcript says "carbohydrates," which is likely a transcription slip for hydrocarbons, so I used hydrocarbons.
+
+3.  **How many EJ of energy is SAF forecast to require? How does this compare with current biomass use?**
+
+    - Sustainable aviation fuel is forecast to need about 24 additional exajoules (EJ) of energy from biomass. The world uses about 40 EJ of biomass energy today, so that is roughly a 60% increase on top of current use.
+
+    - Even the prudent estimate for 2050 is only about 50 EJ, which is about 10 EJ more than today. That can't cover the 24 EJ, and other sectors will be competing for the same biomass.
+
+4.  **How many km^2^ of land are used for agriculture globally? What fraction of that planted with crops?**
+
+    - About 48 million km² of land is used for agriculture. That's roughly 4.8 billion hectares, or more than a third of the world's land area, as of 2023. The FAO's 2024 figure is slightly lower, at 4.6 billion hectares.
+
+    - About one-third of that is cropland, or roughly 16 million km² (1.6 billion hectares). The other two-thirds is permanent meadows and pasture used for grazing.
+
+5.  **What fraction of US corn production is used for biofuels? And for animal feed?**
+
+    - Biofuels: about 40% of the US corn crop.
+
+    <!-- -->
+
+    - Animal feed: about 36% of the US corn crop.
+
+6.  If you have to pick one color from the rainbow of alternatives for Hydrogen, which one would that be? Why?
+
+#### **Long Answer Questions**
+
+1.  **What are the key challenges and opportunities for integrating renewable energy sources into the transportation sector?**
+
+    - **Opportunities**
+
+      - Incentives such as tax credits, charging infrastructure and state and local programs are speeding up adoption of electric vehicles, buses and freight vehicles.
+
+      - Electric vehicles are growing faster than other vehicles, and batteries are getting cheaper, lighter, faster-charging and longer-range.
+
+      - Passenger cars, light trucks and two- and three-wheelers are expected to move to batteries.
+
+    - **Challenges**
+
+      - Battery-powered medium and heavy trucks are still a small share of sales, and hydrogen may be needed instead.
+
+      - Aviation depends on liquid fuels. Sustainable aviation fuel (SAF) is the main route, but supply is tiny compared with the roughly 450 billion liters a year needed by 2050.
+
+      - Biomass supply (about 50 exajoules by 2050 versus about 40 today) can't cover the extra 24 exajoules SAF needs, and other sectors compete for it.
+
+      - Counting indirect land use change can make some biofuels look no better than petroleum jet fuel.
+
+      - Shipping relies on heavy fuel oils, which are hard to replace.
+
+      - Hydrogen demand far exceeds clean supply.
+
+2.  **How do the lifetimes of different vehicle types constrain the rate of transition to carbon-free energy sources?**
+
+    - **Cars and light vehicles:** These are the fastest to change. Batteries are already taking over new sales, and the lecture expects passenger cars, light trucks and two- and three-wheelers to follow.
+
+    <!-- -->
+
+    - **Trucks:** Batteries are proving hard to use in medium and heavy trucks. Their share of sales is small, so turnover will be slower. Hydrogen may be needed instead.
+
+    - **Shipping:** Ships run on heavy fuel oils that have been embedded in the industry for a long time, so moving away from them will be difficult.
+
+    - **Aviation:** Planes need liquid fuels, and there are no ready alternatives, so aviation is the hardest to change.
+
+3.  **Does Wright’s law apply to the transportation sector? Where/where not? Why/why not?**
+
+    - Yes, but only in part. Wright's law says costs fall each time total production doubles.
+
+    - Where it applies: EVs, batteries and electric buses. They are mass-produced, so costs keep falling as volume grows. Battery prices are dropping and EV growth is rapid.
+
+    - Where it doesn't:
+
+      - Sustainable aviation fuel: Its limit is the supply of biomass, which making more doesn't fix.
+
+      - Planes and ships: They're built in small numbers and last decades, so there's little chance to learn from repeated production.
+
+      - Hydrogen planes: They're too early for production to have scaled.
+
+4.  **Are batteries a feasible solution for aviation? Why/not?**
+
+    - Not for most flying today. Jets need fuel with the right balance of energy per unit of mass and energy per unit of volume, and liquid fuels have it. That's why long-distance flight works so efficiently on them.
+
+    - Batteries are used mainly where weight matters less, like cars, buses and light trucks. Even medium and heavy trucks are struggling with batteries, and planes are harder still. Aviation is one of the hardest sectors to decarbonize.
+
+    - The expected routes for aviation are sustainable aviation fuel, which works as a drop-in replacement for jet fuel, and hydrogen planes in the distant future.
+
+5.  **What are sustainable aviation fuels and where do they come from?**
+
+    - Sustainable aviation fuel (SAF) is fuel with the same qualities as jet fuel. It can replace jet fuel directly or be blended with it, while staying safe and reliable for flying.
+
+    - **Where it comes from**
+
+      - **Biomass:** Plant material is heated and broken down into carbon monoxide and hydrogen, which are then built into liquid fuel by the Fischer-Tropsch process. This is the main source today, but it's costly in energy and money.
+
+      - **Power-to-liquid:** Captured CO₂ is combined with hydrogen made by electrolysis using clean electricity. The same process then makes liquid fuel.
+
+    - Fuels in the US count as sustainable only if they cut life-cycle emissions by at least 50% versus petroleum jet fuel. This is where accounting for indirect land use matters. Fuels like corn ethanol and palm-oil-based fuel don't qualify.
+
+    - Supply is the big problem. The industry needs about 450 billion liters a year by 2050, but biomass is limited.
+
+6.  **Some land under conservation in the U.S. is being converted to cropland for corn due to rising prices for biofuels. What effect will this have on food production and nutrition?**
+
+    - **Food production**
+
+      - **Less corn for food and feed:** Biofuels already take about 35–40% of US corn. More corn going to fuel means less is left for feed and food.
+
+      - **Higher prices:** Corn is a traded commodity, so tighter supply pushes prices up. That draws more land into farming elsewhere in the world, which is indirect land use change.
+
+      - **Replacing, not adding, food:** Converting conservation land adds cropland, but the corn mostly goes to fuel, not to extra food.
+
+      **Nutrition**
+
+      - **Feed and calories:** Most US corn was fed to animals before the biofuel mandate. Higher prices would raise the cost of meat and dairy feed.
+
+      - **Protein:** About a third of global protein comes from meat and dairy.
+
+      - **Who is hurt:** Higher food prices would hit people in poorer countries hardest, and they depend on grain imports. This is my inference, not a point from the lecture.
+
+7.  **How is it possible that SAF produced using ethanol would lead to an *increase* in GHG emissions?**
+
+    - The cause is indirect land use change, which the fuel's own production doesn't show.
+
+      1.  Making ethanol-based SAF needs corn, which raises the corn price.
+
+      2.  The higher price pushes farmers elsewhere in the world to plow new land to grow more corn.
+
+      3.  That land, often forest, loses stored carbon and stops taking up CO₂, and those emissions come from the fuel's demand.
+
+    - Counting only the farm-to-fuel steps, ethanol SAF can look good. Once the land-use emissions are added, many of these fuels move above the 50% cutoff. Corn ethanol and palm-oil-based fuels fail to qualify as SAF. Some can even end up as bad as or worse than petroleum jet fuel.
+
+8.  **How might urban planning and public transportation policies reduce GHG emissions from the transportation sector?**
+
+    - People drive more as they get wealthier, and passenger vehicles produce most road emissions. Urban planning and transit policy reduce emissions by cutting how much people drive and by moving trips onto lower-emission modes. Electric buses, which are growing in many parts of the world, cut emissions further.
+
+    - Mixed-use zoning puts homes, jobs and shops close together, which shortens trips and makes walking, cycling and transit practical. One US study found zoning reforms along transit corridors could cut vehicle miles traveled by up to 13% and GHG emissions by up to 14%. Per passenger-mile, heavy rail emits about 75% less than driving alone, light rail 57% less and buses 32% less .
+
+9.  **Do you agree with the IEA 2020 forecast of future transportation emissions (\[Energy Technology Perspectives 2020, page 154; slide 10, Transportation emissions lecture)? Explain.**
+
+    - I partly agree. The IEA's forecast of big cuts in transport emissions is realistic, but I doubt emissions will drop close to zero.
+
+    - **Where I agree:** The IEA's Sustainable Development Scenario has most transport modes decarbonized by 2070. Trucking, shipping and aviation still emit about 1.0 GtCO₂. This matches your notes, where cars and other light vehicles electrify first and aviation and shipping are the hardest.
+
+    - **Where I doubt it:** The IEA expects alternative fuels such as hydrogen, synthetic fuels and biofuels to supply 55–80% of energy in trucking, shipping and aviation. Your notes point to limits on that:[[iea]{.underline}](https://www.iea.org/reports/energy-technology-perspectives-2020)
+
+      - Sustainable aviation fuel would need about 24 extra exajoules of biomass energy, but the prudent supply estimate is only about 50 exajoules by 2050, against 40 today.
+
+      <!-- -->
+
+      - Other sectors compete for the same biomass and hydrogen.
+
+      - Indirect land use change can wipe out the emissions benefit of biofuels.
+
+      - Hydrogen planes are a long way off, and clean hydrogen supply is limited.
+
+    - The IEA also says nearly 60% of the cumulative reductions in long-distance transport and heavy industry rely on technologies that are only at demonstration or prototype stage today. So I'd expect large reductions, but the IEA's near-zero outcome depends on technologies that aren't proven at scale.
+
+10. **Do you think that the IATA will achieve its goal of net zero by 2050? Compared to the 2005 baseline (slide 4, SAF lecture), what’s your estimate on how many tons of offsets they’ll have to purchase to achieve it? Is it under/over their estimate?**
+
+    - No, I don't think IATA will reach net zero by 2050 on its own. Sustainable aviation fuel (SAF) is supposed to deliver most of the cuts, but it's under 1% of jet fuel today.
+
+    - Because SAF will likely fall short, I expect IATA will have to buy more offsets than it plans for, probably two to three times as many. That figure is a rough guess of mine, not a number from your notes.

@@ -2,50 +2,185 @@
 title: "3. Energy Sector"
 ---
 
-Energy is a central topic for any discussion about sustainability and climate change. Energy use permeates every aspect of our everyday lives, from the electricity that powers our homes to the fuel that powers our transportation systems. It is crucial to have an understanding of the forms and sources of energy, how they're harnessed and used, and their broader impacts, including greenhouse gas emissions
+Energy is a central topic for any discussion about sustainability and climate change. Energy use permeates every aspect of our everyday lives, from the electricity that powers our homes to the fuel that powers our transportation systems. It is crucial to have an understanding of the forms and sources of energy, how they're harnessed and used, and their broader impacts, including greenhouse gas emissions.
 
 ## 3.1 Energy
 
-#### Sources of Energy
+Most greenhouse gas emissions come from producing and using energy, so managing carbon starts with understanding energy. Cutting emissions isn't only about using less energy, because energy use is tied to human well-being. Countries that use more electricity per person tend to have higher human development, meaning longer, healthier, richer lives.
 
-1.  Solar
+More electricity per person goes with higher human development, so more energy generally means longer, healthier, richer lives. About 1.5 billion people still lack electricity. Global use is about 637 quads and is forecast to keep growing, mostly in Asia. More energy is good if it's clean, but fossil fuels still supply about 75%.
 
-2.  Biomass
+### Sources of Energy
 
-3.  Geothermal
+The primary sources are solar, biomass, geothermal, coal, hydropower, petroleum (oil), natural gas, wind, and nuclear. Most trace back to the sun, including fossil fuels. Geothermal comes from Earth's internal heat and nuclear from energy inside atoms.
 
-4.  Coal
+Hydrogen isn't on the list because it's an energy carrier. We make it from something else and use it to move or store energy. It gets attention because natural hydrogen deposits may exist underground, possibly 5 to 6 trillion tons, but that is speculative. Ocean power is too small to count yet.
 
-5.  Hydro-power
+### Units
 
-6.  Petroleum (Oil)
+A gigawatt measures power, not energy. One gigawatt is a lot, roughly the output of a large power plant or a few hundred thousand homes. A quad is a quadrillion BTUs, and the US uses about 100 quads a year.
 
-7.  Natural Gas
+### Energy density and specific energy (outside)
 
-8.  Wind
+Energy density is energy per volume and specific energy is energy per mass. Storage that must be light, like an aircraft's, needs high specific energy. Storage that must be compact, like a car's tank, needs high energy density. Charcoal and low-grade coal score poorly on both.
 
-9.  Nuclear
+### Sankey diagram
+
+US energy runs about 100 quads in and only about 33 comes out as useful service. Natural gas is about 33% of US use. Fossil fuels are coal, oil, and natural gas, and in the US petroleum is first, then gas, then coal (EIA, 2025).
+
+### Rejected energy
+
+This is energy that provides no useful service, mostly waste heat plus noise and vibration. It's so large because most of our energy comes from burning fuel, and heat engines can't convert all of that heat into motion or electricity. We can cut it with EVs, wind and solar, and combined-cycle gas plants, and we should, since wasted energy is wasted fuel and emissions.
 
 ## 3.2 Coal
 
-Coals primary use is electricity generation. The way that we use coal to generate electricity is pretty inefficient. Only about a third of the energy that is embodied in coal actually makes it into useful energy services. The rest is rejected energy: heat, vibration, and noise.
+Coal's primary use is electricity generation, with a little for industry such as steel. Only about a third of its energy becomes useful electricity. The rest is rejected energy: heat, vibration, and noise.
 
-Process
+### Process
 
-1.  Coal enters the plant where it is crushed or pulverized
-2.  Goes into a boiler where it's burned (releasing energy)
+1.  Coal enters the plant and is crushed or pulverized.
+
+2.  It burns in a boiler, releasing the energy in its chemical bonds as heat.
+
+3.  The heat makes steam.
+
+4.  The steam turns a turbine, which generates electricity.
+
+5.  A condenser uses cooling water to turn the steam back into water.
+
+6.  Solid waste comes out the bottom and pollutants out the stack, and much of the plant is built to manage these.
+
+### Key facts
+
+The US had 216 coal plants in fall 2023, producing about 16% of its electricity. Coal is baseload power, meaning it runs nearly all the time (Rawhide runs at about a 97% capacity factor). World reserves are about 1.3 trillion tons, enough for about 133 years at current use. Coal also has poor CO2 per useful energy because it contains nitrogen and sulfur (which cause acid rain) and many bonds to break.
+
+### Why we won't use more coal
+
+US coal power is down to about 58% of its 2011 peak, and Rawhide Unit 1 closes by 2030. Air pollution, cheap gas, and cheap wind and solar are driving the decline. Often it costs more to run an existing coal plant than to build new carbon-free power. China and India are still adding coal, though.
 
 ## 3.3 Petroleaum (Oil)
 
+### Uses
+
+Oil is mostly used for transportation, and only about 25% of its energy becomes motion. A barrel is refined into gasoline, diesel, jet fuel, lubricants, waxes, and plastics. Replacing oil means replacing these feedstocks too, not just fuel.
+
+### Supply
+
+The US is the top producer and now a net exporter, thanks to fracking of shale (tight) oil. Oil production keeps rising, so we won't run out soon.
+
+### Tar sands
+
+These are low-quality hydrocarbons mixed with minerals, in Canada, with about 1.8 trillion barrels. Extraction takes a lot of energy, so they have a poor CO2 footprint per useful energy. That's why environmentalists object (other impacts such as land and water are outside). Oil shale (about 2.2 trillion barrels) is a different thing and isn't being harvested.
+
+### Substitutes
+
+Electric vehicles are the main replacement, converting about 90% of battery energy to motion versus 16 to 25% for gasoline. Exxon's outlook has oil and gas near 50% of energy through 2050, with jet fuel and chemical feedstocks offsetting falling gasoline, plus carbon capture and storage. That's inconsistent with the 2°C target.
+
 ## 3.4 Natural Gas
+
+### Why it beats oil and coal
+
+Gas has fewer pollutants and a better CO2-to-useful-work ratio. Gas power plants turn almost 40% of the energy into electricity versus about a third for coal. Gas is also easy to pipe to homes, where it's used mostly for heating. Per unit mass, it releases less CO2 than coal because methane is mostly hydrogen, which burns to water (outside).
+
+### The revolution
+
+Three technologies working together made shale gas and oil reachable: faster drilling, directional drilling that turns into thin shale layers, and fracking (high-pressure water, fluids, and sand that crack the rock). The result is massive growth in US production and a net-exporter status. Cheap gas displaced coal, but it also competes with renewables.
+
+### Arguments against gas as a bridge
+
+Natural gas is mostly methane, which has a GWP100 of about 28, so leaks along the production chain can cancel its CO2 advantage. Building more gas infrastructure can also lock in fossil use and slow the shift to carbon-free power.
+
+### Quick facts
+
+Flaring burns gas that can't be captured or sold, and burning turns methane into less potent CO2 (outside). The US is the world's largest producer. I couldn't confirm the largest exporter.
 
 ## 3.5 Carbon-Free Electricity
 
+### The Mix
+
+Carbon-free sources made about 41% of US electricity in 2022, mostly nuclear. Solar was about 3.4% and hydro about 6%. Geothermal is tiny. Geothermal counts as renewable because Earth's heat is vast and recharges if not overused (outside). Solar converts light directly, and wind turns a turbine with no steam, so both are much more efficient than burning fuel.
+
+### Wind vs. Other Renewables
+
+Wind needs no heat conversion, works onshore or offshore, and is cheap and getting cheaper.
+
+### Solar barriers
+
+Good sites are often far from people, so transmission is needed. Solar is intermittent, and installation and permitting costs are high.
+
+### Balancing the grid
+
+Supply must always equal demand, because customers expect it to work every time. Storage like pumped hydro and batteries helps, and so does managing demand, for example charging cars when power is abundant. Solar and wind plus storage can already be cheaper than fossil fuel power.
+
+### Dispatch and duck curve (outside)
+
+A dispatch curve orders power plants by cost to meet demand. The duck curve shows solar flooding the grid midday, then demand ramping steeply as the sun sets. That forces fast-ramping backup, storage, or demand shifting.
+
+### PRPA's peakers
+
+Gas peakers fire up fast when wind and solar fall short, so PRPA can use them as backup without running them often.
+
+### Hydropower
+
+It's mixed. Flooded plants and soils decompose and release methane, so some reservoirs are sources. Others act as sinks. New dams also have social and downstream impacts.
+
 ## 3.6 Methane
+
+### Who makes it
+
+Bacteria and archaea produce methane where oxygen is low, such as wetlands, rice paddies, landfills, manure, termite guts, and cattle. They aren't wasting it. Methanogens use hydrogen to reduce CO2 and gain energy, and methane is the leftover product. Methanotrophs then use methane as fuel, so both making and eating it are redox reactions. Redox means reduction-oxidation (outside).
+
+### Termites and Ruminants
+
+Both rely on gut microbes to break down tough plant material, and methane is the byproduct.
+
+### Sources
+
+Natural sources, mostly wetlands and inland waters, are about half of emissions. Human sources, mainly fossil fuel leaks, rice, livestock, and landfills, are the other half. Human activity has doubled methane flux. We get food, waste disposal, and energy from these activities.
+
+### Fate and feedbacks
+
+Methane is destroyed in soils, in the stratosphere, and mostly by OH radicals in the troposphere. The breakdown makes CO2 and water vapor, and can also form ozone. Warming drives a vicious cycle: melting permafrost, wetlands, and hydrates release more methane, which warms the planet more.
 
 ## 3.7 GWP & Short-lived Pollutants
 
+### GWP100
+
+CO2 is 1, methane about 28 (23 in one lecture, a conflict worth preserving), and N2O about 275. The three components of GWP (outside) are how strongly a gas traps heat, how long it lasts, and the time horizon used.
+
+### GWP\*
+
+It tracks changes in emissions rate, so a gas like methane that disappears in years isn't treated like a long-lived one. It could be unfair because it depends on past emissions, rewarding countries that already emit a lot and penalizing developing ones.[csmonitor+2]{.underline}
+
+### Short-lived pollutants
+
+For: cutting methane works fast, and it reduces ozone. Against: CO2 persists for centuries and drives long-term warming, so cutting methane could distract from it.
+
+### Water vapor
+
+It's a greenhouse gas but lasts only 2 to 3 days, and our influence on its levels is limited, so there's little to reduce.
+
 ## 3.8 Energy Transitions
+
+### History
+
+Biomass came first and never disappeared. Coal rose next, then oil, which grew from near zero through automobiles, then gas and nuclear. Changes were rapid and not linear.
+
+### Fossil reserves won't be the limit
+
+Coal, oil, and gas are abundant, so the real limits are the 2°C target, cost, and policy.
+
+### Why solar fell in price
+
+Learning by doing, a pattern known as Wright's law: each doubling of production cuts costs by a fixed percentage. Panels now cost about \$0.05 per watt, and further drops depend on cheaper installation and streamlined permitting.
+
+### Coal and nuclear
+
+Coal has no more learning to do, and nuclear builds are mostly one-offs. Standardized or modular plants could change that.
+
+### The future
+
+We'll use more energy, increasingly from carbon-free sources. I think electricity will get cheaper as solar, wind, and storage keep falling, though minerals for batteries are a risk.
 
 ## Reflection Questions
 
@@ -79,11 +214,11 @@ Process
 
     - One GW is 1,000,000,000 watts or 1,000 megawatts. It is a lot and roughly the output of one large power plant. One GW is often said to power about 750,000 average US homes.
 
-3.  What is a quad? How many quads of energy does the US use annually?
+3.  **What is a quad? How many quads of energy does the US use annually?**
 
-    - **What is a quad?** A quad is a quadrillion British thermal units (BTUs). A BTU is an old-fashioned measure of heat. It's the heat needed to raise a small volume of water, which your lecturer thinks is a pound, by one degree Fahrenheit. It's also about the energy in one match.
+    - A quad is a quadrillion British thermal units (BTUs). A BTU is an old measure of heat, roughly the energy in one match.
 
-    - **How many quads does the US use each year?** About 100 quads. The lecturer calls it a nice round number that has been stable for years. It was about 100.3 in 2022 and about 100.6 in 2023, and the lecturer wants you to remember "100 quads."
+    - The US uses about 100 quads a year. The EIA reported 100.3 quads for 2022 and 100.6 for 2023.
 
 4.  **What are the three main types of fossil fuels? Which does the US use the most?**
 

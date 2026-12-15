@@ -1,5 +1,5 @@
 ---
-title: "6. Agriculture Sector"
+title: "7. Agriculture Sector"
 ---
 
 ## Reflection Questions
@@ -21,6 +21,12 @@ title: "6. Agriculture Sector"
 7.  What’s the GWP of N~2~O? How important is it in terms of radiative forcing?
 
 8.  What fraction of livestock are raised on pasture? How does this affect strategies to reduce CH~4~emissions from enteric fermentation?
+
+9.  How many km^2^ of land are used for agriculture globally? What fraction of that planted with crops?
+
+    - About 48 million km² of land is used for agriculture. That's roughly 4.8 billion hectares, or more than a third of the world's land area, as of 2023. The FAO's 2024 figure is slightly lower, at 4.6 billion hectares.
+
+    - About one-third of that is cropland, or roughly 16 million km² (1.6 billion hectares). The other two-thirds is permanent meadows and pasture used for grazing.
 
 #### **Long Answer Questions**
 

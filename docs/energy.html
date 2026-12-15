@@ -183,14 +183,66 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#energy" id="toc-energy" class="nav-link active" data-scroll-target="#energy">3.1 Energy</a></li>
-  <li><a href="#coal" id="toc-coal" class="nav-link" data-scroll-target="#coal">3.2 Coal</a></li>
-  <li><a href="#petroleaum-oil" id="toc-petroleaum-oil" class="nav-link" data-scroll-target="#petroleaum-oil">3.3 Petroleaum (Oil)</a></li>
-  <li><a href="#natural-gas" id="toc-natural-gas" class="nav-link" data-scroll-target="#natural-gas">3.4 Natural Gas</a></li>
-  <li><a href="#carbon-free-electricity" id="toc-carbon-free-electricity" class="nav-link" data-scroll-target="#carbon-free-electricity">3.5 Carbon-Free Electricity</a></li>
-  <li><a href="#methane" id="toc-methane" class="nav-link" data-scroll-target="#methane">3.6 Methane</a></li>
-  <li><a href="#gwp-short-lived-pollutants" id="toc-gwp-short-lived-pollutants" class="nav-link" data-scroll-target="#gwp-short-lived-pollutants">3.7 GWP &amp; Short-lived Pollutants</a></li>
-  <li><a href="#energy-transitions" id="toc-energy-transitions" class="nav-link" data-scroll-target="#energy-transitions">3.8 Energy Transitions</a></li>
+  <li><a href="#energy" id="toc-energy" class="nav-link active" data-scroll-target="#energy">3.1 Energy</a>
+  <ul class="collapse">
+  <li><a href="#sources-of-energy" id="toc-sources-of-energy" class="nav-link" data-scroll-target="#sources-of-energy">Sources of Energy</a></li>
+  <li><a href="#units" id="toc-units" class="nav-link" data-scroll-target="#units">Units</a></li>
+  <li><a href="#energy-density-and-specific-energy-outside" id="toc-energy-density-and-specific-energy-outside" class="nav-link" data-scroll-target="#energy-density-and-specific-energy-outside">Energy density and specific energy (outside)</a></li>
+  <li><a href="#sankey-diagram" id="toc-sankey-diagram" class="nav-link" data-scroll-target="#sankey-diagram">Sankey diagram</a></li>
+  <li><a href="#rejected-energy" id="toc-rejected-energy" class="nav-link" data-scroll-target="#rejected-energy">Rejected energy</a></li>
+  </ul></li>
+  <li><a href="#coal" id="toc-coal" class="nav-link" data-scroll-target="#coal">3.2 Coal</a>
+  <ul class="collapse">
+  <li><a href="#process" id="toc-process" class="nav-link" data-scroll-target="#process">Process</a></li>
+  <li><a href="#key-facts" id="toc-key-facts" class="nav-link" data-scroll-target="#key-facts">Key facts</a></li>
+  <li><a href="#why-we-wont-use-more-coal" id="toc-why-we-wont-use-more-coal" class="nav-link" data-scroll-target="#why-we-wont-use-more-coal">Why we won’t use more coal</a></li>
+  </ul></li>
+  <li><a href="#petroleaum-oil" id="toc-petroleaum-oil" class="nav-link" data-scroll-target="#petroleaum-oil">3.3 Petroleaum (Oil)</a>
+  <ul class="collapse">
+  <li><a href="#uses" id="toc-uses" class="nav-link" data-scroll-target="#uses">Uses</a></li>
+  <li><a href="#supply" id="toc-supply" class="nav-link" data-scroll-target="#supply">Supply</a></li>
+  <li><a href="#tar-sands" id="toc-tar-sands" class="nav-link" data-scroll-target="#tar-sands">Tar sands</a></li>
+  <li><a href="#substitutes" id="toc-substitutes" class="nav-link" data-scroll-target="#substitutes">Substitutes</a></li>
+  </ul></li>
+  <li><a href="#natural-gas" id="toc-natural-gas" class="nav-link" data-scroll-target="#natural-gas">3.4 Natural Gas</a>
+  <ul class="collapse">
+  <li><a href="#why-it-beats-oil-and-coal" id="toc-why-it-beats-oil-and-coal" class="nav-link" data-scroll-target="#why-it-beats-oil-and-coal">Why it beats oil and coal</a></li>
+  <li><a href="#the-revolution" id="toc-the-revolution" class="nav-link" data-scroll-target="#the-revolution">The revolution</a></li>
+  <li><a href="#arguments-against-gas-as-a-bridge" id="toc-arguments-against-gas-as-a-bridge" class="nav-link" data-scroll-target="#arguments-against-gas-as-a-bridge">Arguments against gas as a bridge</a></li>
+  <li><a href="#quick-facts" id="toc-quick-facts" class="nav-link" data-scroll-target="#quick-facts">Quick facts</a></li>
+  </ul></li>
+  <li><a href="#carbon-free-electricity" id="toc-carbon-free-electricity" class="nav-link" data-scroll-target="#carbon-free-electricity">3.5 Carbon-Free Electricity</a>
+  <ul class="collapse">
+  <li><a href="#the-mix" id="toc-the-mix" class="nav-link" data-scroll-target="#the-mix">The Mix</a></li>
+  <li><a href="#wind-vs.-other-renewables" id="toc-wind-vs.-other-renewables" class="nav-link" data-scroll-target="#wind-vs.-other-renewables">Wind vs.&nbsp;Other Renewables</a></li>
+  <li><a href="#solar-barriers" id="toc-solar-barriers" class="nav-link" data-scroll-target="#solar-barriers">Solar barriers</a></li>
+  <li><a href="#balancing-the-grid" id="toc-balancing-the-grid" class="nav-link" data-scroll-target="#balancing-the-grid">Balancing the grid</a></li>
+  <li><a href="#dispatch-and-duck-curve-outside" id="toc-dispatch-and-duck-curve-outside" class="nav-link" data-scroll-target="#dispatch-and-duck-curve-outside">Dispatch and duck curve (outside)</a></li>
+  <li><a href="#prpas-peakers" id="toc-prpas-peakers" class="nav-link" data-scroll-target="#prpas-peakers">PRPA’s peakers</a></li>
+  <li><a href="#hydropower" id="toc-hydropower" class="nav-link" data-scroll-target="#hydropower">Hydropower</a></li>
+  </ul></li>
+  <li><a href="#methane" id="toc-methane" class="nav-link" data-scroll-target="#methane">3.6 Methane</a>
+  <ul class="collapse">
+  <li><a href="#who-makes-it" id="toc-who-makes-it" class="nav-link" data-scroll-target="#who-makes-it">Who makes it</a></li>
+  <li><a href="#termites-and-ruminants" id="toc-termites-and-ruminants" class="nav-link" data-scroll-target="#termites-and-ruminants">Termites and Ruminants</a></li>
+  <li><a href="#sources" id="toc-sources" class="nav-link" data-scroll-target="#sources">Sources</a></li>
+  <li><a href="#fate-and-feedbacks" id="toc-fate-and-feedbacks" class="nav-link" data-scroll-target="#fate-and-feedbacks">Fate and feedbacks</a></li>
+  </ul></li>
+  <li><a href="#gwp-short-lived-pollutants" id="toc-gwp-short-lived-pollutants" class="nav-link" data-scroll-target="#gwp-short-lived-pollutants">3.7 GWP &amp; Short-lived Pollutants</a>
+  <ul class="collapse">
+  <li><a href="#gwp100" id="toc-gwp100" class="nav-link" data-scroll-target="#gwp100">GWP100</a></li>
+  <li><a href="#gwp" id="toc-gwp" class="nav-link" data-scroll-target="#gwp">GWP*</a></li>
+  <li><a href="#short-lived-pollutants" id="toc-short-lived-pollutants" class="nav-link" data-scroll-target="#short-lived-pollutants">Short-lived pollutants</a></li>
+  <li><a href="#water-vapor" id="toc-water-vapor" class="nav-link" data-scroll-target="#water-vapor">Water vapor</a></li>
+  </ul></li>
+  <li><a href="#energy-transitions" id="toc-energy-transitions" class="nav-link" data-scroll-target="#energy-transitions">3.8 Energy Transitions</a>
+  <ul class="collapse">
+  <li><a href="#history" id="toc-history" class="nav-link" data-scroll-target="#history">History</a></li>
+  <li><a href="#fossil-reserves-wont-be-the-limit" id="toc-fossil-reserves-wont-be-the-limit" class="nav-link" data-scroll-target="#fossil-reserves-wont-be-the-limit">Fossil reserves won’t be the limit</a></li>
+  <li><a href="#why-solar-fell-in-price" id="toc-why-solar-fell-in-price" class="nav-link" data-scroll-target="#why-solar-fell-in-price">Why solar fell in price</a></li>
+  <li><a href="#coal-and-nuclear" id="toc-coal-and-nuclear" class="nav-link" data-scroll-target="#coal-and-nuclear">Coal and nuclear</a></li>
+  <li><a href="#the-future" id="toc-the-future" class="nav-link" data-scroll-target="#the-future">The future</a></li>
+  </ul></li>
   <li><a href="#reflection-questions" id="toc-reflection-questions" class="nav-link" data-scroll-target="#reflection-questions">Reflection Questions</a></li>
   <li><a href="#resources" id="toc-resources" class="nav-link" data-scroll-target="#resources">Resources</a></li>
   </ul>
@@ -218,50 +270,185 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Energy is a central topic for any discussion about sustainability and climate change. Energy use permeates every aspect of our everyday lives, from the electricity that powers our homes to the fuel that powers our transportation systems. It is crucial to have an understanding of the forms and sources of energy, how they’re harnessed and used, and their broader impacts, including greenhouse gas emissions</p>
+<p>Energy is a central topic for any discussion about sustainability and climate change. Energy use permeates every aspect of our everyday lives, from the electricity that powers our homes to the fuel that powers our transportation systems. It is crucial to have an understanding of the forms and sources of energy, how they’re harnessed and used, and their broader impacts, including greenhouse gas emissions.</p>
 <section id="energy" class="level2">
 <h2 class="anchored" data-anchor-id="energy">3.1 Energy</h2>
-<section id="sources-of-energy" class="level4">
-<h4 class="anchored" data-anchor-id="sources-of-energy">Sources of Energy</h4>
-<ol type="1">
-<li><p>Solar</p></li>
-<li><p>Biomass</p></li>
-<li><p>Geothermal</p></li>
-<li><p>Coal</p></li>
-<li><p>Hydro-power</p></li>
-<li><p>Petroleum (Oil)</p></li>
-<li><p>Natural Gas</p></li>
-<li><p>Wind</p></li>
-<li><p>Nuclear</p></li>
-</ol>
+<p>Most greenhouse gas emissions come from producing and using energy, so managing carbon starts with understanding energy. Cutting emissions isn’t only about using less energy, because energy use is tied to human well-being. Countries that use more electricity per person tend to have higher human development, meaning longer, healthier, richer lives.</p>
+<p>More electricity per person goes with higher human development, so more energy generally means longer, healthier, richer lives. About 1.5 billion people still lack electricity. Global use is about 637 quads and is forecast to keep growing, mostly in Asia. More energy is good if it’s clean, but fossil fuels still supply about 75%.</p>
+<section id="sources-of-energy" class="level3">
+<h3 class="anchored" data-anchor-id="sources-of-energy">Sources of Energy</h3>
+<p>The primary sources are solar, biomass, geothermal, coal, hydropower, petroleum (oil), natural gas, wind, and nuclear. Most trace back to the sun, including fossil fuels. Geothermal comes from Earth’s internal heat and nuclear from energy inside atoms.</p>
+<p>Hydrogen isn’t on the list because it’s an energy carrier. We make it from something else and use it to move or store energy. It gets attention because natural hydrogen deposits may exist underground, possibly 5 to 6 trillion tons, but that is speculative. Ocean power is too small to count yet.</p>
+</section>
+<section id="units" class="level3">
+<h3 class="anchored" data-anchor-id="units">Units</h3>
+<p>A gigawatt measures power, not energy. One gigawatt is a lot, roughly the output of a large power plant or a few hundred thousand homes. A quad is a quadrillion BTUs, and the US uses about 100 quads a year.</p>
+</section>
+<section id="energy-density-and-specific-energy-outside" class="level3">
+<h3 class="anchored" data-anchor-id="energy-density-and-specific-energy-outside">Energy density and specific energy (outside)</h3>
+<p>Energy density is energy per volume and specific energy is energy per mass. Storage that must be light, like an aircraft’s, needs high specific energy. Storage that must be compact, like a car’s tank, needs high energy density. Charcoal and low-grade coal score poorly on both.</p>
+</section>
+<section id="sankey-diagram" class="level3">
+<h3 class="anchored" data-anchor-id="sankey-diagram">Sankey diagram</h3>
+<p>US energy runs about 100 quads in and only about 33 comes out as useful service. Natural gas is about 33% of US use. Fossil fuels are coal, oil, and natural gas, and in the US petroleum is first, then gas, then coal (EIA, 2025).</p>
+</section>
+<section id="rejected-energy" class="level3">
+<h3 class="anchored" data-anchor-id="rejected-energy">Rejected energy</h3>
+<p>This is energy that provides no useful service, mostly waste heat plus noise and vibration. It’s so large because most of our energy comes from burning fuel, and heat engines can’t convert all of that heat into motion or electricity. We can cut it with EVs, wind and solar, and combined-cycle gas plants, and we should, since wasted energy is wasted fuel and emissions.</p>
 </section>
 </section>
 <section id="coal" class="level2">
 <h2 class="anchored" data-anchor-id="coal">3.2 Coal</h2>
-<p>Coals primary use is electricity generation. The way that we use coal to generate electricity is pretty inefficient. Only about a third of the energy that is embodied in coal actually makes it into useful energy services. The rest is rejected energy: heat, vibration, and noise.</p>
-<p>Process</p>
+<p>Coal’s primary use is electricity generation, with a little for industry such as steel. Only about a third of its energy becomes useful electricity. The rest is rejected energy: heat, vibration, and noise.</p>
+<section id="process" class="level3">
+<h3 class="anchored" data-anchor-id="process">Process</h3>
 <ol type="1">
-<li>Coal enters the plant where it is crushed or pulverized</li>
-<li>Goes into a boiler where it’s burned (releasing energy)</li>
+<li><p>Coal enters the plant and is crushed or pulverized.</p></li>
+<li><p>It burns in a boiler, releasing the energy in its chemical bonds as heat.</p></li>
+<li><p>The heat makes steam.</p></li>
+<li><p>The steam turns a turbine, which generates electricity.</p></li>
+<li><p>A condenser uses cooling water to turn the steam back into water.</p></li>
+<li><p>Solid waste comes out the bottom and pollutants out the stack, and much of the plant is built to manage these.</p></li>
 </ol>
+</section>
+<section id="key-facts" class="level3">
+<h3 class="anchored" data-anchor-id="key-facts">Key facts</h3>
+<p>The US had 216 coal plants in fall 2023, producing about 16% of its electricity. Coal is baseload power, meaning it runs nearly all the time (Rawhide runs at about a 97% capacity factor). World reserves are about 1.3 trillion tons, enough for about 133 years at current use. Coal also has poor CO2 per useful energy because it contains nitrogen and sulfur (which cause acid rain) and many bonds to break.</p>
+</section>
+<section id="why-we-wont-use-more-coal" class="level3">
+<h3 class="anchored" data-anchor-id="why-we-wont-use-more-coal">Why we won’t use more coal</h3>
+<p>US coal power is down to about 58% of its 2011 peak, and Rawhide Unit 1 closes by 2030. Air pollution, cheap gas, and cheap wind and solar are driving the decline. Often it costs more to run an existing coal plant than to build new carbon-free power. China and India are still adding coal, though.</p>
+</section>
 </section>
 <section id="petroleaum-oil" class="level2">
 <h2 class="anchored" data-anchor-id="petroleaum-oil">3.3 Petroleaum (Oil)</h2>
+<section id="uses" class="level3">
+<h3 class="anchored" data-anchor-id="uses">Uses</h3>
+<p>Oil is mostly used for transportation, and only about 25% of its energy becomes motion. A barrel is refined into gasoline, diesel, jet fuel, lubricants, waxes, and plastics. Replacing oil means replacing these feedstocks too, not just fuel.</p>
+</section>
+<section id="supply" class="level3">
+<h3 class="anchored" data-anchor-id="supply">Supply</h3>
+<p>The US is the top producer and now a net exporter, thanks to fracking of shale (tight) oil. Oil production keeps rising, so we won’t run out soon.</p>
+</section>
+<section id="tar-sands" class="level3">
+<h3 class="anchored" data-anchor-id="tar-sands">Tar sands</h3>
+<p>These are low-quality hydrocarbons mixed with minerals, in Canada, with about 1.8 trillion barrels. Extraction takes a lot of energy, so they have a poor CO2 footprint per useful energy. That’s why environmentalists object (other impacts such as land and water are outside). Oil shale (about 2.2 trillion barrels) is a different thing and isn’t being harvested.</p>
+</section>
+<section id="substitutes" class="level3">
+<h3 class="anchored" data-anchor-id="substitutes">Substitutes</h3>
+<p>Electric vehicles are the main replacement, converting about 90% of battery energy to motion versus 16 to 25% for gasoline. Exxon’s outlook has oil and gas near 50% of energy through 2050, with jet fuel and chemical feedstocks offsetting falling gasoline, plus carbon capture and storage. That’s inconsistent with the 2°C target.</p>
+</section>
 </section>
 <section id="natural-gas" class="level2">
 <h2 class="anchored" data-anchor-id="natural-gas">3.4 Natural Gas</h2>
+<section id="why-it-beats-oil-and-coal" class="level3">
+<h3 class="anchored" data-anchor-id="why-it-beats-oil-and-coal">Why it beats oil and coal</h3>
+<p>Gas has fewer pollutants and a better CO2-to-useful-work ratio. Gas power plants turn almost 40% of the energy into electricity versus about a third for coal. Gas is also easy to pipe to homes, where it’s used mostly for heating. Per unit mass, it releases less CO2 than coal because methane is mostly hydrogen, which burns to water (outside).</p>
+</section>
+<section id="the-revolution" class="level3">
+<h3 class="anchored" data-anchor-id="the-revolution">The revolution</h3>
+<p>Three technologies working together made shale gas and oil reachable: faster drilling, directional drilling that turns into thin shale layers, and fracking (high-pressure water, fluids, and sand that crack the rock). The result is massive growth in US production and a net-exporter status. Cheap gas displaced coal, but it also competes with renewables.</p>
+</section>
+<section id="arguments-against-gas-as-a-bridge" class="level3">
+<h3 class="anchored" data-anchor-id="arguments-against-gas-as-a-bridge">Arguments against gas as a bridge</h3>
+<p>Natural gas is mostly methane, which has a GWP100 of about 28, so leaks along the production chain can cancel its CO2 advantage. Building more gas infrastructure can also lock in fossil use and slow the shift to carbon-free power.</p>
+</section>
+<section id="quick-facts" class="level3">
+<h3 class="anchored" data-anchor-id="quick-facts">Quick facts</h3>
+<p>Flaring burns gas that can’t be captured or sold, and burning turns methane into less potent CO2 (outside). The US is the world’s largest producer. I couldn’t confirm the largest exporter.</p>
+</section>
 </section>
 <section id="carbon-free-electricity" class="level2">
 <h2 class="anchored" data-anchor-id="carbon-free-electricity">3.5 Carbon-Free Electricity</h2>
+<section id="the-mix" class="level3">
+<h3 class="anchored" data-anchor-id="the-mix">The Mix</h3>
+<p>Carbon-free sources made about 41% of US electricity in 2022, mostly nuclear. Solar was about 3.4% and hydro about 6%. Geothermal is tiny. Geothermal counts as renewable because Earth’s heat is vast and recharges if not overused (outside). Solar converts light directly, and wind turns a turbine with no steam, so both are much more efficient than burning fuel.</p>
+</section>
+<section id="wind-vs.-other-renewables" class="level3">
+<h3 class="anchored" data-anchor-id="wind-vs.-other-renewables">Wind vs.&nbsp;Other Renewables</h3>
+<p>Wind needs no heat conversion, works onshore or offshore, and is cheap and getting cheaper.</p>
+</section>
+<section id="solar-barriers" class="level3">
+<h3 class="anchored" data-anchor-id="solar-barriers">Solar barriers</h3>
+<p>Good sites are often far from people, so transmission is needed. Solar is intermittent, and installation and permitting costs are high.</p>
+</section>
+<section id="balancing-the-grid" class="level3">
+<h3 class="anchored" data-anchor-id="balancing-the-grid">Balancing the grid</h3>
+<p>Supply must always equal demand, because customers expect it to work every time. Storage like pumped hydro and batteries helps, and so does managing demand, for example charging cars when power is abundant. Solar and wind plus storage can already be cheaper than fossil fuel power.</p>
+</section>
+<section id="dispatch-and-duck-curve-outside" class="level3">
+<h3 class="anchored" data-anchor-id="dispatch-and-duck-curve-outside">Dispatch and duck curve (outside)</h3>
+<p>A dispatch curve orders power plants by cost to meet demand. The duck curve shows solar flooding the grid midday, then demand ramping steeply as the sun sets. That forces fast-ramping backup, storage, or demand shifting.</p>
+</section>
+<section id="prpas-peakers" class="level3">
+<h3 class="anchored" data-anchor-id="prpas-peakers">PRPA’s peakers</h3>
+<p>Gas peakers fire up fast when wind and solar fall short, so PRPA can use them as backup without running them often.</p>
+</section>
+<section id="hydropower" class="level3">
+<h3 class="anchored" data-anchor-id="hydropower">Hydropower</h3>
+<p>It’s mixed. Flooded plants and soils decompose and release methane, so some reservoirs are sources. Others act as sinks. New dams also have social and downstream impacts.</p>
+</section>
 </section>
 <section id="methane" class="level2">
 <h2 class="anchored" data-anchor-id="methane">3.6 Methane</h2>
+<section id="who-makes-it" class="level3">
+<h3 class="anchored" data-anchor-id="who-makes-it">Who makes it</h3>
+<p>Bacteria and archaea produce methane where oxygen is low, such as wetlands, rice paddies, landfills, manure, termite guts, and cattle. They aren’t wasting it. Methanogens use hydrogen to reduce CO2 and gain energy, and methane is the leftover product. Methanotrophs then use methane as fuel, so both making and eating it are redox reactions. Redox means reduction-oxidation (outside).</p>
+</section>
+<section id="termites-and-ruminants" class="level3">
+<h3 class="anchored" data-anchor-id="termites-and-ruminants">Termites and Ruminants</h3>
+<p>Both rely on gut microbes to break down tough plant material, and methane is the byproduct.</p>
+</section>
+<section id="sources" class="level3">
+<h3 class="anchored" data-anchor-id="sources">Sources</h3>
+<p>Natural sources, mostly wetlands and inland waters, are about half of emissions. Human sources, mainly fossil fuel leaks, rice, livestock, and landfills, are the other half. Human activity has doubled methane flux. We get food, waste disposal, and energy from these activities.</p>
+</section>
+<section id="fate-and-feedbacks" class="level3">
+<h3 class="anchored" data-anchor-id="fate-and-feedbacks">Fate and feedbacks</h3>
+<p>Methane is destroyed in soils, in the stratosphere, and mostly by OH radicals in the troposphere. The breakdown makes CO2 and water vapor, and can also form ozone. Warming drives a vicious cycle: melting permafrost, wetlands, and hydrates release more methane, which warms the planet more.</p>
+</section>
 </section>
 <section id="gwp-short-lived-pollutants" class="level2">
 <h2 class="anchored" data-anchor-id="gwp-short-lived-pollutants">3.7 GWP &amp; Short-lived Pollutants</h2>
+<section id="gwp100" class="level3">
+<h3 class="anchored" data-anchor-id="gwp100">GWP100</h3>
+<p>CO2 is 1, methane about 28 (23 in one lecture, a conflict worth preserving), and N2O about 275. The three components of GWP (outside) are how strongly a gas traps heat, how long it lasts, and the time horizon used.</p>
+</section>
+<section id="gwp" class="level3">
+<h3 class="anchored" data-anchor-id="gwp">GWP*</h3>
+<p>It tracks changes in emissions rate, so a gas like methane that disappears in years isn’t treated like a long-lived one. It could be unfair because it depends on past emissions, rewarding countries that already emit a lot and penalizing developing ones.<u>csmonitor+2</u></p>
+</section>
+<section id="short-lived-pollutants" class="level3">
+<h3 class="anchored" data-anchor-id="short-lived-pollutants">Short-lived pollutants</h3>
+<p>For: cutting methane works fast, and it reduces ozone. Against: CO2 persists for centuries and drives long-term warming, so cutting methane could distract from it.</p>
+</section>
+<section id="water-vapor" class="level3">
+<h3 class="anchored" data-anchor-id="water-vapor">Water vapor</h3>
+<p>It’s a greenhouse gas but lasts only 2 to 3 days, and our influence on its levels is limited, so there’s little to reduce.</p>
+</section>
 </section>
 <section id="energy-transitions" class="level2">
 <h2 class="anchored" data-anchor-id="energy-transitions">3.8 Energy Transitions</h2>
+<section id="history" class="level3">
+<h3 class="anchored" data-anchor-id="history">History</h3>
+<p>Biomass came first and never disappeared. Coal rose next, then oil, which grew from near zero through automobiles, then gas and nuclear. Changes were rapid and not linear.</p>
+</section>
+<section id="fossil-reserves-wont-be-the-limit" class="level3">
+<h3 class="anchored" data-anchor-id="fossil-reserves-wont-be-the-limit">Fossil reserves won’t be the limit</h3>
+<p>Coal, oil, and gas are abundant, so the real limits are the 2°C target, cost, and policy.</p>
+</section>
+<section id="why-solar-fell-in-price" class="level3">
+<h3 class="anchored" data-anchor-id="why-solar-fell-in-price">Why solar fell in price</h3>
+<p>Learning by doing, a pattern known as Wright’s law: each doubling of production cuts costs by a fixed percentage. Panels now cost about $0.05 per watt, and further drops depend on cheaper installation and streamlined permitting.</p>
+</section>
+<section id="coal-and-nuclear" class="level3">
+<h3 class="anchored" data-anchor-id="coal-and-nuclear">Coal and nuclear</h3>
+<p>Coal has no more learning to do, and nuclear builds are mostly one-offs. Standardized or modular plants could change that.</p>
+</section>
+<section id="the-future" class="level3">
+<h3 class="anchored" data-anchor-id="the-future">The future</h3>
+<p>We’ll use more energy, increasingly from carbon-free sources. I think electricity will get cheaper as solar, wind, and storage keep falling, though minerals for batteries are a risk.</p>
+</section>
 </section>
 <section id="reflection-questions" class="level2">
 <h2 class="anchored" data-anchor-id="reflection-questions">Reflection Questions</h2>
@@ -286,10 +473,10 @@ ul.task-list li input[type="checkbox"] {
 <li><p>Energy is power multiplied by time, so it’s measured in units like gigawatt-hours.</p></li>
 <li><p>One GW is 1,000,000,000 watts or 1,000 megawatts. It is a lot and roughly the output of one large power plant. One GW is often said to power about 750,000 average US homes.</p></li>
 </ul></li>
-<li><p>What is a quad? How many quads of energy does the US use annually?</p>
+<li><p><strong>What is a quad? How many quads of energy does the US use annually?</strong></p>
 <ul>
-<li><p><strong>What is a quad?</strong>&nbsp;A quad is a quadrillion British thermal units (BTUs). A BTU is an old-fashioned measure of heat. It’s the heat needed to raise a small volume of water, which your lecturer thinks is a pound, by one degree Fahrenheit. It’s also about the energy in one match.</p></li>
-<li><p><strong>How many quads does the US use each year?</strong>&nbsp;About 100 quads. The lecturer calls it a nice round number that has been stable for years. It was about 100.3 in 2022 and about 100.6 in 2023, and the lecturer wants you to remember “100 quads.”</p></li>
+<li><p>A quad is a quadrillion British thermal units (BTUs). A BTU is an old measure of heat, roughly the energy in one match.</p></li>
+<li><p>The US uses about 100 quads a year. The EIA reported 100.3 quads for 2022 and 100.6 for 2023.</p></li>
 </ul></li>
 <li><p><strong>What are the three main types of fossil fuels? Which does the US use the most?</strong></p>
 <ul>

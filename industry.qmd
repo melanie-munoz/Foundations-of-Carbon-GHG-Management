@@ -1,0 +1,226 @@
+---
+title: "5. Industry Sector"
+format: html
+---
+
+## Reflection Questions
+
+#### **Short Answer Questions**
+
+1.  **What fraction of global emissions are attributable to the industrial sector?**
+
+    - Industry accounts for about 25% of global emissions. That's also about 25% of US emissions.
+
+2.  **What are ‘process emissions’ from cement manufacture?**
+
+    - Process emissions are the CO₂ released by the chemistry of making cement, not by the fuel. In a kiln at about 1,400 °C, limestone and clay are transformed into clinker, and CO₂ is released as a byproduct. These emissions make up about 60% of the total from making cement. The other 40% comes from the heat needed to run the kiln.
+
+3.  **What makes industrial heat different from regular (building) heat?**
+
+    - **Much hotter:** Industrial heat is split into low, medium (130 to 500 °C) and high (over 500 °C). Steelmaking needs the high range for almost two-thirds of its heat. Refining reaches about 715 °C, and making hydrogen from natural gas takes 700 to 1,000 °C.
+
+    <!-- -->
+
+    - **Hard to replace:** Options like geothermal and heat pumps aren't adequate for the higher and even the middle temperatures.
+
+    <!-- -->
+
+    - **Costly:** Most clean alternatives cost more than natural gas, so there's little reason to switch without a rule or incentive.
+
+    <!-- -->
+
+    - **Tied to the product:** Industry also needs carbon or hydrogen from fossil fuels as ingredients, not just as fuel.
+
+4.  **What is clinker?**
+
+    - Clinker is what comes out of a cement kiln. Ground clay and limestone go into a rotary kiln at about 1,400 °C, and clinker comes out the other side. It's the basic material that cement is made of. Cement is then mixed with water and aggregate to make concrete.
+
+    - Making clinker produces CO₂ both from the chemical change and from the kiln's heat. That's why using less clinker per unit of concrete is one way to cut emissions.
+
+5.  **Where does the N come from in ammonia (NH~3~) fertilizer?**
+
+    - The nitrogen arrives as nitrogen gas (N₂) in the feed stream. In fertilizer plants, methane reacts with oxygen to make carbon monoxide and hydrogen, and that mix comes out along with nitrogen gas. After the carbon monoxide is converted to CO₂ and removed, the leftover nitrogen and hydrogen go into the Haber-Bosch reactor to make ammonia.
+
+    - The nitrogen originally comes from the air, which is about 78% nitrogen. 
+
+6.  If you have to pick one color from the rainbow of alternatives for Hydrogen, which one would that be? Why?
+
+#### **Long Answer Questions**
+
+1.  **What makes industrial emissions technically challenging to abate?**
+
+    - Industrial emissions are hard to abate for three reasons: they come from both heat and the chemistry of making the product, many processes need very high temperatures, and the products have strict quality standards. Carbon capture is the likely fix for the process emissions, but it is still expensive.
+
+2.  **What (non-technical) aspects of industry are likely to inhibit rapid progress on emission reduction?**
+
+    - Four non-technical features of industry slow progress:
+
+      - **Big capital investments and long-lived plants:** Replacing facilities is slow and costly.
+
+      - **Thin margins and global competition:** Companies that are already efficient have little room to absorb extra costs.
+
+      - **Higher cost of alternatives:** Most clean heat options cost more than natural gas.
+
+      - **Weak incentives:** Without a restriction or a financial incentive, firms have little reason to change.
+
+3.  **Where do emissions arise in cement manufacture?**
+
+    - Cement emissions come from two places: about 60% from the chemical reaction in the kiln that turns limestone into clinker, which releases CO₂ as a byproduct, and about 40% from the 1,400 °C heat needed to run the kiln.
+
+4.  **What are some ways that emissions from cement manufacture might be reduced?**
+
+    - Emissions from cement manufacture could be reduced in five ways:
+
+      - Use alternative materials, such as wood in buildings.
+
+      - Use less clinker by substituting more aggregate in the concrete.
+
+      - Switch to CO₂-free sources of industrial heat.
+
+      - Capture the CO₂ with carbon capture.
+
+      - Use new concrete formulations that absorb more CO₂ as they set.
+
+      Change comes slowly because concrete must meet strict standards for strength and durability.
+
+5.  **Do you think cement use will increase or decline in the future? Why?**
+
+    - I think global cement use will keep rising for a while, then level off.
+
+    - Production grew rapidly, driven mainly by China's urbanization (about 40% to 70%). Growth has slowed but continues, with recent increases in non-OECD countries. Countries still urbanizing and building infrastructure should keep demand up.
+
+    - Demand could flatten as China's building boom slows. Substitutes like wood in buildings, and using less clinker per unit of concrete, could trim it further. But concrete underpins infrastructure, and strict standards make change slow. Any decline would more likely come from lower-emission cement than from less cement.
+
+6.  **Explain how cement manufacture might be different in the future than it is now.**
+
+    - Cement manufacture could change in four ways :
+
+      - **Cleaner heat:** The 1,400 °C kiln heat, now about 40% of emissions, could come from CO₂-free sources instead of fossil fuels.
+
+      - **Carbon capture:** The CO₂ released when limestone becomes clinker, about 60% of emissions, could be captured.
+
+      - **Less clinker:** More aggregate could be substituted into concrete, so less clinker is needed per unit.
+
+      - **New concretes:** Some formulations absorb more CO₂ as they set. Concrete already reabsorbs about 40% of the process emissions, and new types could draw down more.
+
+    - Change will be slow, since concrete must meet strict standards for strength and durability.
+
+7.  **Do you think steel use will increase or decline in the future? Why?**
+
+    - I think steel use will stay roughly flat to slightly higher, with more of it coming from recycled scrap.
+
+      - **Upward pressure:** Steel goes into cars, planes and buildings, and those needs keep growing as economies develop.
+
+      - **Downward pressure:** Recycled steel use has expanded greatly, and wood is replacing steel in some building uses, such as engineered lumber beams.
+
+      - **Cleaner steel:** Automakers have made agreements for green steel, so the change is more likely to be in how steel is made than in how much is used.
+
+8.  **How do you think steel synthesis will be different in the future than it is now?**
+
+    - Steel production could shift in three ways:
+
+      - **Capturing CO₂:** The conventional route stays the same, with a coal-fired blast furnace and a basic oxygen furnace, but the CO₂ is captured. This isn't widely done yet.
+
+      - **Natural gas and an electric arc furnace:** Natural gas replaces coal. Carbon monoxide and hydrogen reduce the iron, and the product goes into an electric arc furnace. This still produces some CO₂.
+
+      - **Clean hydrogen and an electric arc furnace:** Hydrogen made from water with clean electricity replaces natural gas. This is the cleanest route.
+
+    - Recycled steel melted in electric arc furnaces skips the ore and coke steps, which removes much of the emissions.
+
+    - The main obstacle is cost, because most clean heat sources cost more than natural gas. Green hydrogen is competitive only with subsidies. I expect recycling and gas-based furnaces to grow first, with hydrogen-based steel coming later as costs fall.
+
+9.  **Do you think petrochemical use will increase or decline in the future? Why?**
+
+    - I think use will increase or stay high, even as fuel use declines.
+
+      - **Plastics demand:** Petrochemicals are the feedstock for plastics like polyethylene and polystyrene, and they have few easy substitutes.
+
+      - **Fuel use may shrink:** Refining's use of hydrogen is forecast to shrink slightly by 2030, as cleaner energy displaces fuels. Chemical manufacture's use is expected to grow, even in net-zero scenarios.
+
+      - **Emissions:** Making plastics releases CO₂ as a byproduct, so industry will likely rely on carbon capture and storage.
+
+    - The main risks to growth are costs and policy pressure on plastics. I'd expect demand to keep rising unless those risks bite.
+
+10. **How do you think petrochemical synthesis will be different in the future than it is now?**
+
+    - Petrochemical synthesis could change in three ways :
+
+      - **Cleaner heat:** Process heaters, steam boilers and steam methane reformers now run mostly on natural gas. They could run on hydrogen made from renewables, or on electricity.
+
+      - **Carbon capture:** The CO₂ from the chemical reactions can't be avoided, so it would be captured and stored underground.
+
+      - **New processes:** Electrosynthesis could make ethylene from CO₂ and air using electricity, replacing steam cracking of ethane. It could even remove CO₂ from the atmosphere.
+
+    - I expect the cleaner heat and carbon capture to come first, since they fit existing plants. The new processes are further off.
+
+11. **Do you think fertilizer use will increase or decline in the future? Why?**
+
+    - I think fertilizer use will stay high and probably grow, while the way it's made gets cleaner.
+
+      - **Food demand:** Most of the world's calories and about two thirds of its protein come from plant-based foods. Nitrogen fertilizer supports those crops, and I don't see a ready substitute for it.
+
+      - **Limited land:** Cropland is only about 16% of agricultural land, and the notes stress that usable land is limited. If land stays scarce, farmers will lean on fertilizer to raise yields rather than expand acreage.
+
+      - **Today's supply:** Ammonia made by the Haber-Bosch process is the largest use of hydrogen, and most of it comes from natural gas. Cleaner hydrogen would change how fertilizer is made, not how much is used.
+
+      - **More crops:** Biofuel mandates already take roughly 35–40% of US corn. Growing demand for biomass for fuels and other products could push fertilizer use higher
+
+    - The main factor that could slow growth is cost, since fertilizer prices follow natural gas. Precision application could also cut the amount used per acre.
+
+12. **How do you think fertilizer synthesis will be different in the future than it is now?**
+
+    - The Haber-Bosch process will probably stay, but the hydrogen feeding it will get cleaner. Today most fertilizer uses hydrogen from natural gas, and some comes from coal where coal is cheap.
+
+    - **Captured CO₂ (blue hydrogen):** The steam reforming step stays, but the CO₂ is captured and stored. Turquoise hydrogen is a variant that pyrolyzes natural gas into hydrogen and solid carbon.
+
+    - **Electrolysis (green hydrogen):** Clean electricity splits water into hydrogen and oxygen. Wind and solar are sometimes curtailed or sold at negative prices, and that cheap surplus could make hydrogen for fertilizer plants nearby.
+
+    - **Natural hydrogen:** Hydrogen found in the Earth's crust (white hydrogen) or made by microbes underground could become a source. The notes call both of these hypothetical for now.
+
+    - The notes also doubt hydrogen will be widely used for home heating, industrial heat or surface transport. That leaves existing uses like fertilizer as the best place to start the hydrogen transition.
+
+    - Cost is the main obstacle, since unsubsidized green hydrogen is well above natural gas prices. I expect captured-carbon hydrogen to come first, with electrolysis growing where cheap clean power is plentiful.
+
+13. How might carbon capture and storage (CCS) technology be effectively integrated into existing industrial processes?
+
+    - **Capture process CO₂ at the source.** Some CO₂ is a byproduct of the chemistry. The notes cite plastics made from petrochemicals, and say the CO₂ can be captured and stored underground. They also name carbon capture as a possibility for the limestone-to-clinker emissions in cement.
+
+    <!-- -->
+
+    - **Keep the existing process and capture part of its CO₂.** For steel, the notes show the same blast furnace and basic oxygen furnace route with some of the CO₂ captured. This is possible but not widely done yet.
+
+    - **Clean up the hydrogen supply.** Most hydrogen comes from steam reforming of natural gas. Capturing and storing that CO₂ gives blue hydrogen, which can feed fertilizer and refining. The notes add that natural gas with CCS can fall at the low end of current natural gas prices.
+
+    - **Pair it with cleaner heat.** CCS handles both the process emissions and the heat emissions, and the industry's technical plans rely heavily on it for both.
+
+    - **Add incentives.** These plants are large, long-lived and run on thin margins, so operators are slow to change without a restriction or financial incentive. CCS is also still expensive. Plants will turn over before 2050, which gives a natural point to build it in
+
+14. **How can the circular economy model be applied to reduce industrial emissions?**
+
+    - **Recycled steel:** Recycled steel use has expanded greatly. Melting scrap in an electric arc furnace skips mining and moving iron ore, extracting the iron, and making coke for the blast furnace. All the emissions from those steps go away .
+
+    - **Using less material:** Cutting clinker in concrete (replacing it with more aggregate) lowers the process and heat emissions for every unit of concrete. The notes also say wood can replace steel or concrete in some buildings. They give an example of engineered lumber replacing a steel beam.
+
+    - **Reusing waste heat and gases:** Petrochemical plants sometimes recover flue gas and use it to generate energy.
+
+    - **Turning captured CO₂ into products:** Electrosynthesis could make ethylene and ethanol from CO₂ and air. The notes also mention captured CO₂ being converted into liquid fuel in the future, though they say they won't cover carbon utilization in depth.
+
+    - **Reusing byproducts:** In ethanol production, leftover material can fuel on-site power, and some goes into animal feed . Waste lignin burned for electricity earns a credit for displaced fossil power .
+
+    The notes warn that these changes are slow. Industrial plants are long-lived, margins are thin, and products like concrete have strict technical standards.
+
+15. **Are there potential health benefits of shifting from fossil fuel-based energy to renewable energy in industrial processes? What/why?**
+
+    - **Fewer pollutants:** In the transportation notes, switching to electric vehicles, including three-wheelers in places like India, helps with pollution emissions as well as greenhouse gases. The industry notes say most steel heat comes from natural gas, some from petroleum and a significant amount from coal. Swapping those for clean electricity or clean hydrogen would remove that combustion. The notes don't name the health effects.
+
+    <!-- -->
+
+    - **Less coal:** Coal is the dirtiest of the fossil heat sources in steelmaking, and replacing it with hydrogen or electric arc furnaces would cut it out. Electric arc furnaces running on recycled steel skip the ore-handling and coke-making steps entirely.
+
+    <!-- -->
+
+    - **Cleaner hydrogen:** The notes describe carbon monoxide as poisonous even at low concentrations. It is a byproduct of making hydrogen from natural gas. Electrolysis-based green hydrogen avoids that route, though the notes don't frame this as a health benefit.
+
+    <!-- -->
+
+    - **Cleaner sources of power:** The notes also say that while coal-based fertilizer production is cheap where coal is abundant, it is the less clean route.
