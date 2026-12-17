@@ -2,6 +2,208 @@
 title: "8. Other Solutions: CDR, CCS, BECCS, Climate Intervention"
 ---
 
+## Carbon Capture
+
+CO₂ capture technology has been around a long time. The same methods used on waste streams would be used for direct air capture. CCS targets large point sources with high CO₂ concentrations, not vehicle tailpipes. Emissions aren't falling fast enough for 1.5 °C or probably 2 °C, so some removal from the air will likely be needed.
+
+**Tried & True Carbon Capture**
+
+![](images/clipboard-1032844697.png){width="550"}
+
+### Where capture can happen
+
+- Electricity generation, whatever the fuel.
+
+- Industrial processes that make high-concentration CO₂ waste streams.
+
+- Liquid fuel production, such as sustainable aviation fuel, bioethanol, and biodiesel.
+
+- Not carbon-free electricity, and not diffuse sources like buildings and vehicles.
+
+### Natural gas
+
+- Most of what we know about capture was learned here.
+
+- Gas must be sweetened before it can go into pipelines.
+
+- An amine binds the CO₂ in an absorber. Heat or pressure then releases it, and the amine is reused.
+
+- Most of this CO₂ has historically been vented.
+
+- It cleans up fossil fuel and isn't meant to cut emissions.
+
+### Three capture approaches
+
+- **Post-combustion:** An absorber and stripper are added after the boiler. It takes energy (steam or pressure). Petro Nova tried it, and the vessels are huge, like two more buildings the size of Rawhide's cleanup buildings. Rawhide's coal generation stops in 2030. It's the most common approach.
+
+- **Oxy-fuel:** Nitrogen is removed from the air before the boiler. Water is condensed out, leaving a pure CO₂ stream, so there's no separate capture step.
+
+- **Pre-combustion:** Coal is gasified into hydrogen and carbon monoxide, and a shift reaction makes more hydrogen. The hydrogen is burned or used in a fuel cell. It could be done underground in a coal mine. It's been tried in Australia and the US without success so far.
+
+### Cost and outlook
+
+- A 2023 paper found no cost decline in over 40 years of CCS for fossil power, so there's no sign of learning.
+
+- Reasons could include that it's a chemical process with limited efficiency gains, unlike a microchip.
+
+- The speaker still hopes more deployment will bring costs down.
+
+- Higher CO₂ concentration means easier and cheaper capture. Air at 420 ppm is the hardest.
+
+- Interest is high because fossil fuels are cheap and plentiful, and some industries are hard to decarbonize.
+
+### Current CO₂ market
+
+- Almost all captured CO₂ today is harvested from fossil fuel deposits.
+
+- Most of the market is supplied by natural underground CO₂. Much of the rest comes from natural gas sweetening.
+
+- The largest market by far is enhanced oil recovery.
+
+- CCS may grow rapidly soon, despite no apparent experience curve.
+
+## **Carbon Dioxide Removal**
+
+CDR removes CO₂ from the air and stores it, hopefully permanently, somewhere other than the atmosphere. The IPCC's Sixth Assessment Report forecasts that we won't meet the 2 °C target even with current emission-cutting efforts. Meeting 2 °C will require significant removal.
+
+We'll likely need to remove up to 10 gigatons of CO₂ per year, or more. The cumulative total is about 30 gigatons if emissions fall quickly and up to 360 gigatons if they don't. For comparison, the low end is like all the metals or all the concrete ever produced. The world's mass of human-made materials (concrete, bricks, aggregates, metals) now exceeds the carbon stored in biomass.
+
+### Three principles 
+
+1.  CO₂ must be captured directly from the air.
+
+2.  It must be stored out of the atmosphere for a long period.
+
+3.  The effort must be deliberate.
+
+Examples that don't count:
+
+- Making jet fuel or sustainable aviation fuel from CO₂ doesn't count, because the carbon isn't removed.
+
+- EOR doesn't count. Most of its CO₂ is harvested from fossil deposits, not captured from the air.
+
+- Forest regrowth after the Soviet collapse doesn't count, because it wasn't deliberate.
+
+### What makes CDR effective
+
+- Durable, or permanent.
+
+- Rapidly scalable.
+
+- Implementable soon.
+
+- Low cost, with modest effects on the rest of the Earth system.
+
+### Approaches
+
+**Biological (stored in vegetation or soil)**
+
+- Afforestation and natural solutions.
+
+- Agricultural soil carbon.
+
+- Peatland and coastal wetland restoration.
+
+- These are ready to use and have substantial potential, but their durability is imperfect.
+
+**Biomass made more durable**
+
+- Biomass burial.
+
+- Wood products in the built environment.
+
+- Biochar, made by heating biomass without oxygen. It persists for hundreds to thousands of years in soil.
+
+- Bio-oil pumped underground. This is biological capture with geological storage, and Charm Biosciences does it.
+
+**Mineral**
+
+- Capture through mineral products like cement, stored in the built environment.
+
+- Enhanced rock weathering.
+
+**Engineered**
+
+- Direct air capture (DAC). Fans move air over amines or other compounds that bind CO₂. Heat and pressure then release it as a pure stream, and the reactant is recycled. It uses a lot of energy. Climeworks is an example. It gets most of the attention and investment.
+
+- BECCS. Photosynthesis captures the carbon, and it's captured again during bioethanol production and stored geologically.
+
+**Ocean**
+
+- Fertilization.
+
+- Sinking biomass.
+
+- Making the ocean more alkaline.
+
+### **Quality vs. cost**
+
+**Engineered (DAC, mineralization, products)**
+
+- High quality.
+
+- Durable for thousands to tens of thousands of years.
+
+- Measurable, since there's a CO₂ flow.
+
+- Additional.
+
+- Low land impact.
+
+- Expensive.
+
+**Biomass and soil**
+
+- Low quality.
+
+- Hard to verify, since it's a small change against a large background.
+
+- Additionality is hard to show.
+
+- Risk of leakage offsite.
+
+- Lasts only decades.
+
+- Cost-effective (cheap).
+
+**Biochar and ocean storage**
+
+- Moderate quality and cost.
+
+- Cheaper than DAC, pricier than biomass.
+
+- Sometimes harder to document.
+
+**Speaker's bio-transformative CDR**
+
+- Engineers plants to make compounds that resist decay, which persist when the plants are tilled into soil.
+
+- Aims for the "sweet spot": durable, cost-effective, and scalable in crops and cover crops.
+
+**Current status**
+
+- Land use change (mostly afforestation) removes about 2.2 billion tons of CO₂ per year.
+
+- Everything else is tiny and orders of magnitude below what's needed. Biochar is the largest, then BECCS.
+
+- Investment comes mostly from private equity and venture capital. It flows into forestry, DAC (DACCS), and BECCS, plus smaller projects.
+
+- Demand for CDR vastly exceeds supply.
+
+- An advanced market consortium is proposed, where buyers band together to pay for removal. It hasn't happened yet.
+
+**Takeaways**
+
+- CDR needs deliberate, human-induced removal with storage lasting decades to millennia.
+
+- It's very likely necessary for 2 °C.
+
+- Biological approaches are cheaper but less durable and harder to quantify. Geological ones are higher quality but more expensive.
+
+- Fast emission cuts mean tens of gigatons total. Slow cuts mean hundreds.
+
+- We're nowhere near that scale now, and scaling up remains a huge challenge.
+
 ## Reflection Questions
 
 #### **Short Answer Questions**

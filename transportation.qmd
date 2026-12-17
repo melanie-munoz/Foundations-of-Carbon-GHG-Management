@@ -2,9 +2,126 @@
 title: "4. Transportation Sector"
 ---
 
-Sustainable Aviation Fuel (SAF)
+## Transportation Emissions
 
-Biofuel
+Unlike emissions from other sectors like agriculture or energy production, transportation emissions are highly decentralized and they involve numerous stakeholder, including manufacturers, fuel producers, policymakers, and consumers.
+
+This decentralization presents unique challenges in both measurement and mitigation.
+
+At the same time, transportation emissions are often scope one emissions that must be accounted for and are therefore very desirable to reduce.
+
+![Source: (US EPA)](images/clipboard-3178060966.png){width="590"}
+
+This figure shows greenhouse gas emissions from different sectors in different sectors in the US over time.
+
+Note that around 2016, transportation overtook emissions from the electric power generation as the largest source of emissions in the US according to the US EPA.
+
+**Vehicle miles/cap vs. GDP/cap**
+
+![Source: (Bloomberg)](images/clipboard-908249279.png)
+
+People in countries grow wealthier, we tend to drive more. This figure shows the relationship between wealth or GDP per capita and vehicle miles traveled and you can see that over time in the US, mileage traveled by cars and household light trucks increased over time until there was this global financial crisis that negetively impacted wealth across the board and led to a reduction of miles.
+
+**Main Takeaways**
+
+1.  We have tended to drive more over time.
+2.  Growing wealth has afforded us the ability to do this.
+
+**2019 Global GHG Emissions by Sector**
+
+![Source: (IPCC AR6 WG3 CH2)](images/clipboard-2724280260.png)
+
+Transportation emissions are a significant source of emissions as well, much lower fraction than in the US, but about 15% of total emissions globally arise from transportation.
+
+**Global CO2 Emissions from Transport**
+
+![Source: (Our World in Data)](images/clipboard-4199175694.png)
+
+Most of the emissions in the transportation sector arise from road vehicles, like cars, motercycles, small trucks, buses, and taxis. One third of emissions are from freight, which includes trucks and lorries.
+
+Additionally, there are emissions from aviation, shipping, and rail and other sources of transportation emissions.
+
+**Global EV Policies**
+
+![](images/clipboard-3430199793.png)
+
+The good news is that there are lots of policies worldwide to encourage adoption of vehicles that don't run on fossil fuels.
+
+Here is a map showing some recent policies that have been implemented.
+
+In the US, there are strong incentives in the form of tax credits for electric vehicles. There are significant investments in infrastructure to support charging of electric vehicles. These are often mirrored by efforts at the state local level to incentive electric vehicles.
+
+Here by electric vehicles we primarily mean passenger vehicles: cars and small trucks. But there are lots of policies too that incentive adoption of electric buses and electric freight vehicles.
+
+Often there are state and local policies here in the state of Colorado that incentive purchase of alternative sources of transportation vehicles like electric vehicles and scooters.
+
+In many parts of the world, those alternative vehicles include really important contributors to not just greenhouse emissions, but pollution emissions. Think of three wheeled vehicles in places like India. Government incentives are a way to drive this transition forward and in the past couple of years electric vehicles growth has been outpacing growth of other vehicles in part due to these policies. This transition seems to be happening and happening rapidly.
+
+**Passenger Vehicles - Batteries**
+
+![Source: (IEA EV Outlook)](images/clipboard-3994695021.png)
+
+This figure shows expansion in passenger vehicles, in millions in different parts of the world over time, and it breaks down electric vehicles into battery powered electric vehicles, but also plug in hybrid vehicles.
+
+China and the US are really leading the way. Adoption has been growing rapidly. This is exponential growth that has been happening in many parts of the world. Tesla is the best selling vehicle.
+
+**Passenger vehicles - Efficiency**
+
+![](images/clipboard-1162822644.png)
+
+Note that most of the gains that we see in fuel efficiency are due to this spread of electric vehicles, both battery powered and plug in hybrid electric vehicles.
+
+For a long time, there was effort to increase the fuel efficiency standards for vehicles in the US. And it was leading to an inching up of the fuel efficiency of vehicles here shows as miles per gallon. It has increased a little bit over time. If you look at just the ice vehicles, the internal combustion engine vehicles.
+
+But if you include all vehicles, the sale of electric vehicles, plug in hybrids, battery of electric vehicles is really accelerated. This improvement in the fuel efficiency of vehicles.
+
+Note that when we talk about fuel efficiency of electric vehicles, were not talking about the tailpipe emissions, but we're talking about emissions in the electricity that was used to power those vehicles.
+
+**Short Haul Freight - Electrify?**
+
+![](images/clipboard-3115417793.png)
+
+There are some encouraging signs that there has been growth in deployment of sales of buses in many parts of the world. China dominates, but sales have been slowed down fairly recently, but other parts of the world have picked up.
+
+Similarly in medium to heavy duty freight trucks, there has been an increase in deployment of these vehicles.
+
+Note the differences in scale here. The sales are large, but the fraction of sales for medium to heavy duty freight trucks powered by batteries have been small. Whereas for buses, particularly in China, it has been a significant fraction of the total sales.
+
+### **Future of Transportation**
+
+![Source: (IEA, 2020)](images/clipboard-2192045269.png)
+
+Over time passenger cars may transition to more battery powered. We have already seen that transition start to happen. That may be true for other types of light vehicles, including personal trucks and things like two or three wheelers.
+
+Over time, there might be some advances in medium and heavy duty trucks. It's proving difficult for those to run effectively on battery power. Who knows what the alternative might be there, could be hydrogen, we will have to see.
+
+The more difficult, more challenging sectors will be the aviation and shipping. In aviation, you'll recall when we talked about energy density and specific energy that liquid fuels are a really good way to power jets. They've got the right balance of energy per unit mass and energy per unit volume that allow us to transit the world, pretty efficiently. We don't have any ready supplies of alternative liquid fuels to use.
+
+Similarly shipping uses typically heavy fuel oils. Those have been embedded in the shipping industry for a long time, and it's going to be a little bit difficult for us to transition away from those, but we need to find a way to do that.
+
+**Global Emissions from Transport**
+
+![Source: (Davis et al. 2018)](images/clipboard-3215820659.png)
+
+This figure is from a paper from 2018 showing hard to reduce emissions. Note that aviation and shipping are among the hardest to reduce and substantial sources of greenhouse gas emissions.
+
+**Key Takeaways**
+
+- Transportation is a significant source of GHG emissions. 15% of global emissions and 25% of US emissions (and the largest sector!)
+
+- Road transport comprises most of those emissions (around 75%)
+
+- The technology to reduce some of those (battery EV) exists now and is expanding rapidly; this growth is being catalyzed by significant policy requirements and incentives.
+
+- Price declines and other battery advances (lighter, faster-charging, more capacity) are also catalyzing adoption.
+
+- Batteries are being adopted in some medium to heavy- duty trucks, but this is slower than for passenger vehicles. H2 may be a viable medium-term fossil fuel alternative.
+
+- Air travel and shipping seem to be among the most difficult to carbonize sources of GHG emissions.
+
+## Sustainable Aviation Fuel (SAF)
+
+## Transportation & Land Emissions
 
 ## Reflection Questions
 
@@ -12,7 +129,9 @@ Biofuel
 
 1.  **What fraction of global emissions are attributable to the transportation sector?**
 
-    - About 15% of global emissions come from transportation. In the US the share is much higher, at about 25%, and transportation has been the largest source of US emissions since around 2015.
+    - Global: 15%
+    - US: 25%
+    - Transportation has been the largest source of US emissions since around 2015
 
 2.  **What are the products and reactants of the Fischer-Tropsch process?**
 
@@ -35,9 +154,6 @@ Biofuel
 5.  **What fraction of US corn production is used for biofuels? And for animal feed?**
 
     - Biofuels: about 40% of the US corn crop.
-
-    <!-- -->
-
     - Animal feed: about 36% of the US corn crop.
 
 6.  If you have to pick one color from the rainbow of alternatives for Hydrogen, which one would that be? Why?
@@ -48,36 +164,27 @@ Biofuel
 
     - **Opportunities**
 
-      - Incentives such as tax credits, charging infrastructure and state and local programs are speeding up adoption of electric vehicles, buses and freight vehicles.
+      - There are global, federal, state, and loval incentives that are speeding up adoption of electric vehicles, buses and freight vehicles.
 
-      - Electric vehicles are growing faster than other vehicles, and batteries are getting cheaper, lighter, faster-charging and longer-range.
+      - Electric vehicles are growing faster than other vehicles, and batteries are getting cheaper, lighter, faster-charging and longer-range. Medium and Heavy duty trucks and freights have the opportunity to become an electric vehicle too.
+
+      - Prices are falling, and batteries are getting lighter, faster-charging and longer-range.
 
       - Passenger cars, light trucks and two- and three-wheelers are expected to move to batteries.
 
     - **Challenges**
 
-      - Battery-powered medium and heavy trucks are still a small share of sales, and hydrogen may be needed instead.
+      - Aviation and Shipping are the biggest challenges when it comes to GHG emissions.
 
-      - Aviation depends on liquid fuels. Sustainable aviation fuel (SAF) is the main route, but supply is tiny compared with the roughly 450 billion liters a year needed by 2050.
+      - Aviation rely on liquid fuels for their balance of energy per unit mass and volume, and no ready alternatives exist.
 
-      - Biomass supply (about 50 exajoules by 2050 versus about 40 today) can't cover the extra 24 exajoules SAF needs, and other sectors compete for it.
-
-      - Counting indirect land use change can make some biofuels look no better than petroleum jet fuel.
-
-      - Shipping relies on heavy fuel oils, which are hard to replace.
-
-      - Hydrogen demand far exceeds clean supply.
+      - Shipping is locked into heavy fuel oils, which will be hard to move away from.
 
 2.  **How do the lifetimes of different vehicle types constrain the rate of transition to carbon-free energy sources?**
 
     - **Cars and light vehicles:** These are the fastest to change. Batteries are already taking over new sales, and the lecture expects passenger cars, light trucks and two- and three-wheelers to follow.
-
-    <!-- -->
-
-    - **Trucks:** Batteries are proving hard to use in medium and heavy trucks. Their share of sales is small, so turnover will be slower. Hydrogen may be needed instead.
-
+    - **Trucks:** Batteries are proving hard to use in medium and heavy trucks. Their share of sales is small, so turnover will be slower.
     - **Shipping:** Ships run on heavy fuel oils that have been embedded in the industry for a long time, so moving away from them will be difficult.
-
     - **Aviation:** Planes need liquid fuels, and there are no ready alternatives, so aviation is the hardest to change.
 
 3.  **Does Wright’s law apply to the transportation sector? Where/where not? Why/why not?**
@@ -161,13 +268,8 @@ Biofuel
     - **Where I doubt it:** The IEA expects alternative fuels such as hydrogen, synthetic fuels and biofuels to supply 55–80% of energy in trucking, shipping and aviation. Your notes point to limits on that:[[iea]{.underline}](https://www.iea.org/reports/energy-technology-perspectives-2020)
 
       - Sustainable aviation fuel would need about 24 extra exajoules of biomass energy, but the prudent supply estimate is only about 50 exajoules by 2050, against 40 today.
-
-      <!-- -->
-
       - Other sectors compete for the same biomass and hydrogen.
-
       - Indirect land use change can wipe out the emissions benefit of biofuels.
-
       - Hydrogen planes are a long way off, and clean hydrogen supply is limited.
 
     - The IEA also says nearly 60% of the cumulative reductions in long-distance transport and heavy industry rely on technologies that are only at demonstration or prototype stage today. So I'd expect large reductions, but the IEA's near-zero outcome depends on technologies that aren't proven at scale.
@@ -177,3 +279,7 @@ Biofuel
     - No, I don't think IATA will reach net zero by 2050 on its own. Sustainable aviation fuel (SAF) is supposed to deliver most of the cuts, but it's under 1% of jet fuel today.
 
     - Because SAF will likely fall short, I expect IATA will have to buy more offsets than it plans for, probably two to three times as many. That figure is a rough guess of mine, not a number from your notes.
+
+## Sources
+
+| 

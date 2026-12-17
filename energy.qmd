@@ -4,51 +4,250 @@ title: "3. Energy Sector"
 
 Energy is a central topic for any discussion about sustainability and climate change. Energy use permeates every aspect of our everyday lives, from the electricity that powers our homes to the fuel that powers our transportation systems. It is crucial to have an understanding of the forms and sources of energy, how they're harnessed and used, and their broader impacts, including greenhouse gas emissions.
 
-## 3.1 Energy
+## 3.1 Energy Primer
 
-Most greenhouse gas emissions come from producing and using energy, so managing carbon starts with understanding energy. Cutting emissions isn't only about using less energy, because energy use is tied to human well-being. Countries that use more electricity per person tend to have higher human development, meaning longer, healthier, richer lives.
+This section provides you with essential concepts and knowledge about our energy systems. By the end of this section, you will have a well-rounded understanding of the primary sources of energy, which sets the stage for the more detailed and complex discussions that will follow throughout this unit.
 
-More electricity per person goes with higher human development, so more energy generally means longer, healthier, richer lives. About 1.5 billion people still lack electricity. Global use is about 637 quads and is forecast to keep growing, mostly in Asia. More energy is good if it's clean, but fossil fuels still supply about 75%.
+### Sankey Diagram
+
+![Source: (WRI)](images/clipboard-1056653776.png){width="666"}
+
+This figure above is the Sankey Diagram. Greenhouse gas emissions are shown on the right side, including CO2 emissions, methane emissions, nitrous oxide emissions, and flourinated gases. The width of each of those arrowheads indicates the proportion of the greenhouse gases contributing to warming on a CO2 equivalent scale.
+
+If you track those lines backwards to the left, it indicates end use activity. How things that people have done have led to those greenhouse gas emissions. Examples include residential buildings, fuel for air transportation.
+
+On the very left, we have grouped these different activities into different sectors. The energy sector is indicated in yellow and orange. Industrial processes in blue. Agriculture is green, land use and forestry is purple, and waste is red.
+
+Our focus in this unit will be on the energy sector, including electricity, heat, and energy use in buildings and in manufacturing processes. We will also cover fugitive emissions. Fugitive emissions are the accidental release of greenhouse gases as a component of fuel production or use. And for the most part those emissions are associated with methane.
+
+### Human Development Index
+
+One of the reasons why we focus on energy is because energy is so important for human well-being.
+
+![(Source: UN HDP)](images/clipboard-1934302693.png)
+
+This figure shows on the electricity in kilowatt hours per person per year on the x axis and the human development index on the y axis. The human development index is a measure of the average achievement in several dimensions of human development, including living a long healthy life, being knowledgeable and having a decent standard of living.
+
+Countries are arrayed across the human development index, with the wealthy countries at the top end. The people living in those countries tend to consume more electricity per year.
+
+There's a strong positive relationship between electricity consumption and human development. Using energy allows us to grow wealth and we expect that energy to increase.
+
+### Energy Use is Forecast to Grow
+
+![(Source: US EIA)](images/clipboard-2558496894.png)
+
+This figure is an older figure from the Energy Information Agency. You can tell because it includes 2020 in it's projections. But the figure shows utilized and forecast use of energy over time by different regions. The rich countries are in dark blue. Europe and Eurasia are in light blue. The America's are in green, Africa in Yellow. Middle east in orange, and Asian countries in red.
+
+Overtime, total global energy use is forecast to grow. Most of that growth won't be in the rich countries. Most of that growth is forecast to be in Asia. You should know that about 1.5 billion people living in the world today do not have acceses to electricity. One things that this figure is trying to tell us is that a lot of those people in the future will have access to electricity and more energy.
+
+As the previous figure showed, the expectation is that as people use more energy, they'll grow wealthier, and so that's a good thing. We will talk more about where that energy is likely to come from.
+
+The units used are quadrillion British thermal units. A British thermal unit is an old fashioned measure of heat. It's the amount of heat required to raise a small volume of a pound of water by one degree F. its also about the amount of energy that is contained in one match. This figure shows how many quadrillions the world uses per year.
 
 ### Sources of Energy
 
-The primary sources are solar, biomass, geothermal, coal, hydropower, petroleum (oil), natural gas, wind, and nuclear. Most trace back to the sun, including fossil fuels. Geothermal comes from Earth's internal heat and nuclear from energy inside atoms.
+The sun has been producing energy for billions of years, and it’s the original source for nearly all the energy we use. People have used the sun's rays for thousands of years for warmth and for drying food. Over time, we’ve developed technologies to capture solar energy for heat and to convert it into electricity. Many of the sources of energy that we use are derived from the sun including: solar, wind, biomass, hydro-power, and fossil fuels (coal, oil, and gas). Geothermal and Nuclear energy are different kinds of energy.
 
-Hydrogen isn't on the list because it's an energy carrier. We make it from something else and use it to move or store energy. It gets attention because natural hydrogen deposits may exist underground, possibly 5 to 6 trillion tons, but that is speculative. Ocean power is too small to count yet.
+**Solar**
 
-### Units
+People have always relied on solar energy to keep us warm, directly and also indirectly. The energy that we get for solar electricity and solar heat comes directly from the sun. The light from solar energy is also used to grow food. We rely heavily on solar energy. It's by far our most important source of energy. For the purposes of this discussion we're going to restrict our discussion of solar energy to solar energy that is directly used by people in our energy system. This energy is not about the air temperature, it's about the light energy from solar that is converted into electricity, and using the heat energy from the sun to heat water, but not spaces.
 
-A gigawatt measures power, not energy. One gigawatt is a lot, roughly the output of a large power plant or a few hundred thousand homes. A quad is a quadrillion BTUs, and the US uses about 100 quads a year.
+**Wind**
 
-### Energy density and specific energy (outside)
+Similarly the sun creates the air currents and wind. Wind power has been widely used for it's mechanical energy as a way to grind grain. That's where the term windmill comes from.
 
-Energy density is energy per volume and specific energy is energy per mass. Storage that must be light, like an aircraft's, needs high specific energy. Storage that must be compact, like a car's tank, needs high energy density. Charcoal and low-grade coal score poorly on both.
+**Biomass**
 
-### Sankey diagram
+The sun is also a necessary component of photosynthesis and the energy of the sun is used to create biomass. We use a significant amount of biomass energy, think about burning wood in your home. It's one of the oldest uses, since we had fire. We have been using biomass energy for a long time.
 
-US energy runs about 100 quads in and only about 33 comes out as useful service. Natural gas is about 33% of US use. Fossil fuels are coal, oil, and natural gas, and in the US petroleum is first, then gas, then coal (EIA, 2025).
+**Hydro-power**
 
-### Rejected energy
+Hydro-power comes indirectly from the sun. The sun lifts up water through evaporation and it's rained back by clouds. The sun is doing the work to lift that power. We're just harvesting the benefit of it moving back downhill. It has been used for a long time for a variety of purposes. The first water wheel was in the fourth century BC.
 
-This is energy that provides no useful service, mostly waste heat plus noise and vibration. It's so large because most of our energy comes from burning fuel, and heat engines can't convert all of that heat into motion or electricity. We can cut it with EVs, wind and solar, and combined-cycle gas plants, and we should, since wasted energy is wasted fuel and emissions.
+**Fossil Fuels (Coal, Oil, and Gas)**
+
+The fossil sources of energy also derive their energy from the sun. Fossil energy is formed through the very slow process of organisms fixing carbon through photosynthesis. These can be plants, microalgae or phytoplankton. Over time, those organisms die and for the most part, the carbon that is in those organisms decomposes and is returned back to the atmosphere, but sometimes conditions create an imbalance in which that carbon is preserved and overtime it is buried over long periods of time, compression and pressure. We see transformation of that organic matter from what we recognize as plant material to something that is partially decomposed. Over a long period of time we see the conversion of those organic materials into coal, oil, and gas. The fossil fuels that we are using to power our society are derived from the sun. Some people say that when we burn fossil fuels we're burning buried sunshine, and in a way we are. We're extracting that chemical energy that is in those compounds that was ultimately created from the photosynthetic process, which of course takes energy, light, energy from the sun and converts it into stored chemical energy. Fossil fuels contribute to 75% of total energy consumption.
+
+- **Coal:** Surprisingly, we have used coal for quite a long time. Maybe as long as 10,000 years. There are records dating back to 2,000 years in China where people were using coal for energy, for heat, for warmth.
+
+- **Petroleum(Oil):** Surprisingly, petroleum has been used almost as long as in China there are records of petroleum being used as early as the fourth century BC. There are records of wells in China going down to 800 ft. to harvest oil. Quiet a long time ago, people recognized the value of fossil fuels and were using those fossil fuels to do things. Is almost entirely used for transportation.
+
+- **Natural Gas:** Similarly, natural gas has been used for quiet a long time. In 500 BC there were bamboo pipelines that were used to take surface seeps of natural gas leaking out of the earth and to harvest that and they used it to do things like boil seawater to make portable water out of seawater. Natural gas is used for heating and electricity generation.
+
+**Geothermal**
+
+Is heat trapped in the surface of the earth and that energy doesn't come from the sun. It comes from the accumulation of materials over time and heating the surface of the earth comes from radioactivity within the Earth's surface. We extract that energy by taking that heat and doing things with it.
+
+People have used geothermal for tens of thousands of years. Historically, in those ancient times, it was used to warm people. It's also a source of warm water for bathing.
+
+**Nuclear**
+
+Is a different form of energy entirely. It's the energy that is contained within atoms and there are some atoms that are unstable and when they are disturbed by an addition of extra neutron, they break into different pieces. those pieces are different elements and that process releases a tremendous amount of energy. The most recent arrival on the block is nuclear, which is used to generate heat.
+
+**\
+Side Notes on Sources of Energy**
+
+We know that this list is not 100% complete and we know that there will be advances and some may be significant over time. Right now the use of nuclear is pretty much restricted to hot fusion which is making heat so that we can make steam so that we can turn the turbine and generate electricity. Someday there may be a cold fusion which would be combining atoms together to release energy and could be used in a whole different way. At the end of the spectrum there could be harvesting of solar energy. People hypothesized that the most advanced civilizations in the universe are able to completely enclose a star, so that they could harvest all the solar energy that comes from the star. That's called the dyson sphere.
+
+Some of them may happen in our lifetime. We know that there are things that we don't know and there will be discoveries that will happen, at least we hope so. Examples include things like ocean power. There are a lot of creative ways that we can hardness energy from the ocean, like the movement of the tides through wave action, though changes in temperature.
+
+Another area of breakthrough's is in the area around hydrogen can be used for a variety of things, it's a very good energy carrier. Recently, there's been some news that hydrogen might be present in the earth, alongside deposits of natural gas. There are places in the world where it has been observed of being released from the subsurface of the earth. It's important to note that hydrogen is an important carrier of energy but not a source of energy, but we can use it to store energy
+
+### Types of Energy Use
+
+Now that we know the sources of energy, we can move on to what we do with these sources of energy. First, we try to generate heat, we also use these sources to generate motion, and we can also generate electricity.
+
+- Heat
+
+- Motion
+
+- Electricity Generation
+
+**Heat**
+
+Heat falls within different sectors. Those being the residential, commercial, and industrial sectors.
+
+A big use of natural gas is also heat. Natural gas is very easy to transport fuel. We have it piped right into our homes and we burn it to make heat in commercial and residential buildings.
+
+A little bit of geothermal is used for heat directly in some places without making electricity.
+
+Some biomass is used to make heat in particular in industrial practices, often in paper mills or places where they are making wood products. They use some of the waste material to generate heat. A very significant fraction of biomass energy is used in those industrial processes, not to make things out of wood, but to make heat from waste wood for industrial processes. Some is used in residential and some in commercial, like you may imagine. Burning firewood from your home. In the US this is a small amount but worldwide people around the world use biomass based fuels for cooking, but causes a lot of pollution.
+
+A little bit of petroleum is used for heating as well. Heating oil is from petroleum.
+
+**Motion**
+
+When we think about motion, that falls almost entirely with the transportation sector.
+
+**Electricity Generation**
+
+Electricity generation flows into residential, commercial, industrial, and transportation (in the form of electric vehicles). Electricity generation is dominated by the residential and commercial sector. A fair amount is used in the industry sector. Solar, nuclear, hydro, wind, and geothermal, biomass, natural gas, and coal. There's a tiny amount of petroleum used to make electricity.
+
+- Solar, wind, hydro, nuclear, and coal are used exclusively (or almost) for electricity generation.
+
+### Energy Sectors
+
+- Residential
+
+- Commercial
+
+- Industrial
+
+- Transportation
+
+**Industrial**
+
+Another use of significant use of natural gas is in the industrial sector. We will talk about that in the next unit. It's used for a variety of purposes.
+
+Similarly, petroleum is one of the primary sources of feedstock that we have for chemical products.
+
+Coal is used a little bit as a source for carbon, for steel manufacture.
+
+**Transportation**
+
+The bulk of petroleum energy is used for transportation. This is the gasoline and jet fuel and butane that we use in our vehicles.
+
+A little bit of natural gas is used in the transportation sector. Think of things like LNG buses. LNG is Liquefied natural gas and it is not uncommon to see buses powered on natural gas. There have been efforts to make passenger vehicles that are powered by natural gas, but they are not very common. So most natural gas used in the transportation sector is for mass transit.
+
+There's some biomass energy used in the transportation sector too. This is biofuels. This is something that is not entirely unique to the US, but quite a large fraction of biomass energy is related to biofuel. There are other places in the world where biomass use for transportation is common in places like Brazil, where they have a big sugarcane industry and they have got a lot of waste that can be used to generate biofuels.
+
+![(Source: DOE/LLNL)](images/clipboard-467131987.png)
+
+We can start putting numbers to the different sources of energy. On the left we can see the amount of energy that is produced by each of those primary sources of energy. The units used are in quads, quadrillion BTU's per year. And if you add those numbers up, they add up to 100 quads per year for the US.
+
+### Rejected Energy
+
+All this energy that is used has to go somewhere. Energy is conserved and about a third of the energy that is consumed in these different sectors is used for energy services. That is of the energy that goes into those uses about 33 quads is actually producing useful outcomes for the energy.
+
+The rest goes into this pool that is called Rejected Energy. This is essentially waste in the form of mostly heat but also sometimes in the form of vibration and noise. Of this 100 quads that go into our energy system we only translate about a third of that into useful use of that energy. And useful might mean, like in the transportation sector, the fraction of energy that is translated into the wheels and used to move that vehicle forward. This reflects the inefficient use of energy.
+
+### Reservoirs of Energy
+
+Energy in some of these sources is contained in a way that allows us to tap it at will and sometimes move that stored energy form place to place.
+
+For example, in fossil fuels and nuclear, we've got this mass that we call fuel and it contains energy in the form of chemical energy that we can extract typically by burning that material, releasing that energy to do useful work form it. In the case of nuclear it's the strong force that holds the atoms together and we can extract that energy to make heat as well. But these are not just sources of energy, because we can tap into them and use them to do things, but they're also reservoirs of energy that we can move around.
+
+This ability to store energy is very important. In prehistoric times when people were relying only on sources of energy that they couldn't store, it didn't allow you to do many things. Solar energy for example, energy flows, and you can only take advantage of it while the sun is shining. Similarly if the winds not blowing or the waters not flowing, we can't use it. For geothermal, it might always be on, but we can only tap into it in one place. So it is really important that we have that ability to store energy so that we can tap it at will in space in time.
+
+There are many ways that we can store energy. We can store energy as heat, we can store energy in chemicals that we make, and we can also store energy in batteries. The biggest way that we store energy is in pump storage in hydrological systems. In hydroelectric damns, they let water flow through the damn and generate electricity. When they don't need electricity, they use energy to pump water back up. What they're doing is that when they're generating electricity, they are using kinetic energy, but when they pump that water back up the hill, they're creating potential energy that they can use later. This is one of the big ways that people have stored energy.
+
+**Unit Per Mass & Specific Energy**
+
+There are features of the way that we store energy that determine their utility. One of them is energy density or the amount of energy per unit per mass and another is the specific energy per unit mass and another is the specific energy and the volume it takes to store that energy
+
+![](images/clipboard-3604221592.png)
+
+This figure shows on the x axis the energy density, the amount of megajouls of energy per kilogram of energy vs the specific energy per liter per volume.
+
+On the right, they tend to have a lot more energy per unit mass and up there they have a lot of mass per volume. Things with a lot of hydrogen have a lot of energy per unit mass.
 
 ## 3.2 Coal
 
-Coal's primary use is electricity generation, with a little for industry such as steel. Only about a third of its energy becomes useful electricity. The rest is rejected energy: heat, vibration, and noise.
+Coal's main use is electricity generation. A little goes to industry, such as steel. Only about a third of coal's energy becomes useful electricity. The rest is rejected energy (heat, vibration, and noise), much of it going up the stack.
 
-### Process
+### Coal Plants
 
-1.  Coal enters the plant and is crushed or pulverized.
+1.  Coal is crushed or pulverized
 
-2.  It burns in a boiler, releasing the energy in its chemical bonds as heat.
+2.  It burns in a boiler where it's burned
 
-3.  The heat makes steam.
+    - This process releases the energy in its chemical bonds as heat.
 
-4.  The steam turns a turbine, which generates electricity.
+3.  The heat makes steam
 
-5.  A condenser uses cooling water to turn the steam back into water.
+4.  The steam turns a turbine, which generates electricity
 
-6.  Solid waste comes out the bottom and pollutants out the stack, and much of the plant is built to manage these.
+5.  A condenser uses cooling water to turn the steam back into water to reuse.
+
+![](images/clipboard-3525145075.png){width="675"}
+
+Solid waste comes out the bottom and pollutants go out the smokestack. Much of a plant's infrastructure manages these wastes, not the electricity process itself. Coal pollutants are regulated, so plants measure emissions and must meet US standards to operate.
+
+### Supply, mining, and baseload
+
+### Global Coal Reserves
+
+There's plenty of coal reserves in the world, enough to last us about 133 years. We're not going to run out of coal anytime soon. This map shows us where these reserves are located.
+
+![](images/clipboard-628634497.png){width="678"}
+
+- **US plants:** 216 plants in fall 2023, producing about 16% of US electricity.
+
+- **Quality:** lignite is poor quality, while anthracite and bituminous coal are higher quality.
+
+- **Where it is:** the US, China, India, the former Soviet Union, South Africa (heavily reliant on coal), and Australia (a major exporter).
+
+- **Mining:** underground and pit mines, and in places whole mountains are removed. Coal mines use some of the largest industrial equipment.
+
+- **Example:** Rawhide Unit 1 near Fort Collins gets a coal train about every three days. The cars flip over to dump coal into a hopper.
+
+- **Baseload:** coal plants run nearly all the time, giving dependable "always on" power. Rawhide's capacity factor is typically about 97.3%.
+
+### Pollution and CO2 efficiency
+
+- **Air pollution:** it's reason enough to leave coal. Coal is linked to tens of thousands of premature deaths a year worldwide, though less than before in the US. Beijing and Indonesia are examples.
+
+- **Acid rain:** coal contains nitrogen and sulfur, and sulfur contributes to acid rain.
+
+- **Poor CO2 efficiency:** bituminous coal yields little energy per unit of CO2, as do peat and lignite. Charcoal is the worst because of its low energy density.
+
+- **Why:** coal isn't pure carbon but a mix of compounds, from plants buried in the Carboniferous period. Many different bonds must be broken to get the energy, so more CO2 is produced per unit of useful energy.
+
+### Trends and why
+
+- **Global:** coal is still expanding, mostly in China, some in India, while it's on the way out in much of the developed world.
+
+- **US:** coal power is down to about 58% of its 2011 peak (2023). Plants have closed, and the remaining plants run less often (lower capacity factors).
+
+- **Regulation:** this happened despite regulation, not because of it, since attempts to regulate power sources failed at the Supreme Court.
+
+- **Drivers:** air pollution concerns and price. Cheap, abundant natural gas displaced coal, and wind and solar are doing the same. It's often more expensive to run an existing coal plant than to build new carbon-free alternatives, counting fuel costs as well as construction.
+
+- **Outlook:** Rawhide Unit 1 is slated to close by 2030, and coal is forecast to decline worldwide over the long term.
+
+### Takeaways
+
+Coal is mostly used for baseload electricity and won't run out soon. Use is growing slowly worldwide but falling rapidly in the US and much of the rich world, faster than forecast. Pollution, cost, and low efficiency are the reasons.
 
 ### Key facts
 
@@ -609,3 +808,13 @@ We'll use more energy, increasingly from carbon-free sources. I think electricit
     - Nuclear has the opposite problem. Nearly every US plant is a one-off, so each build starts over and the learning isn't carried forward. The most recent US plants have actually cost more per unit of energy than older ones. Standardized designs or small modular plants, which could be built in volume, might put nuclear on a declining cost curve, though probably not as steep as solar. China's heavy nuclear investment follows that model.
 
 ## Resources
+
+U.S. Energy Information Administration. (2022, December 27). *Solar explained - U.S. Energy Information Administration (EIA)*. Eia.Gov. <https://www.eia.gov/energyexplained/solar/>
+
+U.S. Energy Information Administration. (2023, October 24). *Coal explained - U.S. Energy Information Administration (EIA)*. Eia.Gov. <https://www.eia.gov/energyexplained/coal/>
+
+U.S. Energy Information Administration. (2023a, June 12). *Oil and petroleum products explained*. U.S. Energy Information Administration. Eia.Gov. <https://www.eia.gov/energyexplained/oil-and-petroleum-products/>
+
+U.S. Energy Information Administration. (2022, December 27). *Natural gas explained*. U.S. Energy Information Administration. Eia.Gov. <https://www.eia.gov/energyexplained/natural-gas/>
+
+EIA. (2023, April 20). *Hydropower explained*. U.S. Energy Information Administration. Eia.Gov. <https://www.eia.gov/energyexplained/hydropower/>

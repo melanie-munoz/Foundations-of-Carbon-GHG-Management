@@ -2,6 +2,86 @@
 title: "7. Agriculture Sector"
 ---
 
+## Agricultural Emissions
+
+Unlike the energy and transportation sector, where emissions come from point source burning fossil fuels and emissions can be based on fuel consumption, agricultural emissions are more diffuse and much more complex and difficult to measure.
+
+They originate from biological processes and include land management practices, making them more viable and more challenging to quantify.
+
+In the agricultural sector, we're not just focused on CO2, but on the other two biogenic greenhouse gases: methane and nitrous oxide.
+
+For instance, methane emissions from cattle depend on factors such as the type of feed, animal management practices, and even the breed of livestock.
+
+Nitrous oxide emissions from soils are influenced by the soil type, the weather conditions, and the timing and amount of fertilizer applied. All of which vary from place to place and change over time.
+
+These complexities mean that agricultural emission accounting requires a systems approach. We need to consider the entire agricultural ecosystem, including inputs like water and fertilizer, and outputs like crops and livestock products, and feedback loops like soil health and biodiversity.
+
+![(Source: Our World in Data)](images/clipboard-521335366.png){width="664"}
+
+This figure from our world in data shows global emissions lumped into four primary categories, energy and industry which we have talked about, the waste sector which we wont talk about, and then it lumps agricultural land and forestry and land use together. Together they comprised about 18% of emissions in 2016, and it's about the same, though land use emissions have declined slightly since 2016.
+
+The figure shows the different primary sources in the AFOLU sector, which is methane emissions primarily, including livestock and manure. Agricultural soils which is the largest source of nitrous oxide emissions, anthropogenic nitrous oxide emissions. Rice cultivation, which we have talked about a little bit. Crop burning, which produces both methane and nitrous oxide and the rest is CO2 emissions from land use change.
+
+Note that we have different biogenic greenhouse gases and so it's not as simple as talking about changes in CO2 stocks or measuring fluxes of Co2, but it's about measuring these biogenic trace gases, which are produces through biological processes which are inherintly variable and more challenging to measure because they diffuse.
+
+Agriculture and land use comprise a substantial fraction of full emissions, about 20%.
+
+**Agricultural Emissions by Country**
+
+![(Source: Tubiello and Conchedda 2021)](images/clipboard-1144136652.png)
+
+Those emissions largely come from the big agricultural company countries including Brazil, Indonesia, India, China, and the US.
+
+This figure shows the breakdown of emissions from those processes associated with the process of growing crops and livestock (yellow) and land use change emissions (blue).
+
+In many parts of the world, like Brazil and Indonesia, where land use changes are AFOLU is a significant fraction of the emissions arise from those land use processes compared with their agricultural process based emissions.
+
+Whereas in a country like India, where land was converted a long time ago to its current agricultural use, most of the emissions are from crop and livestock. India of course is a large country. It might surprise people to know that India is home to one out of 5 cows, and that methane is the primary source of emissions from Indian agriculture.
+
+China and the US are the biggest crop producers in the world. You can see that in China, as in India, most of the land use happened some time ago and so in this included in the emission accounting. There's still some agricultural land use change that has been happening in the US.
+
+**Ag Emissions as a Fraction of Total National GHG Emissions**
+
+![(Source: Fellmann et al. 2018)](images/clipboard-2768588728.png){width="366"}
+
+For some countries, agricultural emissions comprise a substantial fraction of total emissions.
+
+Think about the developing countries in the world where industry is poorly developed. They have poor energy and transportation infrastructure, but they still have people and need to grow food.
+
+Agriculture is the biggest employer in the world employing something like 50-60% of every person in the world. But it's a much smaller employer in places like the US and the US 1-2% of people that are directly involved in agricultural production.
+
+There are some exceptions to this pattern. New Zealand in particular stands out because it has something like half of the emissions are associated with agriculture. New Zealand is a unique place. It's a very big agricultural producer, particularly for dairy, so they have ruminant methane emissions.
+
+**Global Food & Ag Emissions (2020)**
+
+![(Source: UN FAO)](images/clipboard-3711365596.png)
+
+This is some more data from the UN Food and Agriculture Organization for 2020 showing gigatons of CO2 equivalents per year on the global basis.
+
+Agricultural emissions are typically associated with emissions that happen on the field. This is how emission inventories are conducted and these are the categories that you'll see in national inventories.
+
+Those are primarily with the farm gate. We might think of methane emissions from rice, enteric fermentation and manure. We will talk in some detail later about how synthetic fertilizers lead to biosynthesis of nitrous oxide, a very potent greenhouse gas. There is both some emissions from crop residue and soil carbon loss from agricultural soil. These are the emissions that we think of when we think of what happens within the farm-gate.
+
+The other one would be land use change emission, typically fires. Typically fires can be associated with land use change, but it can also be associated with burning biomass, which is another important source of methane and nitrous oxide. There are also some emissions that are more directly associated with land use change including forest conversion, fires, and peatlands. There's some draw down because of reforestation of land that had been converted in the past and there has been some emissions associate with draining organic soils in many parts of the world.
+
+There is also some factors that are not necessarily associated with agricultural production. These have to do with pre and post production emissions. They could include things like fertilizer manufacturing, on-farm electricity use, food processing, packaging, retail, transport. This also includes household consumption, like preserving food in the refrigerator or cooking food. Disposing of waste is associated with emissions too.
+
+### Takeaways
+
+- National Inventories accounts of agricultural emissions include on-field emissions not associated with land use change.
+
+- Land use change is reported separately, but sometimes lumped with agricultural emissions (AFOLU)
+
+- The largest sources of agricultural emissions are associated with ruminant livestock (methane, \~35% of ag emissions) and fertility management (fertilizer, manure, crop residues, nitrous oxide, \~25% of ag emissions)
+
+- The largest emitters are countries that grow the most food: India, China, US, Brazil
+
+- For many countries (largely developing countries), agriculture is the largest source of GHG emissions.
+
+- Taking a systems approach to reducing emissions associated with food production (and consumption) requires a system of accounting that is different than that used for national inventory.
+
+- Assumptions and inference of intent (e.g. ' was that forest cut down for ag or some other reason?') have a substantial impact in estimates of the fraction of emissions attributed to agriculture
+
 ## Reflection Questions
 
 #### **Short Answer Questions**

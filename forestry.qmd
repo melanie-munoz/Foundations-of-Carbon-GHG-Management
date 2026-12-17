@@ -2,6 +2,104 @@
 title: "6. Land Use & Forestry Sector"
 ---
 
+## AFOLU & Nature-Based Climate Solutions
+
+AFOLU is the land-use accounting sector covering agriculture, forestry, and other land management (often broken into land use, land-use change, and forestry alongside agricultural emissions).
+
+Nature-based climate solutions focus on protecting, managing, and restoring ecosystems, such as forests, peatlands, wetlands, grasslands, and agricultural soils, to cut emissions, store carbon, and support biodiversity and climate adaptation.
+
+Many mitigation pathways overlap, though not all AFOLU practices are purely nature-based.
+
+![(Source: Our World in Data)](images/clipboard-521335366.png){width="605"}
+
+The chart splits roughly 50 billion tonnes of annual greenhouse gas emissions into sectors, using 2016 data. Forestry and land use (AFOLU) accounts for 18.4%.
+
+Livestock and manure is the largest slice at 5.8%, mostly methane that ruminants such as cattle and sheep produce when they digest food. Agricultural soils come next at 4.1%, which is nitrous oxide released when synthetic nitrogen fertilizer is applied. Crop burning follows at 3.5%, since burning leftover residues releases CO2, nitrous oxide and methane.
+
+The smaller slices include deforestation at 2.2%, cropland at 1.4% and rice cultivation at 1.3%. Rice emissions are methane from flooded paddies, and the article points out that rice supplies about one-fifth of the world's calories. Grassland is just 0.1%.
+
+The land-carbon categories, which are deforestation, cropland and grassland, are measured as net balances. Reforestation counts as negative emissions and deforestation as positive, and restored grassland or cropland can pull carbon back into soils.
+
+The largest AFOLU slices are non-CO2 gases from livestock, fertilizer, rice and burning. Protecting or restoring ecosystems doesn't address those directly, and they need changes in how farms are managed.
+
+### The AFOLU sector
+
+**AFOLU** stands for Agriculture, Forestry and Other Land Use. It covers emissions and removals from managing land, crops, livestock and forests. The expansion is standard IPCC usage, not stated in the deck.
+
+- AFOLU was about 18.4% of global emissions in 2016, out of roughly 50 Gt CO2e.
+
+- It is the only major sector that is both a large source and a large sink, because land stores and releases carbon.
+
+- Net accounting means reforestation counts as a negative emission and deforestation as a positive one.
+
+### Sources
+
+- **Enteric methane:** CH4 from digestion in ruminants such as cattle and sheep.
+
+- **Manure management:** CH4 and N2O from stored and treated manure.
+
+- **Forestland, cropland, grassland, wetlands, settlements, other lands:** IPCC land-use categories. Emissions and removals here are mainly net changes in carbon stocks, including from conversion between categories (general knowledge).
+
+- **Liming:** CO2 released when lime is added to acidic soils (general knowledge).
+
+- **Direct and indirect soil N2O:** Direct N2O comes from nitrogen applied to soils. Indirect N2O comes from nitrogen that leaves the field by volatilization, leaching or runoff and is converted elsewhere (general knowledge). OWID attributes agricultural soil N2O mainly to synthetic fertilizer (4.1% of global emissions).
+
+- **Rice cultivation:** CH4 from flooded paddies (1.3% of global emissions).
+
+- **Harvested woody products:** Carbon held in wood products after harvest, which affects how forest carbon is accounted.
+
+### Categories, processes and activities
+
+- **Source category:** The accounting bucket, such as Cropland or Manure Management.
+
+- **Process:** The biological or chemical mechanism, such as enteric fermentation, decomposition, or nitrification and denitrification.
+
+- **Activity:** The human management that drives emissions, such as fertilizing, tillage, grazing, draining peat or harvesting.
+
+### Nature-based vs. Natural Climate Solutions
+
+- **Nature-based solutions (NbS)** protect, sustainably manage and restore natural or modified ecosystems to address societal and environmental challenges. This is the umbrella term.
+
+- **Natural climate solutions (NCS)** are the subset that specifically addresses climate change.
+
+- The three pathways are avoid conversion, improve land management and restore at scale. They apply to forests, working lands and wetlands.
+
+### Foundational principles
+
+- NCS are scalable, the knowledge exists, and they are relatively cheap.
+
+- The world is still losing forests at a rate of around one Costa Rica per year. The deck gives forest loss as roughly 6–20 Mha a year.
+
+- Nature could mitigate up to 23.8 Pg CO2e a year, about one-third of current annual emissions. About 4 Pg is available at under \$10 per ton and 11.3 Pg at under \$100 per ton.
+
+- Natural and energy solutions are both needed to stabilize the climate.
+
+### Net climate impact & Albedo
+
+- The deck shows net climate impact in Mg CO2e per hectare, with an albedo offset (%). The data come from Hasler et al. 2024, and a related slide covers albedo in carbon market protocols (Riley et al. 2025). I can't see the figure values.
+
+- **Albedo** is how much sunlight a surface reflects. Dark forest cover can absorb more heat than lighter surfaces, which offsets part of the carbon benefit of tree planting. This is general knowledge.
+
+- Takeaway: carbon storage alone doesn't determine whether tree cover restoration helps the climate. The deck frames this as identifying "climate-positive" restoration.
+
+- The deck also notes that mitigation depends on time horizon and end use. Natural regrowth accumulates carbon, while short-rotation timber repeats harvest and regrowth cycles. Full accounting includes soils, wood products and lifecycle emissions.
+
+### Tree carbon in cropland and grasslands
+
+- Trees on cropland and pastureland already hold about 7 Pg C on 10% of the total area.
+
+- There is potential to store an additional 0.94–9 Pg C. That is 0.2–7.6% of the total climate mitigation potential by 2030 needed to keep warming below 2 °C.
+
+- The related slides compare scenarios of increasing tree cover by 10% against losing 100% of existing tree cover on this land (Chapman et al. 2020). I can't read the values from the chart.
+
+### Quantification and co-benefits
+
+- Quantifying is still challenging. Forest measurement relies on sampling, remote sensing and models, and soil carbon is harder because the change is small against a large stock.
+
+- NCS carry multiple co-benefits: rural jobs, food, fiber and energy, climate resilience, water security and biodiversity.
+
+- The deck poses an open question about whether co-benefits affect additionality. A practice adopted for other benefits might have happened anyway, which would weaken the claim that carbon payments caused it. This is my reading, not stated in the deck.
+
 ## Reflection Questions
 
 #### **Short Answer Questions**
@@ -51,9 +149,6 @@ title: "6. Land Use & Forestry Sector"
 6.  **What is the difference between afforestation and reforestation?**
 
     - **Afforestation:** planting trees on land that hasn't recently been forest.
-
-    <!-- -->
-
     - **Reforestation:** replanting trees on land that was forest before, such as after logging, fire, or clearing.
 
 7.  What are your two favorite natural climate solutions that can help mitigate GHG emissions? Why?
@@ -371,3 +466,7 @@ title: "6. Land Use & Forestry Sector"
 
       **Would expansion be good?**\
       Generally no. Expansion onto forest or grassland has a high carbon opportunity cost. Converting land with large carbon stocks releases carbon and costs biodiversity. Raising yields on existing cropland is usually the better route, because it spares land. Two caveats apply. Expansion onto degraded or marginal land has a low carbon cost. And food security in regions facing land shortages may justify some expansion.
+
+## Sources
+
+Ritchie, H. (2020, September 18). *Sector by sector: Where do global greenhouse gas emissions come from?* Our World in Data. <https://ourworldindata.org/ghg-emissions-by-sector>

@@ -23,6 +23,7 @@ book:
         - forestry.qmd
         - agriculture.qmd
         - solutions.qmd
+        - aboutme.qmd
     
 
 format:
