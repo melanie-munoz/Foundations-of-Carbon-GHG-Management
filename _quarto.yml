@@ -23,7 +23,8 @@ book:
         - forestry.qmd
         - agriculture.qmd
         - solutions.qmd
-        - aboutme.qmd
+    - text: "About the Author"
+      href: aboutme.qmd
     
 
 format:
