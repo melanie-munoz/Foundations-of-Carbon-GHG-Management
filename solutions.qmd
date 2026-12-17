@@ -4,205 +4,509 @@ title: "8. Other Solutions: CDR, CCS, BECCS, Climate Intervention"
 
 ## Carbon Capture
 
-CO₂ capture technology has been around a long time. The same methods used on waste streams would be used for direct air capture. CCS targets large point sources with high CO₂ concentrations, not vehicle tailpipes. Emissions aren't falling fast enough for 1.5 °C or probably 2 °C, so some removal from the air will likely be needed.
+The technology to selectively remove CO2 from the air has been around for a long time, and carbon dioxide capture is an important part of the discussion about emission reductions, particularly from point sources of Co2 emissions with high concentrations of CO2.
+
+It's also a part of the conversation about carbon dioxide removal, as the technologies that we use to remove CO2 from waste streams are the same, that would be used to remove CO2 from the air through direct air capture.
+
+![(Source: DOE/LLNL)](images/clipboard-2004015306.png){width="676"}
+
+We will talk about what components of the energy system are feasible for CO2 capture that could help reduce greenhouse gas emissions?
+
+The first thing we're going to remove is the carbon-free electricity sources. They're carbon free so we don't have to capture the carbon there.
+
+Then we're going to remove the flow of energy from electricity to residential, commercial, and industrial uses because that carbon is emitted at the power plants.
+
+Similarly, we're going to remove these diffuse sources of emissions associated with natural gas, biomass, and petroleum, and a little bit of coal use in commercial and industrial residential settings.
+
+Finally, were going to remove the use of natural gas and petroleum transportation systems, because those fuels are burned in vehicles, and when we talk about carbon capture and storage, we're not talking about the tail pipe of the vehicle, we're talking about large point sources of emissions.
+
+![(Source: DOE/LLNL)](images/clipboard-1977025470.png){alt="(Source: DOE/LLNL)" width="606"}
+
+What remains here are the carbon dioxide or the energy flow emissions related to big point sources for which CO2 can be captured.
+
+Electricity generation, regardless really of the type of energy that is used to power electricity generation.
+
+There are several industrial processes that result in high concentrations of CO2 waste streams. In that CO2 can be removed.
+
+Finally, in the transportation sector, there's a possibility that in the production of liquid fuels for transportation, whether they be sustainable aviation fuels or bioethanol or biodiesel used for surface transportation, that the processes of production of those liquid fuels results in a high concentration of CO2 that could be captured and sequestered.
+
+These are the places that we can focus our efforts on, related to carbon and storage, so carbon capture from high concentrations of CO2 and waste streams.
+
+### Tried & True
+
+![](images/clipboard-2766952412.png)
+
+The methods that people have used to capture carbon dioxide or tried and true, they've been around for quite some time. Generally, they look like this.
+
+There's a feed gas that could include that is typically natural gas with impurities that include CO2 and hydrogen sulfide. All those things that feed gas flow into the system. Note here that what we're primarily talking about is a process called sweetening natural gas, removing these impurities from natural gas and this is where most of what we know about carbon capture has been learned. Natural gas pipelines can withstand acidic conditions to a certain extend, but the gas needs to be sweetened, or acidified, below a certain level before its suitable for transportation in pipelines. There's a huge effort around the world to remove CO2 from natural gas so that we can transport it from one place to another.
+
+This feed gas flows into an absorbed and there's a reactant there, amine, that reversibly binds with CO2. It removed CO2 from that gas system. This amine bound CO2, called carbon acid, moves to another vessel and there heat and or pressure are applied to reverse this reaction to separate carbon dioxide from the amine.
+
+The amine is recycled in to capture more CO2 and the CO2 flows out into a waste stream, and what they call the sweetened natural gas is then transported to consumers of natural gas.
+
+This process is required before natural gas can be transported into pipelines. Typically, most of the CO2 has been vented because there are markets for CO2, but theyre either quite small or removed from places where natural gas has been treated or the infrastructure hasn't existed to utilize natural gas.
+
+This is capturing CO2, but it's not in an effort to mitigate greenhouse gas emissions. It's actually used to clean up fossil fuel that will contribute to greenhouse gas emissions and most of the CO2 has been vented historically anyways.
+
+### Post-Combustion 
+
+![](images/clipboard-1006023557.png){width="678"}
+
+You could imagine that the same process could be developed in a post combustion system around a power plant.
+
+This is a post combustion flow diagram showing how power is generated in a place like the Raw Hide Power Plant, where fuel and air flow into a boiler. It is made to convert water into steam that's used to turn a steam turbine.
+
+There's a lot of effort on the back end here to clean up the gas that flows out of the atmosphere, the removed particles, they also sulfur, but imagine adding a system on the back end of this to remove carbon dioxide.
+
+It would look a lot like that reaction system that we just saw describing how CO2 is removed from natural gas. Your waste would flow into some kind of reaction vessel where an amine or some other carbon dioxide absorbed would react with the CO2. It would be moved to another chamber where, they call it the carbon dioxide stripper, where you get two products out. One would be a pure stream of CO2. The second would be a purified stream of amine or another reactant that would flow back into the reaction vessel to react with more CO2.
+
+This reaction created in this vessel reversible. That's how we can get the CO2 out and the amine back, but it requires energy to do that in the form of steam and or pressure.
+
+The flue gas would then flow out of the system with substantially reduced concentration of CO2, but it requires energy to do this.
+
+CCS: Petro Nova
+
+![](images/clipboard-579226859.png){width="590"}
+
+Here's an illustration of an attempt to build something like this at a power plant, called Petro Nova Power Plant, showing the power plant and then the flue gas and remember there's post treatment systems here, but in this case it flows to this new post treatment system.
+
+![](images/clipboard-2813351279.png){width="591"}
+
+In detail looks here flowing the other way for some reason, but it looks something like this with the flue gas flowing in, going through this absorber change chamber and this regenerator, where the reactant is regenerated and flows back into the system and CO2 flows out.
+
+Once its in a pure stream of CO2, it's captured and can be used for other purposes or stored somewhere underground.
+
+Note the size of this imaginary reaction vessel it's comparable to what you think about when you think about a normal power plant in these large efforts to clean up the ancillary pollutants from coal production. This is a really large scale endevour.
+
+### Oxy-Fuel 
+
+![](images/clipboard-3429672864.png){width="657"}
+
+There are a couple other ways to carbon capture and the first is called oxy fuel. This is really used to increase the concentration of CO2 in the waste stream.
+
+Here, instead of air flowing into the boiler, you have air blowing into a separator that separates the nitrogen from the air and the result is that most of what remains in the air flowing into the boiler is oxygen.
+
+It increases the efficiency of the burn here. It kind of removed nitrogen and some other compounds to increase the concentration of CO2 and the waste stream.
+
+Shown here it entirely removes these products and it separates water using a cooling and condensing process. The fuel is burned producing electricity, particulates are removed. There's some condensation to remove water, sulfur is removed and then there's further cooling to remove water, resulting in a pure waste stream of CO2.
+
+There's no capture process here, it just requires changing the air that goes into the boiler. It's more of a front end system.
+
+### Pre-Combustion 
+
+![](images/clipboard-1729633072.png){width="669"}
+
+This is a bit of a different process. We've talked about coal gasification, so converting energy from coal in the presence of oxygen and stream, which of course comes from energy. It can produce hydrogen and carbon monoxide.
+
+Using the gas shift reaction to produce more hydrogen, it results in energy containing compound, hydrogen that can either be burned or used in a fuel cell to generate electricity.
+
+The entire system looks like this, it flows into this gasifire, the product that flows out is hydrogen that's used here in a gas turbine and generate electricity.
+
+And in this case it's got secondary steam recovery system to increase the efficiency.
+
+The appeal in this is that we can continue to rely on these dirty sources of energy to produce hydrogen, but also it's feasible that this could be done in a place like a coal mine underground, where there'd be a smaller risk of leakage of carbon monoxide out into the air, or CO2 leaking out as a result of the process and the CO2 would already be stored there, deep underground.
+
+This has been attempted in Australia and the US and other places and it hasn't yet been successful, but this process is called pre-combustion carbon capture
+
+**CCS is Poised to Expand**
+
+![(Source: Nat Bullard)](images/clipboard-2112992741.png){width="668"}
+
+There's a lot of interest in this because we're continuing to emit. Emissions are slowing and we may have reached peak emissions in many places, but that's the good news.
+
+The bad news is that emissions aren't falling as they need to keep us within our 1 and a half degree target, or probably our 2 degree C target, so there will probably need to be some carbon removal from the atmosphere.
+
+Also, we have lot's of fossil fuel resources, we're not going to run out of those things any time soon and if we can continue to burn them, we can capture the CO2 to continue to use these cheap sources of energy without worrying about the CO2.
+
+There's been quite a lot of investment in carbon capture and storage technology for the energy electricity generation sector, but also for other industrial sectors where those emissions are hard to reduce. In those cases, it;s not just allowing us to perpetuate fossil fuel use, but allowing us to conduct these carbon intensive industrial processes while capturing the CO2 and thus reducing emissions.
+
+There's quite a bit of investment in the pipeline, either in early development or in advanced development.
 
 **Tried & True Carbon Capture**
 
-![](images/clipboard-1032844697.png){width="550"}
+![(Source: Bacilieri et al. 2023)](images/clipboard-1545140708.png){width="661"}
 
-### Where capture can happen
+Unfortunately, we've been doing this carbon capture for a long time, sweetening gas is not a new thing.
 
-- Electricity generation, whatever the fuel.
+Here is a quote from a paper in 2023, so we've discussed Wrights Law and how this idea that as we do something and deploy it, we get better at it. We've bee doing this for a long time and we haven't gotten much better at it.
 
-- Industrial processes that make high-concentration CO₂ waste streams.
+Some of the reasons might be that we're focused on a chemical reaction process in which there are sometimes efficiencies to be gained, but they can be quite limited compared to developing something like a microchip.
 
-- Liquid fuel production, such as sustainable aviation fuel, bioethanol, and biodiesel.
+There's still a lot of hope that as we deploy more and more of this, there might be some opportunities to reduce the cost of doing this.
 
-- Not carbon-free electricity, and not diffuse sources like buildings and vehicles.
+### Takeaways
 
-### Natural gas
+- CCS is a potential solution that would decarbonize use of fossil fuels for electricity generation and industry.
 
-- Most of what we know about capture was learned here.
+- Tried and true methods exist for selectively removing CO2 from air; some at scale.
 
-- Gas must be sweetened before it can go into pipelines.
+  - Chemical reaction with bases, amines, temperature/pressure swings (ala refining); selective filtration
 
-- An amine binds the CO₂ in an absorber. Heat or pressure then releases it, and the amine is reused.
+- Post-combustion most common approach. Still interested in Pre-combustion.
 
-- Most of this CO₂ has historically been vented.
+- Energy efficiency and CO2 purity tend to increase with incresing CO2 concentrations and other compounds in the air/exhaust.
 
-- It cleans up fossil fuel and isn't meant to cut emissions.
+  - Best: BECCS, coal gasification, ethylene production (95-100%)
 
-### Three capture approaches
+  - Middle: cement, plants, blast furnaces
 
-- **Post-combustion:** An absorber and stripper are added after the boiler. It takes energy (steam or pressure). Petro Nova tried it, and the vessels are huge, like two more buildings the size of Rawhide's cleanup buildings. Rawhide's coal generation stops in 2030. It's the most common approach.
+  - Worst: ambient air (CO2 = 0.042%)
 
-- **Oxy-fuel:** Nitrogen is removed from the air before the boiler. Water is condensed out, leaving a pure CO₂ stream, so there's no separate capture step.
+  - Oxy-fuel combustion in power plants can raise CO2
 
-- **Pre-combustion:** Coal is gasified into hydrogen and carbon monoxide, and a shift reaction makes more hydrogen. The hydrogen is burned or used in a fuel cell. It could be done underground in a coal mine. It's been tried in Australia and the US without success so far.
+- Almost all CO2 used today is harvested from fossil deposits. Much of the remainder is from sweetening Natural Gas.
 
-### Cost and outlook
+- The largest current market (by far) for CO2 is enhanced oil recovery.
 
-- A 2023 paper found no cost decline in over 40 years of CCS for fossil power, so there's no sign of learning.
+- CCS make grow rapidly soon, despite no apparent experience curve.
 
-- Reasons could include that it's a chemical process with limited efficiency gains, unlike a microchip.
+## Carbon Dioxide Removal (CDR)
 
-- The speaker still hopes more deployment will bring costs down.
+Carbon dioxide removal or CDR is just what it sounds like: removing carbon dioxide form the air and storing it, hopefully permanently in some place other than the atmosphere.
 
-- Higher CO₂ concentration means easier and cheaper capture. Air at 420 ppm is the hardest.
+**Keeping climate change below 2 °C requires immediate action and/or CDR**
 
-- Interest is high because fossil fuels are cheap and plentiful, and some industries are hard to decarbonize.
+![(Source: IPCC)](images/clipboard-2702863553.png){fig-align="center"}
 
-### Current CO₂ market
+According the the 6th Assesment Report of the IPCC, even with our efforts to reduce emissions, the forecasts we won't meet the 2 °C target.
 
-- Almost all captured CO₂ today is harvested from fossil fuel deposits.
+Staying within 2 °C on this trajectory means removing significant amounts of CO₂ from the atmosphere.
 
-- Most of the market is supplied by natural underground CO₂. Much of the rest comes from natural gas sweetening.
+**The Scale**
 
-- The largest market by far is enhanced oil recovery.
+![](images/clipboard-3668141342.png)
 
-- CCS may grow rapidly soon, despite no apparent experience curve.
+Biomass holds a lot of carbon (Visual Capitalist figure, each block is 1 gigaton).
 
-## **Carbon Dioxide Removal**
+The world's mass of human-made materials (concrete, bricks, aggregates, metals) is now greater than the carbon stored in biomass.
 
-CDR removes CO₂ from the air and stores it, hopefully permanently, somewhere other than the atmosphere. The IPCC's Sixth Assessment Report forecasts that we won't meet the 2 °C target even with current emission-cutting efforts. Meeting 2 °C will require significant removal.
+We'll likely need to remove up to 10 Gt CO₂ per year, or more.
 
-We'll likely need to remove up to 10 gigatons of CO₂ per year, or more. The cumulative total is about 30 gigatons if emissions fall quickly and up to 360 gigatons if they don't. For comparison, the low end is like all the metals or all the concrete ever produced. The world's mass of human-made materials (concrete, bricks, aggregates, metals) now exceeds the carbon stored in biomass.
+The cumulative need is about 30 Gt CO₂, up to 360 Gt CO₂, depending on how well we cut emissions.
 
-### Three principles 
+The low end is comparable to all the metals ever produced. The high end is comparable to all the concrete ever produced.
+
+### Principles of CDR
+
+![(Source: State of CDR)](images/clipboard-2983823172.png)
 
 1.  CO₂ must be captured directly from the air.
 
 2.  It must be stored out of the atmosphere for a long period.
 
-3.  The effort must be deliberate.
+3.  It must be a deliberate activity (intent).
 
-Examples that don't count:
+What doesn't count:
 
-- Making jet fuel or sustainable aviation fuel from CO₂ doesn't count, because the carbon isn't removed.
+- CO₂ captured to make jet fuel or sustainable aviation fuel. The fuel may be sustainable, but the CO₂ hasn't been removed.
 
-- EOR doesn't count. Most of its CO₂ is harvested from fossil deposits, not captured from the air.
+- Enhanced oil recovery. Most of its CO₂ is harvested from fossil deposits, not captured from the air, so it fails the first principle even if it's stored.
 
-- Forest regrowth after the Soviet collapse doesn't count, because it wasn't deliberate.
+- Forest regrowth after the collapse of the Soviet Union, because it wasn't a deliberate intent.
 
-### What makes CDR effective
+### Approaches to CDR
 
-- Durable, or permanent.
+![(Source: State of CDR)](images/clipboard-4276494613.png)
 
-- Rapidly scalable.
+An expert who wrote a 2023 innovation roadmap for the Rocky Mountain Institute will cover these. The report is already out of date, and ideas now also include nitrous oxide and methane removal.
 
-- Implementable soon.
+Approaches are described by capture method, storage pool, category, technical readiness, mitigation potential, and storage time scale.
 
-- Low cost, with modest effects on the rest of the Earth system.
-
-### Approaches
+Effective CDR needs to be durable, rapidly scalable, implementable soon, low cost, and have modest effects on the rest of the Earth system.
 
 **Biological (stored in vegetation or soil)**
 
 - Afforestation and natural solutions.
 
-- Agricultural soil carbon.
+- Agricultural soil carbon storage.
 
 - Peatland and coastal wetland restoration.
 
-- These are ready to use and have substantial potential, but their durability is imperfect.
+- High technical readiness and substantial mitigation potential, but a less than perfect record on durability.
 
 **Biomass made more durable**
 
-- Biomass burial.
+- Biomass burial: grow it, then bury it rather than harvest it, to slow decay.
 
 - Wood products in the built environment.
 
-- Biochar, made by heating biomass without oxygen. It persists for hundreds to thousands of years in soil.
+- Biochar: pyrolysis (heating biomass without oxygen) makes a char that persists in soil for hundreds to thousands of years.
 
-- Bio-oil pumped underground. This is biological capture with geological storage, and Charm Biosciences does it.
+- Bio-oil pumped underground. Capture is biological and storage is geological, so storage is longer. Charm Biosciences does this.
 
 **Mineral**
 
-- Capture through mineral products like cement, stored in the built environment.
+- Capture in mineral products like cement, stored in the built environment.
 
-- Enhanced rock weathering.
+- Enhanced rock weathering speeds up the geological mineral cycling that eventually absorbs CO₂.
 
 **Engineered**
 
-- Direct air capture (DAC). Fans move air over amines or other compounds that bind CO₂. Heat and pressure then release it as a pure stream, and the reactant is recycled. It uses a lot of energy. Climeworks is an example. It gets most of the attention and investment.
+- Direct air capture and storage (DACCS) applies the natural gas sweetening chemistry to air. Storage can be on land or under the ocean.
 
-- BECCS. Photosynthesis captures the carbon, and it's captured again during bioethanol production and stored geologically.
+- BECCS: photosynthesis captures the carbon, and it's captured again during bioethanol production and stored geologically.
 
 **Ocean**
 
-- Fertilization.
+- Accelerating Production through ocean fertilization.
 
-- Sinking biomass.
+- Growing biomass and sinking it to the bottom, where it won't decompose.
 
-- Making the ocean more alkaline.
+- Increasing ocean alkalinity, the reverse of CO₂ acidifying the ocean, so it absorbs more CO₂.
 
-### **Quality vs. cost**
+### Direct Air Capture (DAC or DACCS)
 
-**Engineered (DAC, mineralization, products)**
+Fans pull air across a reactant surface (amines or other compounds) that binds CO₂.
+
+The bound CO₂ moves elsewhere, where heat and pressure reverse the reaction. This gives a pure CO₂ stream and a reactant that's recycled.
+
+It uses a lot of energy, both to reverse the reaction and to move air.
+
+DAC gets the most attention and a substantial share of investment.
+
+### Quality vs. Cost Effectiveness
+
+![](images/clipboard-472231421.png)
+
+Quality depends on durability, additionality (what would have happened anyway), and verifiability.
+
+**CC + products, DAC, mineralization**
 
 - High quality.
 
-- Durable for thousands to tens of thousands of years.
+- Stored for thousands to tens of thousands of years.
 
-- Measurable, since there's a CO₂ flow.
+- Measurable, since there's a CO₂ flow through the system.
 
-- Additional.
+- Additional, since nobody would do it otherwise.
 
-- Low land impact.
+- Small land impact, since it's not biological.
 
-- Expensive.
+- Expensive, because it's engineered.
 
 **Biomass and soil**
 
-- Low quality.
+- Low quality offsets, historically.
 
-- Hard to verify, since it's a small change against a large background.
+- Hard to verify: you're making more of something already there, so it's a small change against a large background.
 
 - Additionality is hard to show.
 
-- Risk of leakage offsite.
+- Leakage risk, where activities offset elsewhere.
 
-- Lasts only decades.
+- Not very durable, with carbon possibly lasting only decades.
 
-- Cost-effective (cheap).
+- Cost effective (inexpensive), because it's lower quality.
 
-**Biochar and ocean storage**
+**Biochar and oceans**
 
 - Moderate quality and cost.
 
-- Cheaper than DAC, pricier than biomass.
+- More durable, but sometimes harder to document.
 
-- Sometimes harder to document.
+- Cheaper than some DAC, pricier than biomass.
 
-**Speaker's bio-transformative CDR**
+**Bio-transformative CDR**
 
-- Engineers plants to make compounds that resist decay, which persist when the plants are tilled into soil.
+- Engineer plants to make extremely decay-resistant compounds that don't currently exist in nature.
 
-- Aims for the "sweet spot": durable, cost-effective, and scalable in crops and cover crops.
+- Plants fix carbon through photosynthesis, and some becomes decay-resistant. When the plants are tilled into the soil, those compounds persist.
 
-**Current status**
+- Aims for high durability, cost effectiveness, and massive scalability, for example in crops or cover crops.
 
-- Land use change (mostly afforestation) removes about 2.2 billion tons of CO₂ per year.
+- The speaker places it in the "sweet spot."
 
-- Everything else is tiny and orders of magnitude below what's needed. Biochar is the largest, then BECCS.
+Many companies populate these boxes, with more emerging every day. The problem is that approaches tend to be either expensive and high quality, or inexpensive and low quality. The hope is to make cheap options more durable and high-quality options cheaper.
 
-- Investment comes mostly from private equity and venture capital. It flows into forestry, DAC (DACCS), and BECCS, plus smaller projects.
+### State of CDR
 
-- Demand for CDR vastly exceeds supply.
+![(Source: State of CDR)](images/clipboard-4122189356.png)
 
-- An advanced market consortium is proposed, where buyers band together to pay for removal. It hasn't happened yet.
+Conventional CDR means land use change reported in national inventories, almost entirely afforestation. It removes about 2.2 billion tons CO₂ per year.
 
-**Takeaways**
+Other approaches are tiny. Biochar is the largest, then Biomass Energy with Carbon Capture and Storage (BECCS), then the rest.
 
-- CDR needs deliberate, human-induced removal with storage lasting decades to millennia.
+All of them together are orders of magnitude below what's needed.
 
-- It's very likely necessary for 2 °C.
+**State of Investment**
 
-- Biological approaches are cheaper but less durable and harder to quantify. Geological ones are higher quality but more expensive.
+![(Source: State of CDR)](images/clipboard-2947976527.png)
 
-- Fast emission cuts mean tens of gigatons total. Slow cuts mean hundreds.
+Most money comes from risk-tolerant groups like private equity and venture capital.
 
-- We're nowhere near that scale now, and scaling up remains a huge challenge.
+Most goes to forestry, then DACCS (a lot of attention), then BECCS, plus smaller investments.
+
+### Takeaways
+
+- CDR is deliberate, human-induced removal of CO₂ from the atmosphere, with long-duration storage (decades to millennia).
+
+- It's very likely necessary for 2 °C ambitions.
+
+- Biological approaches are less expensive but less durable and harder to quantify. Geological approaches are higher quality but more expensive.
+
+- Fast emission cuts mean modest CDR needs (tens of Gt CO₂ in total). Slow cuts mean hundreds of Gt CO₂ in total.
+
+- We're nowhere near that now. Scale-up and deployment remain a tremendous challenge.
+
+- Interest and investment are growing, and demand vastly exceeds supply.
+
+- Even with fast emission cuts, the removal needed for 2 °C is a huge endeavor that will affect many people's lives.
+
+## CO2 Transport and Storage
+
+After capture, CO₂ has to get from where it's captured to a place where it can be sequestered for a long time.
+
+### CO₂ transport and storage (and use)
+
+![(Source: IEA)](images/clipboard-649199402.png)
+
+Captured CO₂ could be used as a chemical feedstock or to make sustainable aviation fuel.
+
+That use isn't the focus here, because it doesn't really qualify as CO₂ removal. It substitutes atmospheric CO₂ for carbon we'd normally get from fossil fuels or biomass.
+
+The focus is geological storage: transport to underground sites on land or under the ocean.
+
+### Geological storage options
+
+![](images/clipboard-2535843360.png)
+
+- Depleted oil and gas reservoirs.
+
+- Enhanced oil recovery (EOR): CO₂ pumped into oil wells.
+
+- Deep, unused, saline water-saturated reservoir rocks.
+
+- Deep, unminable coal seams.
+
+- Enhanced coalbed methane recovery (CO₂ used to boost natural gas recovery).
+
+- Other: basalt, oil shale, other cavities, and saline aquifers.
+
+**Micro-scale CO₂ trapping in a reservoir**
+
+![(Source: IEA)](images/clipboard-2661748415.png)
+
+A reservoir isn't a big open cavern. CO₂ is injected into rock with pore space.
+
+The pores typically hold brine (salty water) before injection.
+
+Under pressure, CO₂ displaces the brine or dissolves in it and is stored inside the rock.
+
+Over a long time, CO₂ can mineralize and bind to mineral surfaces.
+
+Once mineralized in the right rock, it can be stable for thousands or tens of thousands of years.
+
+**CO₂ storage: 2,082 GtCO₂**
+
+![(Source: Wei et al. 2021)](images/clipboard-3301331895.png)
+
+This 2021 paper maps the capacity and location of reservoirs. Large oil and gas basins and saline aquifers occur in many parts of the world.
+
+It estimates about 2,000 Gt CO₂ of storage.
+
+Annual energy emissions are about 40 Gt CO₂ per year, so storage massively exceeds any future demand.
+
+### Moving CO₂
+
+![](images/clipboard-431087850.png){width="670"}
+
+The Four Corners map shows power plant emissions as red dots, with Rawhide a surprisingly small dot.Reservoirs are widely distributed.
+
+It also shows natural underground CO₂ reservoirs, with pipelines carrying that CO₂ to oil fields in Texas for EOR. Some CO₂ sources sit close to these pipelines.
+
+- Large emission sources are often near depleted fossil fuel deposits, which was a focus of Wei et al. 2021. The paper argues geological storage may not be as challenging as people had argued.
+
+- Pipelines already exist in some places (EOR), so some knowledge and infrastructure exist.
+
+Today CO₂ is harvested from the ground and piped to oil wells. In the future it may be captured at power plants and pumped back underground.
+
+### CO₂ storage leakage pathways
+
+![](images/clipboard-1939884251.png){width="635"}
+
+CO₂ could leak from an injection well during EOR as the oil is produced.
+
+It could migrate below the surface to a fissure and escape.
+
+If stored in shallower layers, some could leak to the surface.
+
+Recent reports suggest leakage of this type is larger than anticipated.
+
+The logic of storage: saline water and fossil fuels have stayed trapped under a caprock, an impermeable layer, despite high pressure, so CO₂ should too.
+
+But we've poked holes and fractured the subsurface to extract those resources. That may mean less stability for CO₂ than for the original material.
+
+### Enhanced Oil Recovery
+
+![(Source: NETL)](images/clipboard-3766004586.png)
+
+A new well's oil is under high pressure, like the early gushers. Pressure drops quickly.
+
+Natural pressure recovers about 10% of known oil. Water injection raises that to about 30 to 40%.
+
+CO₂ is used because it's cheap. Natural CO₂ reservoirs can be tapped and piped to oil fields.
+
+CO₂ is injected and driven with water. Under the right pressure it mixes with the oil into a more viscous fluid that flows to the surface.
+
+As pressure drops near the surface, the oil and CO₂ separate. In theory the CO₂ can be pumped back underground, and some stays in the well.
+
+The source could be direct air capture or power plant capture.
+
+With CO₂, recovery of known oil rises from about 40% (water) to about 60%.
+
+**Most captured CO₂ is from NG processing / used for EOR**
+
+![(Source: IEEFA)](images/clipboard-931810744.png){width="514" height="230"}
+
+Most CO₂ used comes from natural geological features. Of what's captured, most is from natural gas sweetening, and some from industry, but the amounts are small.
+
+Of captured CO₂, almost three quarters goes to EOR, and only about 25% is stored underground.
+
+So CO₂ kept out of the atmosphere is used to free more fossil fuel, which is then burned and releases more CO₂.
+
+Policies around the world encourage this.
+
+- **Pro:** Learning by doing could cut costs and make permanent storage economical someday. Right now EOR has the only economic incentive, and it predates concern about atmospheric CO₂.
+
+- **Con:** It prolongs fossil fuel burning, and government subsidies (taxpayer funds) cut the cost of recovering oil.
+
+  The key question is whether learning from EOR will lower costs enough. If we don't learn much, it probably wasn't worth doing.
+
+### CCS not great … so far
+
+![(Source: IEEFA)](images/clipboard-2922226247.png)
+
+The figure lists high-profile projects by source: natural gas processing, industrial capture, and power capture.
+
+Norwegian projects have a high chance of success, Canadian about 50%, and others not so much.
+
+Two successful projects were Norwegian, capturing CO₂ from natural gas processing that they had to do anyway. They largely used it for EOR, and it has been stored underground.
+
+Other projects elsewhere failed, either by underperforming or because they couldn't afford to keep operating.
+
+Industrial sector: only one project is near capacity. The rest underperform. That means less CO₂ captured than hoped, higher cost or energy, or storage harder than thought.
+
+Power sector: even harder, with billion-dollar investments.
+
+Petra Nova was suspended after four years. The Kemper Project (Mississippi, the speaker thinks) failed and never started.
+
+### Takeaways
+
+- After capture, CO₂ can be:
+
+  - Used to make products. It's in its infancy but could be a trillion-dollar industry someday, for example jet fuel. That would be an economic incentive to capture CO₂.
+
+  - Compressed to liquid, transported, and stored in geological formations.
+
+  - Compressed to liquid, transported, and used for EOR, which is most common now.
+
+- Geological storage works in a variety of formations, and the potential is vastly larger than emissions.
+
+- Storage is considered very durable, thousands of years. A thousand years is a long time.
+
+- Emission sources and reservoirs are commonly clustered close together, so pipelines may be economical. Sometimes they already exist.
+
+- EOR reduces the CO₂ intensity of oil by 37% (Clean Air Task Force 2019), so each gallon of gasoline is 37% less CO₂-intensive than otherwise. It could also speed CCS advances. Worth it?
 
 ## Reflection Questions
 
@@ -210,19 +514,21 @@ Examples that don't count:
 
 1.  **How is CCUS different from CCS? Which is EOR?**
 
-    - **CCS:** Capture CO₂ and store it underground for the long term.
+    - **Carbon Capture & Storage (CCS):** Capture CO₂ and store it underground for the long term.
 
-    - **CCUS:** Capture CO₂ and either store it or put it to use. Uses include fuels, chemical feedstock, and oil recovery.
+    - **Carbon Capture, Utilization & Storage (CCUS):** Capture CO₂ and either store it or put it to use. Uses include fuels, chemical feedstock, and oil recovery.
 
     - **EOR:** This is the CCUS one. It's a "use," because CO₂ is injected into oil wells to push out more oil.
 
 2.  **What fraction of CCS is from natural gas sweetening?**
 
-    - It gives no exact percentage. Most captured CO₂ comes from natural gas sweetening, with a smaller share from industrial applications, and the amounts are quite small right now. It's also the process where most of what we know about carbon capture was learned.
+    - About 69% of captured CO₂ comes from natural gas processing. That's roughly 27 of the 39 million tons captured each year.
 
 3.  **How much CO2 might be storable in geological reservoirs? How does this compare with current emissions?**
 
-    - About 2,000 gigatons of CO₂ could be stored in geological reservoirs, based on a 2021 paper. Annual emissions from energy use are about 40 gigatons of CO₂ per year. The transcript says the storage amount "massively exceeds" any future demand for storage. By simple division, 2,000 ÷ 40 is about 50 years of today's emissions.
+    - About 2,000 gigatons of CO₂ could be stored in geological reservoirs
+    - Annual emissions from energy use are about 40 gigatons of CO₂ per year.
+    - Storage amount "massively exceeds" any future demand for storage. By simple division, 2,000 ÷ 40 is about 50 years of today's emissions.
 
 4.  **What fraction of stored CO2 is used for EOR?**
 
@@ -230,13 +536,9 @@ Examples that don't count:
 
 5.  **What are the three principles of CDR?**
 
-    - The three principles come from The State of CDR report.
-
-      1.  **From the air:** The CO₂ must be captured directly from the air.
-
-      2.  **Stored long-term:** It must be stored out of the atmosphere for a long period of time.
-
-      3.  **Deliberate:** The effort must be something we deliberately undertake. Forest regrowth after the Soviet Union's collapse doesn't count because nobody did it on purpose.
+    1.  **From the air:** The CO₂ must be captured directly from the air.
+    2.  **Stored long-term:** It must be stored out of the atmosphere for a long period of time.
+    3.  **Deliberate:** The effort must be something we deliberately undertake. Forest regrowth after the Soviet Union's collapse doesn't count because nobody did it on purpose.
 
 6.  **How much CO2 removal might the world have to do in order to reach our 2°C climate change target? How does this compare with current emissions? How much are we removing now?**
 
@@ -246,7 +548,7 @@ Examples that don't count:
 
     - **Removed now:** About 2.2 billion tons of CO₂ per year, almost all from land-use change, mainly afforestation. Everything else is tiny, mostly biochar, then BECCS. If every advanced-stage direct air capture project were built, it would add only 5.5 million tons .
 
-    **Flag:** The 40 gigatons figure is CO₂ alone. All greenhouse gases together are about 50 gigatons of CO₂ equivalent per year.
+    - 
 
 #### **Long Answer Questions**
 

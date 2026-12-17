@@ -3,7 +3,7 @@ title: "About the Author"
 format: html
 ---
 
-Hello, and welcome! My name is Melanie Muñoz and I am a graduate student at Colorado State University pursuing a Professional Science Master's in Ecosystem Science and Sustainability, with a focus in carbon management. I earned my Bachelor of Science in Agriculture Science at Texas A&M University-Kingsville, where I concentrated in plant and soil science and horticulture and minored in anthropology. I'm interested in soil carbon sequestration and how healthy soils can help address climate change. My next goal is to earn a PhD and become a professor, so I can keep doing research and help train the next generation of soil and climate scientists.
+Hello! My name is Melanie Muñoz and I am a graduate student at Colorado State University pursuing a Professional Science Master's in Ecosystem Science and Sustainability, with a focus in carbon management. I earned my Bachelor of Science in Agriculture Science at Texas A&M University-Kingsville, where I concentrated in plant and soil science and horticulture and minored in anthropology. I'm interested in soil carbon sequestration and how healthy soils can help address climate change. My next goal is to earn a PhD and become a professor, so I can keep doing research and help train the next generation of soil and climate scientists.
 
 ![](images/clipboard-2535473726.png){fig-align="center" width="300"}
 

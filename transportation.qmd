@@ -121,7 +121,345 @@ This figure is from a paper from 2018 showing hard to reduce emissions. Note tha
 
 ## Sustainable Aviation Fuel (SAF)
 
+SAF is likely to be a big part of how aviation reduces emissions. It has the same qualities as jet fuel, so it works as a drop-in substitute or a blend while staying safe and reliable. The open question is what makes a fuel sustainable versus unsustainable.
+
+### Global CO₂ emissions from transport
+
+![(Source: Davis et al. 2018)](images/clipboard-3215820659.png)
+
+Aviation emits about a gigaton of CO₂ per year, forecast to grow significantly.
+
+It's one of the hard-to-abate sources, but it will be abated.
+
+### Int'l Air Travel Association (IATA)
+
+![(Source: IATA)](images/clipboard-3135801826.png)
+
+IATA 2021: the world's airlines have taken a momentous decision to ensure flying is sustainable. With the collective efforts of the entire value chain and supportive government policies, aviation will achieve net zero emissions by 2050.
+
+Net zero means some combination of emission reductions and CO₂ removals.
+
+**How?** European Aviation Safety Agency 2021: beginning in 2025, fuel uplift at EU airports must contain at least 2% SAF.
+
+**IATA Net-zero plan**
+
+![(Source: IATA)](images/clipboard-3865994695.png)
+
+Emissions are forecast to grow from today's 0.8 to 1 Gt CO₂ per year to about 1.5 to 2 Gt per year.
+
+- Fuel efficiency improvements can give some reductions.
+
+- Hydrogen planes are expected late in the period, around 2050. We don't have the hydrogen supply or the planes yet.
+
+- Ground operations efficiency gives some reductions.
+
+- The big focus is SAF. The remainder is covered by carbon removals, which come later in the course along with offset project accounting.
+
+IATA estimates about 450 billion liters of SAF will be needed by 2050.
+
+For comparison, the US biofuel mandate (blended with gasoline) produces about 15 billion gallons, or roughly 50 to 60 billion liters per year. That uses about 40% of the entire US corn crop each year.
+
+- Where will the biomass come from? Air transportation is a big fuel user, so supplying it sustainably is a real challenge.
+
+**IATA technology development timeline**
+
+![(Source: IATA)](images/clipboard-3411569924.png)
+
+SAF is to be developed through several pathways, advancing the technology and scale over time.
+
+IATA also plans to invest in carbon capture, reuse, and storage over time, to offset remaining emissions by 2050.
+
+### SAF: Fischer-Tropsch process
+
+![(Source: Pregger et al. 2018)](images/clipboard-2178046668.png)
+
+Most SAF is made this way. Carbon monoxide and hydrogen are combined into hydrocarbons that make jet fuel (CO + H₂ → CₓHᵧ).
+
+- **Biomass to liquid:** Biomass is pyrolyzed and gasified to make carbon monoxide and hydrogen. Further reactions follow, with a concentrated CO₂ stream that could be captured, then synthesis into liquid fuel.
+
+  - The process is well understood but rarely used because it's energetically and financially expensive.
+
+  - It's used mostly by countries without access to liquid fuels but with cheap or abundant biomass or coal.
+
+- **Power to liquid:** CO₂ from burning fossil fuels for electricity, or from industrial processes, is captured. It's combined with hydrogen from electrolysis (presumably clean electricity) through reverse water-gas shift to make liquid fuels.
+
+  - Hydrogen from electrolysis can also be combined with CO or CO₂ from biomass.
+
+  - Just over 1% of global hydrogen production currently comes from electrolysis.
+
+### US Policy: SAF tax credit
+
+Inflation Reduction Act, Section 40B.
+
+- \$1.25 per gallon for SAF that cuts greenhouse gases by at least 50% versus petroleum jet fuel.
+
+- An extra \$0.01 per gallon for each percent beyond 50%, up to an additional \$0.50 per gallon.
+
+- Slide only: the 45Z Clean Fuel Production Credit (\$1.75 for SAF) is marked expired 12/31/2024.
+
+### How to estimate GHG reductions?
+
+Feedstocks could come from biomass, electricity, or captured CO₂. For now, most work focuses on biomass. Later, the hydrogen source is expected to matter more.
+
+For biomass, take the whole life cycle:
+
+- Field operations: positive emissions.
+
+- Transport to the processing plant: positive.
+
+- Processing (for example corn or soybeans into liquid fuels): positive.
+
+- Refining and improving fuel quality: positive.
+
+- Distribution: positive.
+
+- Flight, when the fuel is burned: the big positive source.
+
+- Photosynthesis: a negative, the carbon taken up by the plants.
+
+### SAF Volume
+
+![(Source: Nat Bullard)](images/clipboard-3873113909.png)
+
+- SAF plans aren't volume. We'll need hundreds of millions of tons, and we produce hundreds of thousands.
+
+- There's vast excess, unmet demand.
+
+### Aviation biomass requirements: 24 EJ
+
+![(Source: Energy Transitions Commission)](images/clipboard-3907400207.png)
+
+Biomass energy use hasn't changed much over time, in the US or globally, even as other fuels were added.
+
+Globally we use about 40 exajoules of biomass energy now.
+
+**SAF needs about 24 additional exajoules per year.**
+
+Even if biomass sources were pushed to their maximum, the prudent expectation is about 50 EJ by 2050 versus 40 today. That can't cover 24 EJ.
+
+Other sectors also want more biomass: built environment products, other liquid fuels, and carbon sequestration.
+
+### Sourcing Biomass
+
+Biomass must come from sources:
+
+- With operational integrity and oversight, through strong governance, standards, and supply chain transparency.
+
+<!-- -->
+
+- Whose operations minimize negative impacts on local communities (the slide also lists Indigenous Peoples and workers).
+
+- Where it can be produced without threatening regional carbon stocks (the speaker calls this super important). The slide words it as protected areas or regional carbon stocks.
+
+- Without distorting markets for agriculture or forestry products.
+
+### Takeaways
+
+- Aviation emissions are significant and will be difficult to reduce.
+
+- Hydrogen planes are under development but a long way off, and it's unclear where the hydrogen would come from (more in the industrial emissions unit).
+
+- Sustainable hydrogen, like biomass, is wanted by many sectors. Near-term demand vastly exceeds supply, and allocation decisions could have negative effects that exceed the GHG benefits.
+
+- IATA set net zero by 2050, consistent with the Paris Agreement, to be met mostly through SAF and carbon removals.
+
+- SAF is made by Fischer-Tropsch, which needs hydrogen and carbon monoxide or CO₂.
+
+- Biomass is currently the most viable feedstock.
+
+- It may not cut emissions substantially because of indirect land use change (iLUC). The speaker calls this an important carbon accounting idea, covered in a future lecture.
+
+- There may not be enough sustainably sourced biomass.
+
+- Air travel decarbonization will be a challenge, in competition with other sectors for biomass and hydrogen.
+
 ## Transportation & Land Emissions
+
+If a significant fraction of SAF comes from land and biomass, we need accurate carbon accounting to make good decisions. US and global policies that drove bioethanol from agricultural products give us experience. Assumptions and accounting approaches strongly shape how we judge greenhouse gas impacts.
+
+### SAF and the C cycle
+
+- Photosynthesis: crops take up CO₂ from the atmosphere.
+
+- Field operations: N₂O, fuel use, seeds, pesticide, and so on (covered in unit 5).
+
+- Transportation: moving feedstocks (corn grain, soy, etc.).
+
+- Processing: cleaning, drying, and milling feedstocks.
+
+- Refining: making the fuel. The CO₂ produced is sometimes capturable and sometimes captured (BECCS lecture, unit 6).
+
+- Distribution: moving the fuel.
+
+- Flight: burning the fuel releases CO₂.
+
+### Biofuels and the C cycle
+
+The same chain applies to liquid biofuels, except the fuel is burned in driving instead of flight.
+
+Biomass-to-liquid SAF via Fischer-Tropsch is directly analogous to bioethanol for surface vehicles.
+
+### Biofuel Production: Mandate
+
+![(Source: US EIA)](images/clipboard-2447298902.png)
+
+The US mandates biofuels blended with gasoline, up to about 10% ethanol in your tank.
+
+The mandate ramped up to about 15 billion gallons. Ethanol comes almost entirely from corn.
+
+Over time it required more fuel from the cellulosic part of plants (corn stalks and stover).
+
+![(Source: US EPA)](images/clipboard-3624967176.png)
+
+The Renewable Fuels Standard set emission reduction goals versus a 2005 petroleum baseline. They are 20% for conventional fuels, 50% for advanced biofuels and biodiesel, and 60% for cellulosic fuels from corn stover.
+
+![(Source: US EIA)](images/clipboard-820238080.png)
+
+Actual production hasn't followed. Conventional (corn) biofuels reached about 15 billion gallons, plus some soy biodiesel. Advanced and cellulosic fuels have advanced much more slowly than the goals.
+
+### Biofuel Carbon Accounting: LCA and the GREET model
+
+![(Source: Wang 2021)](images/clipboard-542957935.png)
+
+Accounting is done with life cycle analysis (LCA), specifically the GREET model.
+
+- CO₂ is taken up by photosynthesis. Energy and chemical inputs and on-field emissions such as N₂O add emissions.
+
+- Biomass is transported to a facility that ferments it into ethanol.
+
+- Leftover material can power the plant on site, and some goes to animal feed.
+
+- Lignin burned for electricity earns a credit for displaced electricity and fossil fuel.
+
+- Fermentation CO₂ can sometimes be captured.
+
+- Burning the ethanol, or the lignin, returns CO₂ to the atmosphere.
+
+- **Direct land use change:** Changing land use for crops usually reduces carbon uptake and increases loss. GREET accounts for the change in soil carbon.
+
+### SAF compared with petroleum-derived jet fuel
+
+![(Source: Pavlenko and Searle 2021)](images/clipboard-4061145337.png)
+
+The goal is a 50% reduction in well-to-wake emissions versus the petroleum baseline.
+
+By GREET accounting, many jet fuel sources qualify.
+
+Some don't: isobutanol and ethanol from corn, and fuel from palm oil plantations in Southeast Asia.
+
+### US domestic corn by end use
+
+![](images/clipboard-374639580.png)
+
+Before the mandate there was little biofuel use, and most US corn went to animal feed, not people.
+
+The mandate ramped up corn for biofuels. In the early 2020s, about 35 to 40% of all US corn went to biofuels.
+
+### Global land use
+
+![(Source: Our World in Data)](images/clipboard-691076814.png)
+
+Land covers about 29% of Earth's surface.
+
+Part of it is habitable, about 170 million km² per the lecture. The rest is barren or permanent ice.
+
+About 45% of habitable land (the lecturer says "about half") is used for agriculture. The rest is too dry for agriculture, forest, urban, or freshwater.
+
+Most agricultural land goes to livestock (meat, dairy, textiles, leather).
+
+About 16% is cropland for food and non-food crops. The slide shows non-food crops (biofuels, cotton, and so on) at 4%, about 2 million km².
+
+Most global calories come from plant-based foods. Two thirds of global protein is plant-based and about a third comes from meat and dairy.
+
+The land base is significant but limited.
+
+### Ag Commodities Traded Globally
+
+![(Source: National Geographic)](images/clipboard-2213180124.png)
+
+- Food flows between regions. The US and Brazil are big exporters.
+
+- Ag products are commodities, so one can substitute for another.
+
+- A supply shift in one place, like the US biofuel policy, can change land use elsewhere.
+
+### Global croplands and land cover
+
+![(Source: King et al. 2023)](images/clipboard-2303601222.png)
+
+![(Source: King et al. 2023)](images/clipboard-1448280664.png)
+
+Cropland extent from 2000 to 2019 shows areas of expansion, loss, and stable agriculture. Much of the expansion occurred in forested areas.
+
+US biofuel policy raised US corn demand and prices.
+
+Supply came from redirecting US corn and expanding US land, which GREET accounts for.
+
+It also drove agricultural expansion elsewhere. This wasn't the only driver, but it was one.
+
+### Indirect land use change (iLUC)
+
+GREET estimates it with an economic analysis of the price signal and the land use changes it triggers elsewhere.
+
+![(Source: Pavlenko and Searle 2021)](images/clipboard-151223492.png)
+
+Including iLUC pushes many SAF sources above the 50% threshold. Some look as bad as or worse than petroleum jet fuel.
+
+It's outside our direct sphere of influence but directly influenced by our land decisions.
+
+Some fuels that seem sustainable become unsustainable by the 50% definition.
+
+### Models & assumptions matter
+
+![(Source: ICCT)](images/clipboard-3029106622.png)
+
+GREET is fairly conservative on land use change impacts compared with other models, which assume bigger impacts.
+
+Even with internationally accepted LCA standards, assumptions can strongly change results.
+
+### Passenger vehicle emissions: now and in the future
+
+![(Source: Wang 2021)](images/clipboard-3144498798.png)
+
+**Now (GREET):**
+
+- Gasoline internal combustion vehicles are worst, at about 420 g CO₂e per mile.
+
+- Corn ethanol is a little better. Vehicle emissions are about the same, but there's a fuel credit, shown as a negative, then emissions when burned.
+
+- Battery electric vehicles have higher vehicle-production emissions (batteries) plus electricity emissions, but none from burning fuel.
+
+**Future:**
+
+- ICE efficiency improves.
+
+- Battery EVs improve through lower battery emissions and a cleaner electricity mix. They're better in California than the US average, and with 100% renewables only vehicle manufacturing emissions remain.
+
+- Corn stover ethanol at 85% of the liquid fuel is forecast to be slightly better than US-average battery EVs.
+
+- The key is the big net credit GREET gives to ethanol (corn or stover), so GREET is considered conservative in a sense.
+
+- We've been ineffective at scaling stover-based biofuels, while EVs are growing by leaps and bounds.
+
+- Direct and indirect land use change weren't always in GREET. Getting them included took a lot of effort. A later unit covers even more progressive approaches.
+
+### Takeaways
+
+- Strategies to reduce transportation emissions (aircraft and vehicles) rely heavily on sustainable fuels, which are largely biofuels now.
+
+- Policies aim to ensure sustainable fuels have lower GHG emissions per mile than traditional fuels (mileage may vary).
+
+- This can create perverse incentives, like the US importing bioethanol from Brazil while exporting biofuel back, because Brazil's looks more sustainable by these metrics.
+
+- LCA is required to comply with legal mandates: biofuel blending requirements, sourcing requirements, and the SAF tax credit.
+
+- GREET is an accepted LCA tool and includes direct and indirect land use change modules.
+
+- Even by GREET, iLUC seems to disqualify corn-based ethanol from the SAF tax credit. The Department of Treasury is still working out the details.
+
+- The world faces land limits, and using land for one thing precludes another.
+
+- A later guest, Tim Searchinger, will cover how to better account for the opportunity cost of land.
 
 ## Reflection Questions
 

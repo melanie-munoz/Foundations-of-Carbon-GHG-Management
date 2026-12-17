@@ -211,7 +211,227 @@ This figure shows global hydrogen use currently by different sectors. Compared t
 
 ## Cement Manufacture
 
+Concrete's properties have been refined over centuries. Industrial standards developed independent of CO₂ concerns, so the industry, its policies, and its standards resist change. There are still reasons for optimism about cutting cement emissions.
+
+Concrete has been in use since as long ago as 6500 BC.
+
+Roman examples include viaducts (the slide shows the Pont du Gard) and the Pantheon. The Pantheon is still the largest unreinforced dome in the world. The transcript says "unreinforced steel dome," which is likely a slip, so see the flags.
+
+### Global concrete production: 
+
+\>4B tons, \~8% of global emissions
+
+![](images/clipboard-3649142638.png){width="453"}
+
+If all the cement used each year were one block, it would be much bigger than the Burj Khalifa in Dubai.
+
+It's used mainly for buildings and paving.
+
+About 4 billion tonnes are produced annually, which is about **5 to 8% of global emissions.**
+
+About ½ ton of CO₂ per ton of cement.
+
+### Where Cement is Produced
+
+![(Source: Rhodium Group)](images/clipboard-877153149.png){width="594"}
+
+Growth has been driven largely by China, as its economy lifted hundreds of millions of people out of poverty and its urban population rose from about 40% to about 70%.
+
+There's been some recent growth elsewhere, especially in non-OECD countries.
+
+### Global CO₂ Emissions
+
+![(Source: Davis et al. 2018)](images/clipboard-3215820659.png){width="605"}
+
+Cement is one of the harder-to-reduce sources. It has both heat emissions that are difficult to replace and process emissions.
+
+The industry is slow to change.
+
+### Making cement, concrete
+
+![(Source: Carbon Brief; ars Technica)](images/clipboard-106014972.png){width="635"}
+
+Cement is made in a rotary kiln. Ground clay and limestone go in and clinker comes out.
+
+**Clinker is the basic material of concrete.**
+
+It needs about 1,400 °C.
+
+Raw inputs ( CaCO₃ and Si) transform into Ca(OH)₂ and SiO₂, with CO₂ as a byproduct.
+
+Process emissions are about 60% of cement's emissions, and heat is about 40%.
+
+Cement isn't concrete. Concrete is cement plus water plus aggregate, which sets in air.
+
+Setting reverses the chemistry. Ca(OH)₂ takes up CO₂ and forms CaCO₃.
+
+About 40% of the emissions from making cement can be regained as concrete forms.
+
+### Reducing Emissions
+
+**Alternatives:** Use materials like wood in buildings. Concrete is sometimes the best option.
+
+**Less clinker:** Use more aggregate and less clinker, which cuts process and heat CO₂ per unit of concrete.
+
+**Clean heat:** Use CO₂-free sources of heat (covered in the industrial emissions overview).
+
+**More CO₂ uptake:** Use formulations that take up CO₂ long after setting. This can corrode the reinforcing steel if CO₂ reaches it. Some changes also bring benefits that make them economical.
+
+- **Carbon capture:** On process and heat emissions (listed in the takeaways).
+
+- Technical requirements are stringent. We don't want buildings and roads that fall apart, so change comes slowly.
+
+- Slide only: geopolymers are among the best-developed alternatives. They're hard materials from silicon and aluminum oxides soaked in an alkaline solution such as sodium hydroxide, which link into long chains and networks.
+
+### Takeaways
+
+- Concrete underpins infrastructure and has for a long time.
+
+- Cement manufacture is a large and growing source of emissions. Growth was rapid and has slowed but continues.
+
+- Emissions come from the heat to transform raw materials, and from process emissions converting limestone (CaCO₃) to quicklime (CaO), then to Ca(OH)₂.
+
+- Some CO₂ is absorbed as concrete sets, about 40% of process-based emissions.
+
+- Five ways to cut emissions:
+
+1.  Concrete alternatives, or less higher-quality concrete.
+
+2.  Alternative sources of industrial heat.
+
+3.  Carbon capture (process and heat).
+
+4.  A lower clinker ratio, using fly ash or blast furnace slag.
+
+5.  New concretes that absorb more CO₂ as they set, possibly drawing CO₂ from the atmosphere.
+
 ## Hydrogen
+
+Hydrogen has very high specific energy (energy per unit mass), so it's the fuel of choice for rockets and may someday fuel aviation. Today it comes from limited, not very clean sources. We know how to synthesize it cleanly, store it, and transport it. Billions are being spent on clean hydrogen, and many imagine it as a fuel for transport, electricity, and home heating, and as energy storage for sun and wind.
+
+### Global H₂ use: 3% of emissions
+
+![](images/clipboard-1496839861.png){width="590"}
+
+Ammonia production (fertilizer) is the largest use, the majority of hydrogen today.
+
+Petroleum refining is second.
+
+Methanol production, a feedstock for things like plastics, is about 10% of use. The transcript also gives about 10% for methanol used in transportation, which is unclear.
+
+Hydrogen synthesis is responsible for about 3% of global emissions.
+
+### Steam Reformation & Fertilizer Synthesis
+
+![](images/clipboard-1712143999.png){width="605"}
+
+Hydrogen is made by steam reformation of natural gas. Natural gas and water go into a reactor and come out as carbon monoxide and hydrogen.
+
+For fertilizer there's a related process, autothermal reforming of methane (CH₄ + O₂ → CO + H₂).
+
+The result is a stream of nitrogen, hydrogen, and carbon monoxide. A catalyst converts the poisonous CO to CO₂.
+
+With steam and high pressure, the CO₂ is removed, leaving nitrogen and hydrogen for ammonia synthesis.
+
+With heat and pressure, ammonia is made, condensed out, and cooled. Unconverted nitrogen and hydrogen are recycled to the reactor.
+
+This is the Haber-Bosch process, invented in Germany in the early 20th century. Ammonia's use in food production comes in a later unit.
+
+The speaker says nitrogen was also important for bombs, and many speculate Haber-Bosch let Germany stay in the war much longer.
+
+Most fertilizer today is made with natural gas. Coal can be turned into gas to make hydrogen for fertilizer too.
+
+### Oil Refining
+
+![](images/clipboard-2233613441.png){width="631"}
+
+- Crude oil goes through high-temperature reactions that use hydrogen for heat and as a source of hydrogen atoms.
+
+- The products are diesel, gasoline, jet fuel, and fuel oil.
+
+- The hydrogen comes from steam reformation of methane.
+
+### H₂ consumption growth: alternative uses
+
+![](images/clipboard-2960676886.png){width="606"}
+
+- McKinsey forecasts for 2035 and 2050 across scenarios, including one consistent with emission reductions.
+
+- Chemical manufacture (mostly ammonia) is expected to grow. Refining use declines slightly.
+
+- Vast expansions are possible in uses not common now:
+
+- Transport, a small fraction today. Aviation and maritime are possible.
+
+- Iron and steel manufacture, as an industrial heat source.
+
+- Retrofitting natural gas power plants to burn hydrogen for electricity or heat.
+
+- Debate: some authors are bullish, others bearish and skeptical about widespread expansion.
+
+- If use expands, there'll be competition for hydrogen. Consumers will want cleaner hydrogen, which is minuscule today and challenging to scale.
+
+### Hydrogen ladder 5.0
+
+![](images/clipboard-3016766808.png){width="638"}
+
+- **Unavoidable uses:** fertilizer, and making gasoline and cleaning (desulfurization) of petroleum products, coal, and power plants. There's no real alternative.
+
+- **Possible with hydrogen from biomass for liquid fuels:** jet aviation, and even vintage and muscle cars on Fischer-Tropsch fuels.
+
+- **Seem less likely:** many kinds of power generation, domestic heating (not industrial), and many types of transport, which seem more likely to be electrified.
+
+### H₂: steam reformation, colors
+
+![](images/clipboard-3455737392.png){width="629"}
+
+- **Gray:** methane steam reformation. This is the primary source now.
+
+- **Black (or brown):** coal. It's uncommon and used where coal is cheap and abundant, mainly for fertilizer. It's a little less clean than the methane route.
+
+- **Blue:** steam reformation of natural gas with the CO₂ captured and stored.
+
+- **Turquoise:** natural gas is pyrolyzed into hydrogen plus a solid waste product that can be stored.
+
+### H₂: electrolysis
+
+![](images/clipboard-4101625574.png){width="634"}
+
+- Electricity splits water into H₂ and O₂. The color depends on the electricity source.
+
+- **Green:** carbon-free, non-nuclear electricity such as wind or solar.
+
+- **Pink:** nuclear electricity. There are variants on pink.
+
+- **Yellow:** a mix of sources, including some clean power and some other.
+
+- **Storage idea:** As wind and solar get cheaper, there are periods of curtailment or negative electricity prices. Excess or free electricity could make green hydrogen as storage for later use, such as fertilizer production, nearby or after low-cost transport.
+
+### H₂: natural synthesis
+
+- **White:** hydrogen that exists naturally in the Earth's crust, possibly trillions of tons that could power the world. It's not a primary energy source now.
+
+- The slide quote: "We weren't looking in the right places with the right tools."
+
+- **Gold:** microbes in the crust could produce hydrogen if given the right materials, such as injected hydrocarbons.
+
+- Both are hypothetical at present.
+
+### Takeaways
+
+- Hydrogen is an important energy carrier and source of hydrogen atoms, particularly for fertilizer and hydrocracking (liquid fuel synthesis).
+
+- Today most hydrogen comes from steam reformation of fossil fuels: methane (gray), or coal (black or brown, by coal type). Coal is about half as CO₂-efficient as methane.
+
+- Capturing the CO₂ from steam reformation would clean up methane- or coal-based hydrogen (blue, turquoise).
+
+- Electrolysis is another route. Green is carbon-free electricity, pink is nuclear, and yellow is a mix.
+
+- Biosynthesis of hydrogen is possible.
+
+- Lots of ink has been spilled on hydrogen's future and billions are being invested. But ready alternatives exist for several purported uses: home heating, industrial heat, and surface transportation.
+
+- The best place to start the hydrogen transition is better selection from the rainbow of hydrogen sources for the largest current uses.
 
 ## Reflection Questions
 
